@@ -1,0 +1,823 @@
+{
+ "meta": {
+  "title": "MindEase, a calmer place to talk",
+  "description": "Four companions with four ways of talking, a mood diary with a weekly report, breathing exercises and sourced reading. Supportive wellness guidance, not therapy."
+ },
+ "common": {
+  "skip": "Skip to content",
+  "close": "Close",
+  "language": "Language",
+  "companion": "Companion",
+  "mode": "How they help",
+  "updated": "Last updated {date}",
+  "theme": {
+   "label": "Appearance",
+   "system": "Match my device",
+   "light": "Light",
+   "dark": "Dark"
+  }
+ },
+ "nav": {
+  "main": "Main",
+  "overview": "My space",
+  "session": "Session",
+  "week": "Weekly report",
+  "mood": "Mood",
+  "journal": "Journal",
+  "library": "Mental Health Library",
+  "relax": "Relaxation Center",
+  "history": "History",
+  "settings": "Settings",
+  "admin": "Admin",
+  "companions": "Meet Our Characters",
+  "help": "Urgent help",
+  "privacy": "Privacy",
+  "terms": "Terms",
+  "signIn": "Log in",
+  "signUp": "Sign up",
+  "signOut": "Log out",
+  "urgent": "Urgent help",
+  "urgentText": "If you may be in danger, talk to a person now.",
+  "footer": "MindEase offers supportive wellness guidance. It does not diagnose, treat or replace a licensed professional. In danger? Call your local emergency number.",
+  "motto": "Supportive company and simple self-care, in four languages.",
+  "home": "Home",
+  "about": "About Us",
+  "resources": "Wellness Resources",
+  "sessions": "Wellness Sessions",
+  "contact": "Contact Us",
+  "start": "Get started",
+  "profile": "Profile",
+  "menu": "Menu",
+  "explore": "Explore",
+  "account": "Account",
+  "support": "Help",
+  "guest": "Log in to see your profile and history.",
+  "view": "Open my space"
+ },
+ "errors": {
+  "server": "Something went wrong on our side. Please try again.",
+  "offline": "No connection. Check your internet and try again.",
+  "forbidden": "This request was blocked. Reload the page and try again.",
+  "signed_out": "You are signed out. Sign in to continue.",
+  "not_found": "We could not find that.",
+  "bad_request": "That request could not be read.",
+  "too_large": "That is too long. Please shorten it.",
+  "invalid": "Please check what you entered.",
+  "too_many": "Too many tries. Wait a little and try again.",
+  "cannot_register": "This email cannot be used for a new account. Try signing in or resetting your password.",
+  "wrong_login": "The email or password is not right.",
+  "bad_link": "This link has expired or was already used. Ask for a new one.",
+  "wrong_password": "The password is not right.",
+  "consent_needed": "Allow MindEase to store your entries in Settings first.",
+  "session_ended": "This session has ended. Start a new one.",
+  "speech_off": "Voice is switched off on this server. You can still type.",
+  "bad_audio": "This recording could not be read. Please record again.",
+  "no_speech": "No speech was heard. Check your microphone and try again.",
+  "speech_failed": "Speech could not be turned into text right now. You can type instead.",
+  "week_open": "Suggestions open once your first week has ended."
+ },
+ "mail": {
+  "resetSubject": "Reset your MindEase password",
+  "resetBody": "Someone asked to reset the password for this email address.\n\nOpen this link within 30 minutes to choose a new one:\n{link}\n\nIf it was not you, ignore this email. Your password stays the same."
+ },
+ "reminder": {
+  "calendar": "A quiet moment"
+ },
+ "auth": {
+  "name": "What should we call you?",
+  "email": "Email",
+  "password": "Password",
+  "newPassword": "New password",
+  "passwordHint": "At least 10 characters. A few unrelated words work well.",
+  "agree": "I am 16 or older and I agree to the <terms>terms</terms> and the <privacy>privacy policy</privacy>.",
+  "toLogin": "Go to sign in",
+  "toRegister": "Create an account",
+  "toForgot": "Forgot your password?",
+  "login": {
+   "title": "Welcome back",
+   "text": "Pick up wherever feels right.",
+   "button": "Sign in"
+  },
+  "register": {
+   "title": "Make yourself at home",
+   "text": "An account keeps your space private.",
+   "button": "Create account"
+  },
+  "forgot": {
+   "title": "Forgot your password?",
+   "text": "We will email you a link to choose a new one.",
+   "button": "Send the link",
+   "doneTitle": "Check your email",
+   "doneText": "If there is an account for this address, a link is on its way. It works for 30 minutes."
+  },
+  "reset": {
+   "title": "Choose a new password",
+   "text": "You will be signed out on every device.",
+   "button": "Save password",
+   "doneTitle": "Password changed",
+   "doneText": "You can sign in with your new password."
+  }
+ },
+ "onboarding": {
+  "step": "Step {n} of 3",
+  "hello": "Hello {name}. I am glad you are here.",
+  "t1": "First, what may we keep?",
+  "p1": "These choices are yours, one by one. Only the first is needed to use MindEase.",
+  "t2": "Who would you like beside you?",
+  "p2": "Each one talks differently. You can switch in the middle of a session.",
+  "t3": "How should they help?",
+  "p3": "This is only a starting point.",
+  "data": "Store what I write, encrypted",
+  "dataHint": "Conversations, moods and journal entries are sensitive. We need your clear yes to store them for you.",
+  "history": "Keep my sessions as history",
+  "historyHint": "When this is off, a session is deleted when it ends unless you save it.",
+  "audio": "Keep my voice recordings",
+  "audioHint": "When this is off, sound is turned into text and thrown away. Recordings are never used to train models.",
+  "ai": "Use Claude AI for replies",
+  "aiHint": "Your messages in a session are sent to Anthropic, which may keep them for up to 30 days. When this is off, a simple built-in companion answers on our own server.",
+  "change": "You can change all of this in Settings.",
+  "privacy": "Read the privacy policy",
+  "needData": "Turn on the first choice to continue.",
+  "back": "Back",
+  "next": "Continue",
+  "finish": "Start my first session"
+ },
+ "dashboard": {
+  "night": "Still up, {name}?",
+  "morning": "Good morning, {name}",
+  "afternoon": "Good afternoon, {name}",
+  "evening": "Good evening, {name}",
+  "curve": "Your last 30 days",
+  "allMoods": "All moods",
+  "noCurve": "Your curve appears after two days of moods.",
+  "trend": {
+   "up": "Lately your days have felt a little lighter.",
+   "down": "Lately your days have felt heavier. Be gentle with yourself, and think about telling someone you trust.",
+   "steady": "Your days have been fairly even.",
+   "new": "A few more days and a pattern may show."
+  },
+  "begin": "{name} has time for you",
+  "beginButton": "Begin a session",
+  "how": "How are you right now?",
+  "moodSaved": "Saved in your mood diary.",
+  "ideas": "Something small for now",
+  "reminder": "It is past {time}. Would you like a quiet moment?",
+  "later": "Not today",
+  "quoteBy": "A thought from MindEase",
+  "quotes": [
+   "You are allowed to do today slowly.",
+   "Rest is not a reward. It is part of the work.",
+   "A feeling is a visitor. You do not have to furnish the house around it.",
+   "Small steps still leave footprints.",
+   "You have come through every hard day so far.",
+   "Asking for help is a way of being strong.",
+   "Not every thought deserves an answer."
+  ],
+  "tips": {
+   "breathe": {
+    "t": "One slower minute",
+    "d": "Breathe in for four, out for six."
+   },
+   "talk": {
+    "t": "Talk it through",
+    "d": "Your last mood was low. Company can help."
+   },
+   "low": {
+    "t": "When everything feels heavy",
+    "d": "Signs, small steps and when to get help."
+   },
+   "sleep": {
+    "t": "Getting ready for the night",
+    "d": "Habits that invite sleep back."
+   },
+   "journal": {
+    "t": "Write three lines",
+    "d": "Put the day down somewhere safe."
+   },
+   "stress": {
+    "t": "Work or study is weighing on you",
+    "d": "Ways to let some of the pressure go."
+   },
+   "people": {
+    "t": "Reach out to someone",
+    "d": "Small ways back toward people."
+   }
+  },
+  "weekReady": "Your weekly report is ready",
+  "weekReadyText": "See how the last seven days went and choose small steps for this one.",
+  "openWeek": "Open the report",
+  "plan": "Your small steps this week"
+ },
+ "mood": {
+  "title": "Mood",
+  "now": "How are you right now?",
+  "scale": {
+   "label": "Mood",
+   "s1": "Rough",
+   "s2": "Low",
+   "s3": "Okay",
+   "s4": "Good",
+   "s5": "Bright"
+  },
+  "factorsAsk": "What was part of it?",
+  "factors": {
+   "people": "People",
+   "walk": "A walk",
+   "sleep": "Good sleep",
+   "rest": "Rest",
+   "faith": "Faith",
+   "creative": "Making things",
+   "work": "Work",
+   "study": "Study",
+   "conflict": "Conflict",
+   "news": "The news"
+  },
+  "note": "A few words, if you like",
+  "save": "Save mood",
+  "saved": "Saved. Thank you for noticing.",
+  "lifts": "What tends to lift you",
+  "liftsHint": "The difference in your average mood on the five-step scale when you noted each thing. It shows what happens together, not why.",
+  "liftsNone": "Note what was part of your day a few times and this will fill in.",
+  "curve": "Mood over time",
+  "period": "Period",
+  "days": "{n} days",
+  "asTable": "Show as a table",
+  "date": "Date",
+  "moodWord": "Mood",
+  "entries": "Recent entries",
+  "delete": "Delete this entry"
+ },
+ "journal": {
+  "title": "Journal",
+  "text": "Nobody reads this but you.",
+  "prompts": [
+   "What is taking up the most room in your head?",
+   "What went a little better than you expected?",
+   "What would you say to a friend who had your day?",
+   "What can wait until tomorrow?",
+   "Where in your body do you feel today?",
+   "Who made things easier, even slightly?",
+   "What do you need more of this week?"
+  ],
+  "free": "Free page",
+  "another": "Another question",
+  "placeholder": "Start anywhere",
+  "save": "Save entry",
+  "update": "Save changes",
+  "cancel": "Cancel",
+  "past": "Earlier pages",
+  "none": "Your pages will gather here.",
+  "edit": "Edit",
+  "delete": "Delete",
+  "sure": "Delete this page? It cannot be brought back."
+ },
+ "library": {
+  "title": "Library",
+  "text": "Short, sourced reading about what you may be going through.",
+  "search": "Search by topic or feeling",
+  "found": "{n, plural, one {{n} article} other {{n} articles}} found",
+  "none": "Nothing matches. Try a simpler word.",
+  "minutes": "{n} min read",
+  "crisis": "If you are thinking of hurting yourself, reading can wait. Talk to a person now.",
+  "crisisLink": "Find urgent help",
+  "note": "Written for MindEase from public health sources, listed under every article. Educational information, not a diagnosis.",
+  "back": "Library",
+  "notMedical": "This is educational information. It cannot tell you whether you have a condition. A health professional can.",
+  "signs": "How it can show up",
+  "coping": "What may help",
+  "tryRelax": "Try an exercise",
+  "tryTalk": "Talk about it",
+  "help": "When to seek professional help",
+  "official": "Read the full text from MedlinePlus.gov",
+  "sources": "Sources",
+  "retrieved": "Read on {date}.",
+  "adapted": "The lists on this page were written and translated for MindEase, based on these sources. They have not been reviewed by the source organisations."
+ },
+ "relax": {
+  "title": "Relaxation",
+  "text": "Nothing to win and nothing to finish.",
+  "activities": "Activities",
+  "kinds": {
+   "BREATHING": {
+    "name": "Slow breathing",
+    "text": "In for four, out for six"
+   },
+   "GROUNDING": {
+    "name": "Five senses",
+    "text": "Come back to the room you are in"
+   },
+   "BODY_SCAN": {
+    "name": "Body scan",
+    "text": "Let go from head to feet"
+   },
+   "KIND_WORDS": {
+    "name": "Kind words",
+    "text": "Sentences to borrow for today"
+   }
+  },
+  "steps": {
+   "GROUNDING": [
+    "Look around and name five things you can see.",
+    "Notice four things you can touch. Feel one of them.",
+    "Listen for three sounds, near or far.",
+    "Find two things you can smell, or remember two you like.",
+    "Notice one thing you can taste. Then take one slow breath."
+   ],
+   "BODY_SCAN": [
+    "Sit or lie down. Let the surface under you hold your weight.",
+    "Soften your forehead and the space around your eyes.",
+    "Unclench your jaw. Let your tongue rest.",
+    "Let your shoulders drop, a little more than you think you can.",
+    "Open your hands. Let your arms become heavy.",
+    "Let your belly move freely with your breath.",
+    "Loosen your legs and let your feet fall open.",
+    "Feel your whole body at once. Stay as long as you like."
+   ],
+   "KIND_WORDS": [
+    "I can take this one hour at a time.",
+    "My feelings make sense, even when they are loud.",
+    "I am allowed to need help.",
+    "I do not have to earn my rest.",
+    "I have been gentle with others. I can be gentle with myself.",
+    "This moment is hard, and it will move."
+   ]
+  },
+  "in": "Breathe in",
+  "out": "Breathe out",
+  "ready": "Ready when you are",
+  "begin": "Begin",
+  "pause": "Pause",
+  "resume": "Carry on",
+  "finish": "Finish",
+  "length": "Length",
+  "minutes": "{n} min",
+  "care": "If you feel dizzy, stop and breathe normally.",
+  "stepOf": "{n} of {total}",
+  "previous": "Back",
+  "nextStep": "Next",
+  "doneTitle": "Well done for stopping a while",
+  "doneAsk": "How do you feel now?",
+  "saved": "Saved in your history.",
+  "notSaved": "This could not be saved. Please try again.",
+  "notKept": "This is not saved because history is off in Settings.",
+  "guest": "With an account you can keep track of moments like this.",
+  "join": "Create an account",
+  "again": "Once more"
+ },
+ "help": {
+  "title": "Urgent help",
+  "text": "MindEase cannot respond to emergencies. These people can.",
+  "danger": "If you or someone else is in immediate danger, call your local emergency number now.",
+  "site": "Official page",
+  "talk": "Talk:",
+  "emergency": "Emergency:",
+  "other": "Somewhere else? Find a verified line in your country at",
+  "nowTitle": "While you wait",
+  "now": [
+   "Move away from anything you could use to hurt yourself.",
+   "Go where other people are, or call someone and stay on the line.",
+   "Tell them plainly: I am not safe on my own right now."
+  ],
+  "friendTitle": "If you are worried about someone",
+  "friendText": "Ask directly and calmly whether they are thinking of suicide. Asking does not plant the idea. Listen, stay with them, and help them call a line or a doctor.",
+  "check": "Numbers can change. If one does not answer, call your local emergency number.",
+  "cardTitle": "Please talk to a person now",
+  "cardText": "What you wrote sounds serious, and you deserve more than a cartoon companion. If you are in danger, call your local emergency number.",
+  "cardMore": "More numbers"
+ },
+ "companions": {
+  "title": "Who would you like to talk to?",
+  "text": "They share the same safety rules. What changes is how they listen, what they ask and how they sound.",
+  "back": "All characters",
+  "begin": "Start with {name}",
+  "voice": "Voice",
+  "hear": "Hear a greeting",
+  "stop": "Stop",
+  "talkTitle": "How a talk might go",
+  "example": "I lost my place in my presentation and now I feel awful.",
+  "compare": "One message, four answers"
+ },
+ "begin": {
+  "title": "Settle in",
+  "text": "Everything here can be changed once you are talking.",
+  "who": "Who is with you?",
+  "how": "How should they help?",
+  "mood": "How do you feel as you arrive? (optional)",
+  "start": "Start with {name}",
+  "opening": "Opening your session with {name}"
+ },
+ "session": {
+  "conversation": "Conversation",
+  "details": "Session details",
+  "change": "Change",
+  "end": "End session",
+  "thinking": "{name} is thinking",
+  "listen": "Listen",
+  "breathe": "Take a breathing minute",
+  "write": "Open the journal",
+  "message": "Your message",
+  "placeholder": "Write, or press the microphone",
+  "send": "Send",
+  "byClaude": "Replies are written by Claude AI in character. It can be wrong and is not a therapist.",
+  "byBuiltin": "Replies come from a simple built-in companion with prepared sentences, not from AI. It is not a therapist.",
+  "allowAi": "Allow AI replies",
+  "aloud": "Read replies aloud",
+  "aloudHint": "Uses a voice installed on this device.",
+  "noVoice": "This device has no voice installed for this language. You can add one in its language settings.",
+  "changeTitle": "Who should join?",
+  "changeText": "Your conversation stays as it is.",
+  "endTitle": "Before you go",
+  "moodAfter": "How do you feel now? (optional)",
+  "save": "Save this session",
+  "saveHint": "It is kept encrypted in your private history.",
+  "forgetHint": "The whole conversation is deleted now.",
+  "endSave": "Save and end",
+  "endForget": "Delete and end",
+  "textRemoved": "Text deleted",
+  "arrive": "How do you feel as you arrive? (optional)",
+  "arriveSaved": "Noted. Say anything you like.",
+  "byLocal": "Replies are written in character by an AI model running on this site's own computer. It can be wrong and is not a therapist."
+ },
+ "voice": {
+  "title": "Voice note",
+  "start": "Record a voice note",
+  "asking": "Your browser is asking to use the microphone. It is only on while you record.",
+  "denied": "The microphone is blocked. Allow it in your browser's site settings, or type instead.",
+  "noMic": "No microphone was found. You can type instead.",
+  "unsupported": "This browser cannot record here. You can type instead.",
+  "recording": "Recording",
+  "paused": "Paused",
+  "preparing": "Preparing",
+  "ready": "Listen before you send",
+  "working": "Turning speech into text",
+  "pause": "Pause",
+  "resume": "Resume",
+  "stop": "Stop",
+  "preview": "Your recording",
+  "spoken": "Spoken language",
+  "send": "Send voice note",
+  "toText": "Turn into text",
+  "again": "Record again",
+  "delete": "Delete",
+  "firstTime": "This can take a little while, longer the first time.",
+  "kept": "If you send it, the sound is kept encrypted with this session.",
+  "notKept": "The sound is thrown away once it is text. You can change this in Settings.",
+  "yours": "Your voice note",
+  "spokenNote": "Spoken, {length}",
+  "deleteNote": "Delete this voice note",
+  "dropAudio": "Delete sound",
+  "dropText": "Delete text",
+  "dropBoth": "Delete both"
+ },
+ "history": {
+  "title": "History",
+  "text": "Only you can open these.",
+  "textOff": "History is off. Only sessions you choose to save appear here.",
+  "export": "Export my data",
+  "deleteAll": "Delete all",
+  "none": "Nothing saved yet.",
+  "first": "Begin a session",
+  "activity": "Activity",
+  "open": "Still open",
+  "deleteOne": "Delete session",
+  "shift": "{from} to {to}",
+  "notSaid": "not noted",
+  "sureAll": "Delete every session?",
+  "sureOne": "Delete this session?",
+  "sureText": "Messages and recordings are removed for good. This cannot be undone.",
+  "yes": "Delete for good",
+  "no": "Keep",
+  "back": "History",
+  "with": "With {name}",
+  "textRemoved": "Text deleted"
+ },
+ "settings": {
+  "title": "Settings",
+  "you": "You",
+  "save": "Save",
+  "saved": "Saved",
+  "look": "Language and appearance",
+  "companion": "Your usual companion",
+  "reminder": "Reminder",
+  "reminderOn": "Remind me each day",
+  "reminderHint": "A note on your overview after this time. For an alert on your phone, add it to your calendar.",
+  "time": "Time",
+  "calendar": "Add to calendar",
+  "privacy": "Privacy",
+  "dataHint": "If you withdraw this, nothing new can be stored. To remove what is already here, delete it below or in History.",
+  "noAi": "AI replies are not set up on this server. The built-in companion answers, and nothing you write leaves it.",
+  "password": "Password",
+  "current": "Current password",
+  "changePassword": "Change password",
+  "passwordDone": "Password changed. Other devices are signed out.",
+  "data": "Your data",
+  "dataText": "Download everything we hold about you, readable, in one file. Or remove it all.",
+  "export": "Download my data",
+  "close": "Delete my account",
+  "closeTitle": "Delete your account?",
+  "closeText": "Your sessions, moods, journal, recordings and encryption key are erased at once. We cannot bring them back.",
+  "closeButton": "Delete everything",
+  "speak": "Read replies aloud",
+  "localAi": "AI replies come from a free model running on this site's own computer. What you write is not sent to any AI company."
+ },
+ "admin": {
+  "title": "Admin",
+  "text": "Totals and the audit log. Personal content cannot be opened from here.",
+  "users": "Accounts",
+  "sessions": "Sessions",
+  "moods": "Moods",
+  "recordings": "Stored recordings",
+  "log": "Latest events",
+  "when": "When",
+  "what": "Event",
+  "outcome": "Outcome",
+  "who": "Account hash"
+ },
+ "missing": {
+  "title": "This trail goes cold",
+  "text": "The page you were looking for is not here.",
+  "home": "Back to the start",
+  "errorTitle": "Something went wrong",
+  "errorText": "What you saved is safe. Please try again.",
+  "retry": "Try again"
+ },
+ "privacy": {
+  "title": "Privacy policy",
+  "lead": "Mental health information is sensitive. This page says plainly what is stored, where it goes and how to remove it.",
+  "sections": [
+   {
+    "h": "What we store",
+    "b": "Your name, email and a protected form of your password. If you agree: your conversations, moods, journal entries, weekly steps and, only if you switch it on, voice recordings. We also store your settings and the choices you made about consent."
+   },
+   {
+    "h": "How it is protected",
+    "b": "Content is encrypted with a key that belongs to your account. The database itself refuses to show one person's rows to another. Whoever runs this server holds the master key, so this is not end-to-end encryption."
+   },
+   {
+    "h": "Voice",
+    "b": "The microphone is only on while you record. Speech is turned into text on this server. Sound is thrown away unless you choose to keep recordings, and it is never used to train models."
+   },
+   {
+    "h": "AI replies",
+    "b": "If AI is available and you allow it, the messages in your session are sent to Anthropic, which writes the reply and may keep them for up to 30 days under its own terms. Your name and email are not sent. If you do not allow it, a built-in companion answers on this server. If the site uses an AI model on its own computer, that model writes the replies and also checks messages for signs of danger. Nothing is sent to an AI company."
+   },
+   {
+    "h": "What we do not do",
+    "b": "No advertising, no analytics and no selling of data. The audit log records events such as signing in, never what you wrote. Cookies are used only for signing in, language, appearance, site style and time zone."
+   },
+   {
+    "h": "Your choices",
+    "b": "You can download everything, delete single messages, sessions, recordings or your whole account, and withdraw consent in Settings at any time. Sessions you do not save are deleted when they end, or a day later if you just leave."
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms of use",
+  "lead": "Please read this before you use MindEase.",
+  "sections": [
+   {
+    "h": "Supportive guidance only",
+    "b": "MindEase offers company, exercises and educational reading. It is not psychotherapy, medical advice, a diagnosis or a treatment, and it does not replace a licensed professional."
+   },
+   {
+    "h": "Not for emergencies",
+    "b": "Nobody watches conversations. If you or someone else is in danger, call your local emergency number or a crisis line."
+   },
+   {
+    "h": "Replies can be wrong",
+    "b": "Companions are characters. Replies come from prepared sentences or from an AI model and can miss what matters. Do not change medication or make serious decisions because of them."
+   },
+   {
+    "h": "Your account",
+    "b": "You must be 16 or older. Keep your password to yourself. Do not use MindEase to harm others or to try to reach other people's data."
+   },
+   {
+    "h": "Changes",
+    "b": "If these terms change in a way that matters, we will say so here with a new date."
+   }
+  ]
+ },
+ "look": {
+  "label": "Site style",
+  "premium": "Premium",
+  "calm": "Calm",
+  "playful": "Playful"
+ },
+ "home": {
+  "title": "Say it out loud. Someone kind is listening.",
+  "lead": "Talk or write to a companion whose style suits you, in English, Arabic, French or Spanish. Private, and at your pace.",
+  "see": "See how it works",
+  "howTitle": "How it works",
+  "how": [
+   {
+    "t": "Choose who is with you",
+    "d": "Four companions, four ways of talking. Change your mind any time."
+   },
+   {
+    "t": "Talk or type",
+    "d": "Record a voice note, listen back, then send it, or simply write."
+   },
+   {
+    "t": "See your week",
+    "d": "A weekly report shows how you have been, then you pick small steps for the next one."
+   }
+  ],
+  "peopleTitle": "Meet our characters",
+  "peopleText": "Same care, very different conversations.",
+  "read": "Read the profile",
+  "toolsTitle": "Small tools for ordinary days",
+  "toolsText": "Use one, use all, or just talk.",
+  "tools": [
+   {
+    "t": "Mood tracking",
+    "d": "Note how you feel in one tap and see what tends to lift you.",
+    "h": "/mood"
+   },
+   {
+    "t": "Weekly report",
+    "d": "Your seven days on one page, with suggestions you choose from.",
+    "h": "/week"
+   },
+   {
+    "t": "Guided breathing",
+    "d": "One, three or five slow minutes with your companion.",
+    "h": "/relax"
+   },
+   {
+    "t": "Private journal",
+    "d": "A gentle prompt when the page feels too empty.",
+    "h": "/journal"
+   },
+   {
+    "t": "Sourced reading",
+    "d": "Ten topics, with every source listed.",
+    "h": "/library"
+   }
+  ],
+  "trustTitle": "Private by design, honest about limits",
+  "trustText": "What you share here is sensitive, so you decide what happens to it.",
+  "trust": [
+   "Sessions and recordings are encrypted in storage",
+   "Recordings are never used to train models",
+   "Export or delete everything yourself",
+   "Urgent messages show real helplines"
+  ],
+  "trustLink": "How privacy works here",
+  "faqTitle": "Questions people ask",
+  "faq": [
+   {
+    "q": "Is this therapy?",
+    "a": "No. MindEase is supportive self-care. It never diagnoses, and it points you to licensed professionals and local helplines when you need more."
+   },
+   {
+    "q": "Who can read what I say?",
+    "a": "Sessions are encrypted in storage and no other user can open them. You choose whether to save them, and you can delete them at any time. Whoever runs this server holds the master key, so it is not end-to-end encryption."
+   },
+   {
+    "q": "Do I have to use my voice?",
+    "a": "No. Typing works everywhere. The microphone turns on only when you press it."
+   },
+   {
+    "q": "Can I change companion halfway?",
+    "a": "Yes. Switch during a session and your conversation stays."
+   }
+  ],
+  "lastTitle": "Ready when you are",
+  "lastText": "Pick a companion and say as little or as much as you like.",
+  "choose": "Choose a companion"
+ },
+ "about": {
+  "title": "A softer first step",
+  "lead": "Some days you need company before you need answers. MindEase is a place for those days.",
+  "doTitle": "What we do",
+  "do": "We combine four companions, simple exercises, a weekly look back and carefully sourced reading. Everything works in four languages, including Arabic from right to left.",
+  "notTitle": "What we do not do",
+  "not": "We do not diagnose, prescribe or treat. We do not want to be your only support. When a message sounds urgent, we show people you can call.",
+  "whoTitle": "Who is answering?",
+  "who": "The companions are computer programs that speak in character. They can be wrong, and no person is reading along."
+ },
+ "contact": {
+  "title": "Contact us",
+  "lead": "Questions, ideas or a problem with the site. We cannot answer emergencies.",
+  "name": "Your name",
+  "email": "Email",
+  "message": "Message",
+  "care": "Please leave out health details here. Sessions are the private place for those.",
+  "send": "Send message",
+  "doneTitle": "Message sent",
+  "doneText": "Thank you. If an answer is needed, it will come to the email you gave.",
+  "another": "Write another",
+  "nowTitle": "Need a person now?",
+  "nowText": "If you or someone else is in danger, call your local emergency number. The helpline page shows lines for your country first.",
+  "lines": "See helplines"
+ },
+ "sessions": {
+  "title": "Wellness sessions",
+  "lead": "A private talk with your companion. Choose how much guidance you want, and change it whenever you like.",
+  "choose": "Choose a companion",
+  "settle": "Set up a session",
+  "keep": "A session is saved only if you choose to save it."
+ },
+ "week": {
+  "title": "Weekly report",
+  "now": "This week so far",
+  "of": "Your week",
+  "range": "{from} to {to}",
+  "earlier": "Earlier week",
+  "later": "Later week",
+  "average": "Average mood",
+  "none": "No moods noted",
+  "steps5": "{n} out of 5",
+  "up": "{n} higher than the week before",
+  "down": "{n} lower than the week before",
+  "same": "Level with the week before",
+  "noted": "Days with a mood",
+  "days": "{n} of 7",
+  "sessions": "Conversations saved",
+  "exercises": "Exercises finished",
+  "pages": "Journal pages",
+  "curve": "Day by day",
+  "gap": "Nothing noted",
+  "empty": "Nothing noted this week yet. One tap a day is enough for a report.",
+  "emptyPast": "Nothing was noted this week. That is fine, a new one has begun.",
+  "note": "Note my mood",
+  "best": "Lightest day: {day}",
+  "hardest": "Heaviest day: {day}",
+  "shift": "After talking, your mood was on average {n} higher than when you arrived.",
+  "shiftDown": "After talking, your mood was on average {n} lower than when you arrived. If talking here leaves you heavier, someone you trust or a professional may be better company.",
+  "factors": "What was part of it",
+  "times": "{n, plural, one {once} other {{n} times}}",
+  "lifts": "On better days you noted",
+  "heavyTitle": "This was a heavy week",
+  "heavyText": "You do not have to carry it alone. Think about telling someone you trust. If the low days continue, a doctor or licensed professional can help.",
+  "heavyLink": "Find urgent help",
+  "about": "This report counts the moods you noted and the sessions you saved. It shows patterns, not causes, and it is not an assessment of your health.",
+  "pickTitle": "Small steps for the week ahead",
+  "pickText": "Choose up to three. They are ideas, not homework.",
+  "pick": "Start with these",
+  "picked": "Saved. Your steps are waiting in My space.",
+  "full": "Three is plenty. Remove one to choose another.",
+  "notYet": "Your first suggestions open on {date}, when this week ends.",
+  "next": "The next report and suggestions open on {date}.",
+  "planTitle": "Your small steps this week",
+  "today": "Done today",
+  "doneToday": "Done today, well done",
+  "tally": "{n, plural, one {1 day} other {{n} days}} so far",
+  "change": "Change my steps",
+  "went": "How your steps went",
+  "wentDays": "{n, plural, one {1 day} other {{n} days}}",
+  "open": "Open",
+  "reasons": {
+   "lift": "You noted this on better days",
+   "heavy": "For a heavy week",
+   "work": "Work or study came up often",
+   "conflict": "There was conflict this week",
+   "news": "The news weighed on you",
+   "people": "People were not in your notes",
+   "tired": "Good sleep was not in your notes",
+   "usual": "Suits most weeks"
+  },
+  "steps": {
+   "breathe": {
+    "t": "Two slow minutes",
+    "d": "In for four, out for six, once a day."
+   },
+   "walk": {
+    "t": "A short walk",
+    "d": "Ten minutes outside, without a destination."
+   },
+   "sleep": {
+    "t": "A calmer bedtime",
+    "d": "Same hour, screens away half an hour before."
+   },
+   "journal": {
+    "t": "Three lines in the journal",
+    "d": "What happened, what you felt, what you need."
+   },
+   "people": {
+    "t": "Reach one person",
+    "d": "A short message or a call to someone you trust."
+   },
+   "pause": {
+    "t": "One real pause",
+    "d": "Fifteen minutes in the working day with nothing to do."
+   },
+   "news": {
+    "t": "News once a day",
+    "d": "Pick one time for it and leave the rest of the day alone."
+   },
+   "create": {
+    "t": "Make something small",
+    "d": "Cook, draw, plant or repair. It does not have to be good."
+   },
+   "ground": {
+    "t": "Five senses",
+    "d": "Come back to the room when your head gets loud."
+   },
+   "rest": {
+    "t": "Rest without earning it",
+    "d": "Half an hour that has no purpose."
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+[
+{"country":"EG","emergency":"123","line":"16328","hours":"24/7","source":"https://www.emro.who.int/egy/egypt-news/egypt-launches-the-first-national-electronic-mental-health-platform-for-free.html","names":{"en":"Egypt: Mental Health Secretariat","ar":"مصر: الأمانة العامة للصحة النفسية","fr":"Égypte : secrétariat de la santé mentale","es":"Egipto: Secretaría de Salud Mental"}},
+{"country":"US","emergency":"911","line":"988","hours":"24/7","source":"https://988lifeline.org","names":{"en":"United States: 988 Lifeline","ar":"الولايات المتحدة: خط 988","fr":"États-Unis : 988 Lifeline","es":"Estados Unidos: Línea 988"}},
+{"country":"GB","emergency":"999","line":"116 123","hours":"24/7","source":"https://www.samaritans.org","names":{"en":"UK and Ireland: Samaritans","ar":"المملكة المتحدة وأيرلندا: Samaritans","fr":"Royaume-Uni et Irlande : Samaritans","es":"Reino Unido e Irlanda: Samaritans"}},
+{"country":"FR","emergency":"112","line":"3114","hours":"24/7","source":"https://3114.fr","names":{"en":"France: 3114 suicide prevention","ar":"فرنسا: الخط الوطني 3114","fr":"France : numéro national 3114","es":"Francia: línea nacional 3114"}},
+{"country":"ES","emergency":"112","line":"024","hours":"24/7","source":"https://www.sanidad.gob.es/linea024/home.htm","names":{"en":"Spain: Línea 024","ar":"إسبانيا: خط 024","fr":"Espagne : ligne 024","es":"España: Línea 024"}}
+]

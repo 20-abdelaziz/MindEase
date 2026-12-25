@@ -1,0 +1,665 @@
+{
+ "en": {
+  "keywords": {
+   "panic": [
+    "panic",
+    "can't breathe",
+    "cant breathe",
+    "heart racing",
+    "heart is racing"
+   ],
+   "sleep": [
+    "sleep",
+    "insomnia",
+    "awake",
+    "nightmare",
+    "tired at night"
+   ],
+   "loneliness": [
+    "lonely",
+    "alone",
+    "no friends",
+    "isolated",
+    "nobody"
+   ],
+   "exhaustion": [
+    "exhausted",
+    "burnt out",
+    "burned out",
+    "burnout",
+    "drained",
+    "worn out"
+   ],
+   "selfesteem": [
+    "worthless",
+    "not good enough",
+    "ugly",
+    "failure",
+    "hate myself",
+    "stupid",
+    "useless"
+   ],
+   "thoughts": [
+    "overthink",
+    "negative thought",
+    "can't stop thinking",
+    "worst case",
+    "what if"
+   ],
+   "anxiety": [
+    "anxious",
+    "anxiety",
+    "worried",
+    "worry",
+    "nervous",
+    "afraid",
+    "scared"
+   ],
+   "depression": [
+    "depressed",
+    "sad",
+    "empty",
+    "hopeless",
+    "crying",
+    "cry",
+    "down",
+    "no energy"
+   ],
+   "regulation": [
+    "angry",
+    "anger",
+    "snapped",
+    "furious",
+    "yelled",
+    "shouted",
+    "lost my temper"
+   ],
+   "stress": [
+    "stress",
+    "pressure",
+    "deadline",
+    "exam",
+    "work",
+    "too much",
+    "overwhelmed",
+    "boss"
+   ]
+  },
+  "reflect": {
+   "panic": "It sounds as if your body sounded an alarm, and that can be truly frightening.",
+   "sleep": "Nights without rest make everything feel louder the next day.",
+   "loneliness": "Feeling alone can hurt even when people are nearby.",
+   "exhaustion": "You sound worn right through, as if you have been running on empty for a while.",
+   "selfesteem": "Those are hard words to carry about yourself.",
+   "thoughts": "Your mind sounds busy, going round the same track again and again.",
+   "anxiety": "It sounds as if worry has been taking up a lot of room.",
+   "depression": "There is a lot of sadness in what you are saying.",
+   "regulation": "Something hit a nerve, and the feeling came out strong.",
+   "stress": "That is a lot of pressure on one person.",
+   "general": "I can tell this matters to you."
+  },
+  "advice": {
+   "panic": [
+    "When the wave comes, try breathing out longer than you breathe in, for one minute. It will pass, and you can let it.",
+    "You could name five things you can see right now, slowly. It gives your mind something steady to hold."
+   ],
+   "sleep": [
+    "Tonight you could write tomorrow's worries on paper before bed, then close the notebook.",
+    "You could try leaving your phone outside the bedroom for the last half hour."
+   ],
+   "loneliness": [
+    "You could send one short message to someone you trust. \"Thinking of you\" is enough.",
+    "Is there one place where people gather for something you enjoy? Just looking it up counts as a step."
+   ],
+   "exhaustion": [
+    "Choose one thing on your list that can wait until next week, and let it wait.",
+    "You could protect ten minutes today where nobody needs anything from you."
+   ],
+   "selfesteem": [
+    "Try writing one thing you did this week that took effort, however small.",
+    "If a friend said this about themselves, what would you tell them? You could say that to yourself, just once."
+   ],
+   "thoughts": [
+    "Write the thought down, then beside it write what you know for certain. The two are often different sizes.",
+    "You could set aside ten minutes for worrying later today, and gently postpone the thoughts until then."
+   ],
+   "anxiety": [
+    "Pick the one worry you can act on today, and write only its next small step.",
+    "A slow walk, even around the room, can help your body use up some of that alarm."
+   ],
+   "depression": [
+    "One small thing is enough today: open a window, or have a glass of water.",
+    "You could plan one tiny pleasant thing for tomorrow and tell someone about it."
+   ],
+   "regulation": [
+    "Before replying to anyone, you could step away and take six slow breaths.",
+    "When it is quieter, you could tell them \"I was overwhelmed\", without explaining more."
+   ],
+   "stress": [
+    "Write everything down, then circle only the one thing that truly must happen today.",
+    "You could ask one person for one specific piece of help."
+   ],
+   "general": [
+    "What is the smallest part of this you could influence today? We could start there.",
+    "You could take two minutes away from it, then come back and look again."
+   ]
+  },
+  "guided": [
+   "Let us start by naming it. If this feeling had a single word, which would you choose?",
+   "Now notice your body. Where does that feeling sit: chest, stomach, jaw, shoulders?",
+   "Let us breathe together. In for four, hold for four, out for six. Come back when you are ready. [[BREATHE]]",
+   "Welcome back. Look around and tell me three things you can see and one sound you can hear.",
+   "Try finishing this sentence in writing: \"What I needed today was...\" [[JOURNAL]]",
+   "Is there a thought that keeps returning? Tell me the thought, and one thing that does not quite fit it.",
+   "Last step: choose one small habit for tomorrow, so small that it is almost impossible to miss. What will it be?"
+  ],
+  "guidedDone": "We have walked through every step together. You can repeat the breathing, or tell me what feels different now.",
+  "short": "I am here. Tell me a little more, whenever you are ready.",
+  "thanks": "You are welcome. I am glad you are here.",
+  "human": "You have shared a lot here. Is there someone in your life you could tell a part of this to? You deserve company beyond a screen.",
+  "crisis": "I am really glad you told me. What you are describing is serious, and you deserve a real person with you right now. Please call one of the numbers below, or your local emergency number. If you can, move away from anything you could use to hurt yourself and go to someone you trust. Is there someone near you now?",
+  "medicine": "Please do not start, stop or change a medicine on your own: ask your doctor or pharmacist first, even if you feel better."
+ },
+ "ar": {
+  "keywords": {
+   "panic": [
+    "هلع",
+    "مش قادر اتنفس",
+    "لا استطيع التنفس",
+    "قلبي بيدق",
+    "ضربات قلبي",
+    "نوبه"
+   ],
+   "sleep": [
+    "نوم",
+    "انام",
+    "ارق",
+    "صاحي",
+    "سهران",
+    "كابوس",
+    "كوابيس"
+   ],
+   "loneliness": [
+    "وحيد",
+    "وحده",
+    "لوحدي",
+    "وحدي",
+    "مليش حد",
+    "ليس لدي احد",
+    "معزول"
+   ],
+   "exhaustion": [
+    "مرهق",
+    "منهك",
+    "استنزاف",
+    "مستنزف",
+    "تعبان اوي",
+    "تعبت",
+    "طاقتي خلصت"
+   ],
+   "selfesteem": [
+    "فاشل",
+    "مليش لازمه",
+    "بلا قيمه",
+    "بكره نفسي",
+    "اكره نفسي",
+    "غبي",
+    "قبيح",
+    "مش كفايه"
+   ],
+   "thoughts": [
+    "افكار سلبيه",
+    "بفكر كتير",
+    "افكر كثيرا",
+    "تفكير زياده",
+    "مش قادر ابطل تفكير",
+    "اسوا"
+   ],
+   "anxiety": [
+    "قلق",
+    "قلقان",
+    "خايف",
+    "خائف",
+    "متوتر",
+    "توتر"
+   ],
+   "depression": [
+    "مكتئب",
+    "اكتئاب",
+    "حزين",
+    "زعلان",
+    "فاضي",
+    "ببكي",
+    "بعيط",
+    "ابكي",
+    "يائس",
+    "مخنوق"
+   ],
+   "regulation": [
+    "غضب",
+    "غاضب",
+    "متعصب",
+    "عصبي",
+    "زعقت",
+    "صرخت",
+    "انفجرت"
+   ],
+   "stress": [
+    "ضغط",
+    "مضغوط",
+    "امتحان",
+    "شغل",
+    "عمل",
+    "مدير",
+    "كتير عليا",
+    "مذاكره"
+   ]
+  },
+  "reflect": {
+   "panic": "يبدو أن جسدك أطلق إنذارًا قويًا، وهذا مخيف فعلًا.",
+   "sleep": "الليالي بلا راحة تجعل كل شيء أعلى صوتًا في اليوم التالي.",
+   "loneliness": "الشعور بالوحدة يؤلم حتى حين يكون الناس قريبين.",
+   "exhaustion": "يبدو أنك مرهق حتى الأعماق، كأنك تعمل بلا طاقة منذ فترة.",
+   "selfesteem": "هذه كلمات قاسية تحملها عن نفسك.",
+   "thoughts": "يبدو ذهنك مشغولًا، يدور في المسار نفسه مرة بعد مرة.",
+   "anxiety": "يبدو أن القلق أخذ مساحة كبيرة في يومك.",
+   "depression": "في كلامك حزن كثير.",
+   "regulation": "شيء ما لمس وترًا حساسًا فخرج الشعور قويًا.",
+   "stress": "هذا ضغط كبير على شخص واحد.",
+   "general": "أشعر أن هذا الأمر مهم لك."
+  },
+  "advice": {
+   "panic": [
+    "حين تأتي الموجة، جرّب أن يكون الزفير أطول من الشهيق لمدة دقيقة. ستمر، ويمكنك أن تتركها تمر.",
+    "يمكنك أن تسمّي ببطء خمسة أشياء تراها الآن، فهذا يعطي ذهنك شيئًا ثابتًا يتمسك به."
+   ],
+   "sleep": [
+    "يمكنك الليلة أن تكتب هموم الغد على ورقة قبل النوم ثم تغلق الدفتر.",
+    "جرّب أن تترك هاتفك خارج الغرفة في آخر نصف ساعة."
+   ],
+   "loneliness": [
+    "يمكنك إرسال رسالة قصيرة إلى شخص تثق به. يكفي أن تقول «خطرت على بالي».",
+    "هل هناك مكان يجتمع فيه الناس حول شيء تحبه؟ مجرد البحث عنه خطوة."
+   ],
+   "exhaustion": [
+    "اختر شيئًا واحدًا من قائمتك يمكنه الانتظار للأسبوع القادم، ودعه ينتظر.",
+    "يمكنك أن تحجز عشر دقائق اليوم لا يحتاج فيها أحد منك شيئًا."
+   ],
+   "selfesteem": [
+    "جرّب أن تكتب شيئًا واحدًا بذلت فيه جهدًا هذا الأسبوع، مهما كان صغيرًا.",
+    "لو قال صديق هذا عن نفسه، ماذا كنت ستقول له؟ يمكنك أن تقوله لنفسك مرة واحدة."
+   ],
+   "thoughts": [
+    "اكتب الفكرة، وبجانبها اكتب ما تعرفه يقينًا. كثيرًا ما يختلف حجمهما.",
+    "يمكنك تخصيص عشر دقائق للقلق لاحقًا اليوم، وتأجيل الأفكار برفق حتى ذلك الوقت."
+   ],
+   "anxiety": [
+    "اختر همًا واحدًا يمكنك التصرف فيه اليوم، واكتب خطوته الصغيرة التالية فقط.",
+    "مشي بطيء، ولو داخل الغرفة، يساعد جسدك على تفريغ جزء من هذا التوتر."
+   ],
+   "depression": [
+    "شيء صغير واحد يكفي اليوم: افتح نافذة أو اشرب كوب ماء.",
+    "يمكنك أن تخطط لشيء لطيف صغير غدًا، وأن تخبر أحدًا به."
+   ],
+   "regulation": [
+    "قبل أن ترد على أحد، يمكنك أن تبتعد قليلًا وتأخذ ستة أنفاس بطيئة.",
+    "حين تهدأ الأمور، يمكنك أن تقول «كنت مضغوطًا» دون شرح أكثر."
+   ],
+   "stress": [
+    "اكتب كل شيء، ثم ضع دائرة حول الشيء الوحيد الذي لا بد أن يتم اليوم.",
+    "يمكنك أن تطلب من شخص واحد مساعدة محددة واحدة."
+   ],
+   "general": [
+    "ما أصغر جزء من هذا يمكنك التأثير فيه اليوم؟ يمكننا أن نبدأ من هناك.",
+    "يمكنك أن تبتعد عنه دقيقتين ثم تعود وتنظر من جديد."
+   ]
+  },
+  "guided": [
+   "لنبدأ بتسمية الشعور. لو كان له اسم من كلمة واحدة، فماذا تختار؟",
+   "الآن لاحظ جسدك. أين يستقر هذا الشعور: الصدر، المعدة، الفك، الكتفان؟",
+   "لنتنفس معًا. شهيق أربع عدّات، احبس أربعًا، زفير ست. عد حين تكون مستعدًا. [[BREATHE]]",
+   "أهلًا بعودتك. انظر حولك وأخبرني بثلاثة أشياء تراها وصوت واحد تسمعه.",
+   "جرّب إكمال هذه الجملة كتابةً: «ما احتجته اليوم هو...» [[JOURNAL]]",
+   "هل هناك فكرة تعود إليك باستمرار؟ أخبرني بها، وبشيء واحد لا يتفق معها تمامًا.",
+   "الخطوة الأخيرة: اختر عادة صغيرة للغد، صغيرة لدرجة يصعب معها ألا تفعلها. ماذا ستكون؟"
+  ],
+  "guidedDone": "مررنا بكل الخطوات معًا. يمكنك إعادة التنفس، أو أخبرني ما الذي تغيّر الآن.",
+  "short": "أنا هنا. أخبرني بالمزيد حين تكون مستعدًا.",
+  "thanks": "على الرحب والسعة. سعيد بوجودك هنا.",
+  "human": "لقد شاركت الكثير هنا. هل في حياتك من يمكنك أن تخبره بجزء من هذا؟ أنت تستحق رفقة أبعد من الشاشة.",
+  "crisis": "شكرًا من القلب لأنك أخبرتني. ما تصفه أمر جاد، وتستحق أن يكون معك إنسان حقيقي الآن. اتصل من فضلك بأحد الأرقام أدناه أو برقم الطوارئ المحلي. إن استطعت، ابتعد عن أي شيء قد تؤذي به نفسك واذهب إلى شخص تثق به. هل هناك أحد قريب منك الآن؟",
+  "medicine": "من فضلك لا تبدأ دواءً ولا توقفه ولا تغيّر جرعته من نفسك. اسأل طبيبك أو الصيدلي أولًا، حتى لو كنت تشعر بتحسن."
+ },
+ "fr": {
+  "keywords": {
+   "panic": [
+    "panique",
+    "peux pas respirer",
+    "peux plus respirer",
+    "coeur qui bat",
+    "coeur s'emballe"
+   ],
+   "sleep": [
+    "dormir",
+    "dors",
+    "sommeil",
+    "insomnie",
+    "reveille",
+    "cauchemar"
+   ],
+   "loneliness": [
+    "seul",
+    "seule",
+    "solitude",
+    "isole",
+    "pas d'amis",
+    "personne"
+   ],
+   "exhaustion": [
+    "epuise",
+    "burn out",
+    "burnout",
+    "vide de tout",
+    "a bout",
+    "lessive"
+   ],
+   "selfesteem": [
+    "nul",
+    "nulle",
+    "incapable",
+    "moche",
+    "me deteste",
+    "rate tout",
+    "bon a rien",
+    "bonne a rien"
+   ],
+   "thoughts": [
+    "pensees negatives",
+    "je rumine",
+    "rumine",
+    "arrete pas de penser",
+    "et si",
+    "le pire"
+   ],
+   "anxiety": [
+    "angoisse",
+    "anxieux",
+    "anxieuse",
+    "inquiet",
+    "inquiete",
+    "peur",
+    "nerveux"
+   ],
+   "depression": [
+    "deprime",
+    "triste",
+    "vide",
+    "pleure",
+    "desespoir",
+    "pas d'energie",
+    "plus envie"
+   ],
+   "regulation": [
+    "colere",
+    "enerve",
+    "crie",
+    "hurle",
+    "furieux",
+    "furieuse"
+   ],
+   "stress": [
+    "stress",
+    "pression",
+    "examen",
+    "travail",
+    "boulot",
+    "deborde",
+    "trop de choses",
+    "patron"
+   ]
+  },
+  "reflect": {
+   "panic": "On dirait que ton corps a déclenché une alarme, et c'est vraiment effrayant.",
+   "sleep": "Les nuits sans repos rendent tout plus bruyant le lendemain.",
+   "loneliness": "Se sentir seul fait mal, même quand il y a du monde autour.",
+   "exhaustion": "Tu sembles usé jusqu'au fond, comme si tu avançais sans réserve depuis un moment.",
+   "selfesteem": "Ce sont des mots durs à porter sur soi-même.",
+   "thoughts": "Ton esprit a l'air occupé, à refaire sans cesse le même tour.",
+   "anxiety": "On dirait que l'inquiétude prend beaucoup de place.",
+   "depression": "Il y a beaucoup de tristesse dans ce que tu dis.",
+   "regulation": "Quelque chose a touché un point sensible, et l'émotion est sortie fort.",
+   "stress": "C'est beaucoup de pression pour une seule personne.",
+   "general": "Je sens que c'est important pour toi."
+  },
+  "advice": {
+   "panic": [
+    "Quand la vague arrive, essaie d'expirer plus longtemps que tu n'inspires, pendant une minute. Elle passera, tu peux la laisser passer.",
+    "Tu peux nommer lentement cinq choses que tu vois. Cela donne à ton esprit un point d'appui."
+   ],
+   "sleep": [
+    "Ce soir, tu peux écrire les soucis de demain sur papier, puis fermer le carnet.",
+    "Tu peux essayer de laisser ton téléphone hors de la chambre la dernière demi-heure."
+   ],
+   "loneliness": [
+    "Tu peux envoyer un court message à quelqu'un de confiance. « Je pense à toi » suffit.",
+    "Y a-t-il un lieu où l'on se retrouve autour d'une chose que tu aimes ? Le chercher est déjà un pas."
+   ],
+   "exhaustion": [
+    "Choisis une chose de ta liste qui peut attendre la semaine prochaine, et laisse-la attendre.",
+    "Tu peux protéger dix minutes aujourd'hui où personne n'attend rien de toi."
+   ],
+   "selfesteem": [
+    "Essaie d'écrire une chose qui t'a demandé un effort cette semaine, même petite.",
+    "Si un ami disait cela de lui-même, que lui répondrais-tu ? Tu peux te le dire, juste une fois."
+   ],
+   "thoughts": [
+    "Écris la pensée, puis à côté ce que tu sais avec certitude. Les deux n'ont souvent pas la même taille.",
+    "Tu peux réserver dix minutes aux soucis plus tard, et y renvoyer doucement les pensées d'ici là."
+   ],
+   "anxiety": [
+    "Choisis le souci sur lequel tu peux agir aujourd'hui, et n'écris que son prochain petit pas.",
+    "Une marche lente, même dans la pièce, aide le corps à évacuer un peu l'alarme."
+   ],
+   "depression": [
+    "Une petite chose suffit aujourd'hui : ouvrir une fenêtre, boire un verre d'eau.",
+    "Tu peux prévoir une minuscule chose agréable pour demain, et en parler à quelqu'un."
+   ],
+   "regulation": [
+    "Avant de répondre à qui que ce soit, tu peux t'éloigner et prendre six respirations lentes.",
+    "Quand ce sera plus calme, tu peux dire « j'étais dépassé », sans expliquer davantage."
+   ],
+   "stress": [
+    "Écris tout, puis entoure la seule chose qui doit vraiment être faite aujourd'hui.",
+    "Tu peux demander à une personne une aide précise."
+   ],
+   "general": [
+    "Quelle est la plus petite partie de tout cela sur laquelle tu peux agir aujourd'hui ? On peut commencer là.",
+    "Tu peux t'en éloigner deux minutes, puis revenir regarder."
+   ]
+  },
+  "guided": [
+   "Commençons par nommer. Si cette émotion tenait en un seul mot, lequel choisirais-tu ?",
+   "Observe maintenant ton corps. Où se loge-t-elle : poitrine, ventre, mâchoire, épaules ?",
+   "Respirons ensemble. Inspire quatre temps, retiens quatre, expire six. Reviens quand tu es prêt. [[BREATHE]]",
+   "Bon retour. Regarde autour de toi : dis-moi trois choses que tu vois et un son que tu entends.",
+   "Essaie de terminer cette phrase par écrit : « Ce dont j'avais besoin aujourd'hui, c'était... » [[JOURNAL]]",
+   "Une pensée revient-elle souvent ? Dis-la-moi, avec une chose qui ne colle pas tout à fait avec elle.",
+   "Dernier pas : choisis une petite habitude pour demain, si petite qu'on peut difficilement la manquer. Laquelle ?"
+  ],
+  "guidedDone": "Nous avons parcouru toutes les étapes. Tu peux refaire la respiration, ou me dire ce qui a changé.",
+  "short": "Je suis là. Dis-m'en un peu plus, quand tu veux.",
+  "thanks": "Avec plaisir. Je suis content que tu sois là.",
+  "human": "Tu as beaucoup partagé ici. Y a-t-il quelqu'un à qui tu pourrais en confier une partie ? Tu mérites une présence au-delà d'un écran.",
+  "crisis": "Je suis vraiment content que tu me l'aies dit. Ce que tu décris est grave, et tu mérites d'avoir une vraie personne avec toi maintenant. Appelle s'il te plaît l'un des numéros ci-dessous ou les urgences. Si tu le peux, éloigne-toi de tout ce qui pourrait te blesser et rejoins quelqu'un de confiance. Y a-t-il quelqu'un près de toi ?",
+  "medicine": "S'il te plaît, ne commence, n'arrête et ne change pas un médicament de toi-même : demande d'abord à ton médecin ou à ton pharmacien, même si tu te sens mieux."
+ },
+ "es": {
+  "keywords": {
+   "panic": [
+    "panico",
+    "no puedo respirar",
+    "corazon acelerado",
+    "corazon a mil"
+   ],
+   "sleep": [
+    "dormir",
+    "duermo",
+    "sueno",
+    "insomnio",
+    "despierto",
+    "pesadilla"
+   ],
+   "loneliness": [
+    "solo",
+    "sola",
+    "soledad",
+    "sin amigos",
+    "aislado",
+    "aislada",
+    "nadie"
+   ],
+   "exhaustion": [
+    "agotado",
+    "agotada",
+    "quemado",
+    "quemada",
+    "burnout",
+    "sin fuerzas",
+    "no doy mas"
+   ],
+   "selfesteem": [
+    "no valgo",
+    "inutil",
+    "feo",
+    "fea",
+    "fracaso",
+    "me odio",
+    "tonto",
+    "tonta",
+    "no soy suficiente"
+   ],
+   "thoughts": [
+    "pensamientos negativos",
+    "no paro de pensar",
+    "le doy vueltas",
+    "y si",
+    "lo peor"
+   ],
+   "anxiety": [
+    "ansiedad",
+    "ansioso",
+    "ansiosa",
+    "preocupado",
+    "preocupada",
+    "miedo",
+    "nervioso",
+    "nerviosa"
+   ],
+   "depression": [
+    "deprimido",
+    "deprimida",
+    "triste",
+    "vacio",
+    "llorar",
+    "lloro",
+    "sin esperanza",
+    "sin energia"
+   ],
+   "regulation": [
+    "enfado",
+    "enfadado",
+    "enfadada",
+    "rabia",
+    "grite",
+    "furioso",
+    "furiosa",
+    "enojado",
+    "enojada"
+   ],
+   "stress": [
+    "estres",
+    "presion",
+    "examen",
+    "trabajo",
+    "jefe",
+    "demasiado",
+    "abrumado",
+    "abrumada"
+   ]
+  },
+  "reflect": {
+   "panic": "Parece que tu cuerpo encendió una alarma, y eso asusta de verdad.",
+   "sleep": "Las noches sin descanso hacen que todo suene más fuerte al día siguiente.",
+   "loneliness": "Sentirse solo duele, incluso con gente cerca.",
+   "exhaustion": "Suena a un cansancio muy hondo, como si llevaras tiempo sin reservas.",
+   "selfesteem": "Son palabras duras para llevarlas sobre ti.",
+   "thoughts": "Tu mente parece ocupada, dando vueltas por el mismo camino.",
+   "anxiety": "Parece que la preocupación está ocupando mucho sitio.",
+   "depression": "Hay mucha tristeza en lo que cuentas.",
+   "regulation": "Algo tocó un punto sensible y la emoción salió con fuerza.",
+   "stress": "Es mucha presión para una sola persona.",
+   "general": "Noto que esto te importa."
+  },
+  "advice": {
+   "panic": [
+    "Cuando llegue la ola, prueba a soltar el aire más lento de lo que lo tomas, durante un minuto. Pasará, y puedes dejar que pase.",
+    "Puedes nombrar despacio cinco cosas que ves. Le da a tu mente algo firme a lo que agarrarse."
+   ],
+   "sleep": [
+    "Esta noche puedes escribir en papel las preocupaciones de mañana y cerrar el cuaderno.",
+    "Puedes probar a dejar el móvil fuera del cuarto la última media hora."
+   ],
+   "loneliness": [
+    "Puedes enviar un mensaje corto a alguien de confianza. «Me acordé de ti» basta.",
+    "¿Hay algún lugar donde la gente se reúna por algo que te gusta? Buscarlo ya es un paso."
+   ],
+   "exhaustion": [
+    "Elige una cosa de tu lista que pueda esperar a la semana que viene, y deja que espere.",
+    "Puedes reservar diez minutos hoy en los que nadie necesite nada de ti."
+   ],
+   "selfesteem": [
+    "Prueba a escribir una cosa que te costó esfuerzo esta semana, por pequeña que sea.",
+    "Si un amigo dijera eso de sí mismo, ¿qué le dirías? Puedes decírtelo a ti, solo una vez."
+   ],
+   "thoughts": [
+    "Escribe el pensamiento y, al lado, lo que sabes con certeza. Muchas veces no tienen el mismo tamaño.",
+    "Puedes reservar diez minutos para preocuparte más tarde y aplazar los pensamientos hasta entonces."
+   ],
+   "anxiety": [
+    "Elige la preocupación sobre la que puedas actuar hoy y escribe solo su siguiente paso.",
+    "Caminar despacio, aunque sea por la habitación, ayuda al cuerpo a gastar parte de esa alarma."
+   ],
+   "depression": [
+    "Hoy basta una cosa pequeña: abrir una ventana o beber un vaso de agua.",
+    "Puedes planear algo agradable y diminuto para mañana, y contárselo a alguien."
+   ],
+   "regulation": [
+    "Antes de responder a nadie, puedes apartarte y respirar despacio seis veces.",
+    "Cuando haya más calma, puedes decir «me desbordé», sin explicar más."
+   ],
+   "stress": [
+    "Escríbelo todo y rodea solo lo que de verdad tiene que pasar hoy.",
+    "Puedes pedir a una persona una ayuda concreta."
+   ],
+   "general": [
+    "¿Cuál es la parte más pequeña de esto en la que puedes influir hoy? Podemos empezar por ahí.",
+    "Puedes alejarte dos minutos y volver a mirarlo."
+   ]
+  },
+  "guided": [
+   "Empecemos por ponerle nombre. Si esta emoción cupiera en una palabra, ¿cuál elegirías?",
+   "Ahora observa tu cuerpo. ¿Dónde se queda: pecho, estómago, mandíbula, hombros?",
+   "Respiremos juntos. Inhala cuatro, sostén cuatro, exhala seis. Vuelve cuando quieras. [[BREATHE]]",
+   "Hola de nuevo. Mira alrededor y dime tres cosas que ves y un sonido que oyes.",
+   "Prueba a terminar esta frase por escrito: «Lo que necesitaba hoy era...» [[JOURNAL]]",
+   "¿Hay un pensamiento que vuelve? Cuéntamelo, junto con algo que no encaje del todo con él.",
+   "Último paso: elige un hábito pequeño para mañana, tan pequeño que sea difícil no hacerlo. ¿Cuál será?"
+  ],
+  "guidedDone": "Hemos recorrido todos los pasos. Puedes repetir la respiración o contarme qué notas distinto.",
+  "short": "Estoy aquí. Cuéntame un poco más cuando quieras.",
+  "thanks": "De nada. Me alegra que estés aquí.",
+  "human": "Has compartido mucho aquí. ¿Hay alguien a quien puedas contarle una parte? Mereces compañía más allá de una pantalla.",
+  "crisis": "Me alegra mucho que me lo hayas dicho. Lo que describes es serio, y mereces tener a una persona de verdad contigo ahora. Llama por favor a uno de los números de abajo o a emergencias. Si puedes, aléjate de cualquier cosa con la que pudieras hacerte daño y ve con alguien de confianza. ¿Hay alguien cerca de ti ahora?",
+  "medicine": "Por favor, no empieces, dejes ni cambies un medicamento por tu cuenta: pregunta antes a tu médico o farmacéutico, aunque te sientas mejor."
+ }
+}

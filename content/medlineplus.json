@@ -1,0 +1,2536 @@
+{
+ "file": "https://medlineplus.gov/xml/mplus_topics_2026-12-24.xml",
+ "retrieved": "2026-12-24",
+ "topics": {
+  "Ansiedad": {
+   "url": "https://medlineplus.gov/spanish/anxiety.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es la ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "La ansiedad es un sentimiento de miedo, temor e inquietud. Puede hacer que sude, se sienta inquieto y tenso, y tener palpitaciones. Puede ser una reacción normal al estrés. Por ejemplo, puede sentirse ansioso cuando se enfrenta a un problema difícil en el trabajo, antes de tomar un examen o antes de tomar una decisión importante. Si bien la ansiedad puede ayudar a enfrentar una situación, además de darle un impulso de energía o ayudarle a concentrarse, para las personas con trastornos de ansiedad el miedo no es temporal y puede ser abrumadora."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Qué son los trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Los trastornos de ansiedad son afecciones en las que la ansiedad no desaparece y puede empeorar con el tiempo. Los síntomas pueden interferir con las actividades diarias, como el desempeño en el trabajo, la escuela y las relaciones entre personas."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los tipos de trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Existen varios tipos de trastornos de ansiedad, incluyendo:"
+    },
+    {
+     "kind": "item",
+     "text": "Trastorno de ansiedad generalizada: Las personas con este trastorno se preocupan por problemas comunes como la salud, el dinero, el trabajo y la familia. Pero sus preocupaciones son excesivas y las tienen casi todos los días durante al menos 6 meses"
+    },
+    {
+     "kind": "item",
+     "text": "Trastorno de pánico: Las personas con trastorno de pánico sufren de ataques de pánico. Estos son repentinos y repetidos momentos de miedo intenso sin haber un peligro aparente. Los ataques se producen rápidamente y pueden durar varios minutos o más"
+    },
+    {
+     "kind": "item",
+     "text": "Fobias: Las personas con fobias tienen un miedo intenso a algo que representa poco o ningún peligro real. Su miedo puede ser por arañas, volar, ir a lugares concurridos o estar en situaciones sociales (conocida como ansiedad social)"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Qué causa los trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "No se conoce la causa de la ansiedad. Factores como la genética, la biología y química del cerebro, el estrés y su entorno pueden tener un rol."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Quién está en riesgo de tener trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Los factores de riesgo para los diferentes tipos de trastornos de ansiedad pueden variar. Por ejemplo, el trastorno de ansiedad generalizada y las fobias son más comunes en las mujeres, pero la ansiedad social afecta a hombres y mujeres por igual. Existen algunos factores de riesgo generales para todos los tipos de trastornos de ansiedad, incluyendo:"
+    },
+    {
+     "kind": "item",
+     "text": "Ciertos rasgos de personalidad, como ser tímido o retraído cuando está en situaciones nuevas o conoce personas nuevas"
+    },
+    {
+     "kind": "item",
+     "text": "Eventos traumáticos en la primera infancia o la edad adulta"
+    },
+    {
+     "kind": "item",
+     "text": "Antecedentes familiares de ansiedad u otros trastornos mentales"
+    },
+    {
+     "kind": "item",
+     "text": "Algunas afecciones de salud física, como problemas de tiroides o arritmia"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los síntomas de los trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Los diferentes tipos de trastornos de ansiedad pueden tener síntomas diferentes. Pero todos muestran una combinación de:"
+    },
+    {
+     "kind": "item",
+     "text": "Pensamientos o creencias ansiosos difíciles de controlar: Le hacen sentir inquieto y tenso e interfieren con su vida diaria. No desaparecen y pueden empeorar con el tiempo"
+    },
+    {
+     "kind": "item",
+     "text": "Síntomas físicos, como latidos cardíacos fuertes o rápidos, dolores y molestias inexplicables, mareos y falta de aire"
+    },
+    {
+     "kind": "item",
+     "text": "Cambios en el comportamiento, como evitar las actividades cotidianas que solía hacer"
+    },
+    {
+     "kind": "text",
+     "text": "El uso de cafeína, otras sustancias y ciertos medicamentos pueden empeorar sus síntomas."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo se diagnostican los trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Para diagnosticar los trastornos de ansiedad, su profesional de la salud le preguntará sobre sus síntomas e historial médico. También es posible que le hagan un examen físico y pruebas de laboratorio para verificar que otro problema de salud no sea la causa de sus síntomas."
+    },
+    {
+     "kind": "text",
+     "text": "Si no tiene otro problema de salud, recibirá una evaluación psicológica. Su proveedor puede hacerlo, o puede ser derivado a un profesional de salud mental para ello."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los tratamientos para los trastornos de ansiedad?"
+    },
+    {
+     "kind": "text",
+     "text": "Los principales tratamientos para los trastornos de ansiedad son psicoterapia (terapia de conversación), medicamentos o ambos:"
+    },
+    {
+     "kind": "item",
+     "text": "Psicoterapia: Puede ayudar a reconocer y cambiar emociones, pensamientos y conductas preocupantes. Para que sea eficaz, debe centrarse en sus ansiedades y necesidades específicas. Hay muchos tipos; Algunos de los tipos utilizados para los trastornos de ansiedad incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Terapia cognitivo-conductual: Enseña diferentes formas de pensar y comportarse. Puede ayudarle a cambiar su forma de reaccionar ante las cosas que le provocan miedo y ansiedad. Puede incluir terapia de exposición, la que se enfoca en hacer que usted enfrente sus miedos para que pueda hacer las cosas que había estado evitando"
+    },
+    {
+     "kind": "item",
+     "text": "Terapia de aceptación y compromiso: Puede ayudar con algunos trastornos de ansiedad. Utiliza estrategias como la atención plena y el establecimiento de objetivos para reducir el malestar y la ansiedad"
+    },
+    {
+     "kind": "item",
+     "text": "Los medicamentos para tratar los trastornos de ansiedad incluyen medicamentos contra la ansiedad y ciertos antidepresivos. Algunos tipos de medicamentos pueden funcionar mejor para tipos específicos de trastornos de ansiedad. Debe comunicarse bien con su profesional de la salud para identificar qué medicamento es mejor para usted. Es posible que deba probar más de un medicamento antes de encontrar el correcto"
+    },
+    {
+     "kind": "text",
+     "text": "Los grupos de apoyo y las técnicas de manejo del estrés también pueden resultar útiles."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: Instituto Nacional de la Salud Mental"
+    }
+   ]
+  },
+  "Anxiety": {
+   "url": "https://medlineplus.gov/anxiety.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is anxiety?"
+    },
+    {
+     "kind": "text",
+     "text": "Anxiety is a feeling of fear, dread, and uneasiness. It might cause you to sweat, feel restless and tense, and have a rapid heartbeat. It can be a normal reaction to stress. For example, you might feel anxious when faced with a difficult problem at work, before taking a test, or before making an important decision. It can help you to cope. The anxiety may give you a boost of energy or help you focus. But for people with anxiety disorders, the fear is not temporary and can be overwhelming."
+    },
+    {
+     "kind": "heading",
+     "text": "What are anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "Anxiety disorders are conditions in which you have anxiety that does not go away and can get worse over time. The symptoms can interfere with daily activities such as job performance, schoolwork, and relationships."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the types of anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "There are several types of anxiety disorders, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Generalized anxiety disorder (GAD). People with GAD worry about ordinary issues such as health, money, work, and family. But their worries are excessive, and they have them almost every day for at least 6 months."
+    },
+    {
+     "kind": "item",
+     "text": "Panic disorder. People with panic disorder have panic attacks. These are sudden, repeated periods of intense fear when there is no danger. The attacks come on quickly and can last several minutes or more."
+    },
+    {
+     "kind": "item",
+     "text": "Phobias. People with phobias have an intense fear of something that poses little or no actual danger. Their fear may be about spiders, flying, going to crowded places, or being in social situations (known as social anxiety)."
+    },
+    {
+     "kind": "heading",
+     "text": "What causes anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "The cause of anxiety is unknown. Factors such as genetics, brain biology and chemistry, stress, and your environment may play a role."
+    },
+    {
+     "kind": "heading",
+     "text": "Who is at risk for anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "The risk factors for the different types of anxiety disorders can vary. For example, GAD and phobias are more common in women, but social anxiety affects men and women equally. There are some general risk factors for all types of anxiety disorders, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Certain personality traits, such as being shy or withdrawn when you are in new situations or meeting new people"
+    },
+    {
+     "kind": "item",
+     "text": "Traumatic events in early childhood or adulthood"
+    },
+    {
+     "kind": "item",
+     "text": "Family history of anxiety or other mental disorders"
+    },
+    {
+     "kind": "item",
+     "text": "Some physical health conditions, such as thyroid problems or arrhythmia"
+    },
+    {
+     "kind": "heading",
+     "text": "What are the symptoms of anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "The different types of anxiety disorders can have different symptoms. But they all have a combination of:"
+    },
+    {
+     "kind": "item",
+     "text": "Anxious thoughts or beliefs that are hard to control. They make you feel restless and tense and interfere with your daily life. They do not go away and can get worse over time."
+    },
+    {
+     "kind": "item",
+     "text": "Physical symptoms, such as a pounding or rapid heartbeat, unexplained aches and pains, dizziness, and shortness of breath"
+    },
+    {
+     "kind": "item",
+     "text": "Changes in behavior, such as avoiding everyday activities you used to do"
+    },
+    {
+     "kind": "text",
+     "text": "Using caffeine, other substances, and certain medicines can make your symptoms worse."
+    },
+    {
+     "kind": "heading",
+     "text": "How are anxiety disorders diagnosed?"
+    },
+    {
+     "kind": "text",
+     "text": "To diagnose anxiety disorders, your health care provider will ask about your symptoms and medical history. You may also have a physical exam and lab tests to make sure that a different health problem is not the cause of your symptoms."
+    },
+    {
+     "kind": "text",
+     "text": "If you don't have another health problem, you will get a psychological evaluation. Your provider may do it, or you may be referred to a mental health professional to get one."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the treatments for anxiety disorders?"
+    },
+    {
+     "kind": "text",
+     "text": "The main treatments for anxiety disorders are psychotherapy (talk therapy), medicines, or both:"
+    },
+    {
+     "kind": "item",
+     "text": "Psychotherapy can help you recognize and change troubling emotions, thoughts, and behaviors. To be effective, it should focus on your specific anxieties and needs. There are many types; some of the types used for anxiety disorders include:"
+    },
+    {
+     "kind": "item",
+     "text": "Cognitive behavioral therapy (CBT), which teaches you different ways of thinking and behaving. It can help you change how you react to the things that cause you to feel fear and anxiety. It may include exposure therapy. This therapy focuses on having you confront your fears so that you will be able to do the things that you had been avoiding."
+    },
+    {
+     "kind": "item",
+     "text": "Acceptance and commitment therapy may help with some anxiety disorders. It uses strategies such as mindfulness and goal setting to reduce discomfort and anxiety."
+    },
+    {
+     "kind": "item",
+     "text": "Medicines to treat anxiety disorders include anti-anxiety medicines and certain antidepressants. Some types of medicines may work better for specific types of anxiety disorders. You should work closely with your provider to identify which medicine is best for you. You may need to try more than one medicine before you can find the right one."
+    },
+    {
+     "kind": "text",
+     "text": "Support groups and stress management techniques may also be helpful."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: National Institute of Mental Health"
+    }
+   ]
+  },
+  "Cómo mejorar la salud mental": {
+   "url": "https://medlineplus.gov/spanish/howtoimprovementalhealth.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es la salud mental?"
+    },
+    {
+     "kind": "text",
+     "text": "La salud mental incluye nuestro bienestar emocional, psicológico y social. Afecta cómo pensamos, sentimos y actuamos al enfrentar la vida. También ayuda a determinar cómo manejamos el estrés, cómo nos relacionamos con otros y cómo tomamos decisiones. La salud mental es importante en cada etapa de la vida, desde la niñez y los años de adolescencia hasta la adultez y edades mayores."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Por qué es importante la salud mental?"
+    },
+    {
+     "kind": "text",
+     "text": "Tener buena salud mental puede ayudarle a:"
+    },
+    {
+     "kind": "item",
+     "text": "Lidiar con el estrés"
+    },
+    {
+     "kind": "item",
+     "text": "Estar físicamente saludable"
+    },
+    {
+     "kind": "item",
+     "text": "Tener buenas relaciones"
+    },
+    {
+     "kind": "item",
+     "text": "Hacer contribuciones significativas a su comunidad"
+    },
+    {
+     "kind": "item",
+     "text": "Trabajar productivamente"
+    },
+    {
+     "kind": "item",
+     "text": "Alcanzar su máximo potencial"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo puedo mejorar mi salud mental?"
+    },
+    {
+     "kind": "text",
+     "text": "Existen varias formas para cuidar su salud mental, que incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Ser positivo: Esto incluye el hábito de hallar lo bueno en las situaciones y esperar que las cosas salgan bien. Algunas formas de mantener un enfoque positivo incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Encontrar balance entre las emociones negativas y positivas. Ser positivo no significa no tener nunca sentimientos negativos, como tristeza o rabia. Esas emociones le pueden ayudar a lidiar con los problemas, pero usted no desea permitir que estas tomen el control. Por ejemplo, no es útil ahondar en malos recuerdos o preocuparse demasiado acerca del futuro"
+    },
+    {
+     "kind": "item",
+     "text": "Intentar retener los sentimientos positivos cuando los tenga"
+    },
+    {
+     "kind": "item",
+     "text": "Limitar su exposición a información negativa. Por ejemplo, tomar descansos del consumo de noticias o redes sociales si le hacen sentir mal. Utilice las redes sociales para conectar con los demás, y no para comparar negativamente su vida con la de otras personas"
+    },
+    {
+     "kind": "item",
+     "text": "Practicar la gratitud: Esto se traduce en ser agradecido por las cosas buenas en su vida. Es útil hacerlo a diario, bien sea al pensar en ello o escribiéndolo en un diario. Estas pueden ser cosas grandes, como el apoyo que tiene de sus seres queridos o cosas más pequeñas, como disfrutar de una buena comida. Practicar la gratitud puede ayudarle a notar los momentos en los que tiene emociones positivas, incluso durante situaciones de estrés"
+    },
+    {
+     "kind": "item",
+     "text": "Cuidar de su salud física: La salud física y mental está conectada. Algunas de las formas de cuidar su salud física son:"
+    },
+    {
+     "kind": "item",
+     "text": "Estar físicamente activo. El ejercicio reduce los sentimientos de estrés y depresión, además de mejorar su ánimo"
+    },
+    {
+     "kind": "item",
+     "text": "Dormir suficiente. El sueño afecta su estado de ánimo. Si usted no duerme bien, puede estar más irritable y molesto. A largo plazo, la falta de sueño de calidad puede hacerle más propenso a la depresión. Por ello, es importante asegurarse que tienes un horario de sueño regular y tener sueño de calidad cada noche"
+    },
+    {
+     "kind": "item",
+     "text": "Comer saludablemente. Una buena nutrición le puede ayudar a sentirse mejor físicamente, mejorar su ánimo y reducir la ansiedad y el estrés. Además, el no obtener ciertos nutrientes puede contribuir a la aparición de ciertas condiciones mentales. Por ejemplo, podría haber un vínculo entre los niveles bajos de vitamina B12 y la depresión. Consumir una dieta balanceada puede ayudarle a obtener suficientes nutrientes que son necesarios para usted"
+    },
+    {
+     "kind": "item",
+     "text": "Conectar con otros: Relaciones fuertes y saludables pueden protegerle ante el estrés. También es bueno tener distintos tipos de conexiones. Además de mantener el contacto con la familia y los amigos, puede también buscar formas para involucrarse en su comunidad o vecindario. Por ejemplo, usted puede ser voluntario para una organización local o unirse a un grupo que se enfoque en una actividad que usted disfrute"
+    },
+    {
+     "kind": "item",
+     "text": "Desarrollar un sentido de propósito en la vida: Puede ser a través del trabajo, de voluntariado, al aprender nuevas habilidades o explorar su espiritualidad. Tener un sentido de propósito mantiene la salud emocional a largo plazo"
+    },
+    {
+     "kind": "item",
+     "text": "Desarrollar habilidades de afrontamiento: Son los métodos que usted usa para lidiar con situaciones estresantes. Pueden ayudarle a ser flexible, a enfrentar un problema difícil y a no rendirse hasta resolverlo."
+    },
+    {
+     "kind": "item",
+     "text": "Meditar: Es una práctica mental y física en la que usted aprende a enfocar su atención y conciencia. Existen distintos tipos incluyendo la meditación de conciencia plena y la trascendental. Usualmente involucra:"
+    },
+    {
+     "kind": "item",
+     "text": "Un lugar tranquilo con las menores distracciones posibles"
+    },
+    {
+     "kind": "item",
+     "text": "Una posición cómoda, que puede ser sentado, acostado, caminando o en otra posición"
+    },
+    {
+     "kind": "item",
+     "text": "Un foco de atención, que puede ser una palabra elegida, una serie de palabras, un objeto o su respiración"
+    },
+    {
+     "kind": "item",
+     "text": "Una actitud abierta, en la que se permita que sus pensamientos entren y salgan sin juicio"
+    },
+    {
+     "kind": "item",
+     "text": "Técnicas de relajación: Estas son prácticas que usted realiza para producir en su cuerpo la respuesta natural de relajación. Esta respuesta disminuye su respiración, reduce su presión arterial, su tensión muscular y el estrés. Los tipos de técnicas de relajación incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Relajación progresiva, en la que pueda contraer y relajar diferentes grupos de músculos, a veces usando imágenes mentales o ejercicios de respiración"
+    },
+    {
+     "kind": "item",
+     "text": "Visualización guiada, en la que usted se enfoca en imágenes positivas mentalmente para ayudarle a sentir más relajado y enfocado"
+    },
+    {
+     "kind": "item",
+     "text": "Biorretroalimentación, en la que se usan dispositivos electrónicos para ayudarle a controlar ciertas funciones corporales como la respiración, ritmo cardíaco y la tensión de los músculos"
+    },
+    {
+     "kind": "item",
+     "text": "Autohipnosis, con la práctica de usar una palabra, imagen o gesto específico que le permita entrar en un estado más relajado y enfocado que le permita moldear sus pensamientos y comportamientos de forma positiva"
+    },
+    {
+     "kind": "item",
+     "text": "Ejercicios de respiración profunda, en los que usted se enfoca en tomar aire de forma lenta, profunda y constante para calmar su cuerpo y mente"
+    },
+    {
+     "kind": "text",
+     "text": "También es importante reconocer cuándo se necesita buscar ayuda. La terapia de conversación y/o los medicamentos pueden tratar muchas condiciones mentales. Usted puede comenzar al hablar con su proveedor de servicios de salud para obtener consejos sobre dónde encontrar ayuda."
+    }
+   ]
+  },
+  "Depresión": {
+   "url": "https://medlineplus.gov/spanish/depression.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "La depresión es más que una sensación de tristeza o irritabilidad durante unos días. Es un trastorno del estado de ánimo grave. Como uno de los trastornos mentales más comunes en los Estados Unidos, la depresión puede afectar la forma en cómo piensa, siente y su vida diaria. Es posible que no sepa por qué se siente así, e incluso las actividades diarias básicas, como dormir, comer o trabajar, pueden volverse difíciles. Con frecuencia, la depresión requiere tratamiento a largo plazo, pero obtener ayuda ante la primera señal de un problema puede ayudar a controlar los síntomas."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los diferentes tipos de depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "Los tipos más comunes de depresión son la depresión mayor y el trastorno depresivo persistente."
+    },
+    {
+     "kind": "item",
+     "text": "Depresión mayor: Sus síntomas incluyen un estado de ánimo deprimido o pérdida de interés. Los síntomas afectan las actividades diarias y duran al menos dos semanas"
+    },
+    {
+     "kind": "item",
+     "text": "Trastorno depresivo persistente (también llamado distimia o trastorno distímico): Sus síntomas depresivos son menos graves, pero duran más, generalmente al menos dos años"
+    },
+    {
+     "kind": "text",
+     "text": "Otros tipos de depresión pueden incluir:"
+    },
+    {
+     "kind": "item",
+     "text": "Trastorno afectivo estacional: Aparece y desaparece con las estaciones. En general, comienza a fines del otoño y principios del invierno y desaparece durante la primavera y el verano"
+    },
+    {
+     "kind": "item",
+     "text": "Trastorno bipolar: A veces conocido como depresión maníaca. Este trastorno del estado de ánimo puede causar cambios de humor intensos"
+    },
+    {
+     "kind": "item",
+     "text": "Depresión con síntomas de psicosis: Forma grave de depresión que además presenta delirios (creencias falsas) o alucinaciones (ver, oír o sentir algo que no existe)"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Qué causa la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "Hay una variedad de cosas que pueden causar depresión, incluyendo factores genéticos, biológicos, ambientales y psicológicos. La depresión puede ocurrir a cualquier edad y afectar a cualquier persona, pero es más común en las mujeres. Esto a menudo se debe a los cambios físicos y hormonales que las mujeres tienen durante la menstruación, el embarazo, el período posparto y la menopausia. Otros trastornos mentales o afecciones médicas crónicas como diabetes, cáncer o enfermedad cardíaca pueden ocurrir junto con la depresión. Esto puede empeorar la afección crónica o la depresión."
+    },
+    {
+     "kind": "text",
+     "text": "En algunos casos, no hay una causa clara para la depresión."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Quién está en riesgo de tener depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "Es posible que tenga un mayor riesgo de tener depresión si un familiar cercano la padece o tiene otro trastorno de salud mental. Pasar por un trauma o por acontecimientos estresantes en la vida puede aumentar aún más su riesgo."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los síntomas de la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "La depresión no se manifiesta de la misma manera en todas las personas. El tipo y la cantidad de síntomas de depresión pueden variar y no siempre se manifiestan como tristeza. La depresión puede afectarle de forma diferente según su:"
+    },
+    {
+     "kind": "item",
+     "text": "Edad: Los síntomas de depresión pueden ser diferentes en un niño, que puede parecer más irritable que triste. Los adolescentes pueden comportarse mal o tener mucho sueño. Los síntomas en un adulto mayor pueden no ser tan evidentes como en otros grupos de edad"
+    },
+    {
+     "kind": "item",
+     "text": "Sexo: Los hombres suelen mostrar síntomas y conductas de afrontamiento de forma diferente a las mujeres. En lugar de tristes, los hombres pueden parecer enojados o irritables"
+    },
+    {
+     "kind": "item",
+     "text": "Afecciones médicas: Algunos medicamentos y problemas médicos pueden causar síntomas que se parecen a la depresión. Las afecciones crónicas pueden empeorarla"
+    },
+    {
+     "kind": "text",
+     "text": "Los síntomas de depresión son continuos y afectan la vida cotidiana. Pueden incluir:"
+    },
+    {
+     "kind": "item",
+     "text": "Sentirse triste o \"vacío\""
+    },
+    {
+     "kind": "item",
+     "text": "Perder interés en las actividades favoritas"
+    },
+    {
+     "kind": "item",
+     "text": "Comer en exceso o no querer comer en absoluto"
+    },
+    {
+     "kind": "item",
+     "text": "Dormir demasiado o muy poco"
+    },
+    {
+     "kind": "item",
+     "text": "Sentirse muy cansado"
+    },
+    {
+     "kind": "item",
+     "text": "Sentirse desesperanzado, irritable, ansioso o culpable"
+    },
+    {
+     "kind": "item",
+     "text": "Tener dolores y molestias, dolores de cabeza, calambres o problemas digestivos"
+    },
+    {
+     "kind": "item",
+     "text": "Tener pensamientos de muerte o suicidio"
+    },
+    {
+     "kind": "item",
+     "text": "Cambios de humor o conducta"
+    },
+    {
+     "kind": "item",
+     "text": "Aumentar el consumo de alcohol o drogas"
+    },
+    {
+     "kind": "item",
+     "text": "Aislarse de la familia y los amigos"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo se diagnostica la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "Si piensa que tiene depresión, hable con su profesional de la salud o un proveedor de salud mental. Para diagnosticarla, su proveedor puede usar muchas herramientas:"
+    },
+    {
+     "kind": "item",
+     "text": "Historia clínica: Incluye preguntas sobre sus síntomas y antecedentes familiares. Para que le diagnostiquen depresión, sus síntomas deben presentarse la mayor parte del día, casi todos los días, durante al menos dos semanas. Uno de los síntomas debe ser estado de ánimo deprimido o pérdida de interés en la mayoría de las actividades"
+    },
+    {
+     "kind": "item",
+     "text": "Pruebas médicas: Se puede realizar para descartar otras afecciones médicas. Ciertos medicamentos y afecciones médicas (como virus o trastornos de la tiroides) pueden causar síntomas parecidos a la depresión"
+    },
+    {
+     "kind": "item",
+     "text": "Examen físico: Busca asegurar que no haya otro problema que esté causando sus síntomas"
+    },
+    {
+     "kind": "item",
+     "text": "Evaluación de salud mental por parte de su proveedor o un proveedor de salud mental"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los tratamientos para la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "La depresión puede requerir un tratamiento a largo plazo. La mayoría de los tratamientos incluyen medicamentos y/o psicoterapia (terapia de conversación):"
+    },
+    {
+     "kind": "item",
+     "text": "Los medicamentos como los antidepresivos pueden ayudar a controlar los síntomas. Es posible que deba probar varios medicamentos para encontrar el que funcione mejor para usted. Los medicamentos pueden tardar un tiempo en hacer efecto y pueden tener efectos secundarios. No deje de tomar su medicamento sin hablar primero con su profesional de la salud. Comuníquese con su proveedor si tiene alguna pregunta sobre los efectos secundarios del medicamento"
+    },
+    {
+     "kind": "item",
+     "text": "La psicoterapia (terapia de conversación) bajo el cuidado de un proveedor de salud mental puede ayudarle a reconocer y cambiar emociones, pensamientos y conductas preocupantes. Esto puede hacerse de manera individual o en un entorno grupal. Puede brindarle a usted y a su familia apoyo, educación, habilidades y estrategias de afrontamiento"
+    },
+    {
+     "kind": "item",
+     "text": "La terapia de luz (fototerapia) ha demostrado ser eficaz para el trastorno afectivo estacional (TAE)"
+    },
+    {
+     "kind": "item",
+     "text": "Otras opciones de tratamiento se pueden considerar si el tratamiento no funciona o si la depresión es grave, incluyendo:"
+    },
+    {
+     "kind": "item",
+     "text": "Terapia electroconvulsiva (TEC): Procedimiento de estimulación cerebral que usa una corriente eléctrica leve bajo anestesia general. La TEC se utiliza con mayor frecuencia para la depresión grave que no mejora con otros tratamientos"
+    },
+    {
+     "kind": "item",
+     "text": "Estimulación magnética transcraneal repetitiva (EMTr): Procedimiento de estimulación cerebral que usa ondas magnéticas para aliviar la depresión. No es tan potente como la TEC, pero con la EMTr no necesita anestesia. También tiene un bajo riesgo de efectos negativos en su memoria y pensamiento"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Se puede prevenir la depresión?"
+    },
+    {
+     "kind": "text",
+     "text": "La mayoría de los casos de depresión no se pueden prevenir, pero cambios saludables de estilo de vida pueden tener beneficios a largo plazo para su salud mental. Estos pueden incluir:"
+    },
+    {
+     "kind": "item",
+     "text": "Hacer ejercicio regularmente"
+    },
+    {
+     "kind": "item",
+     "text": "Tener un horario de sueño constante"
+    },
+    {
+     "kind": "item",
+     "text": "Controlar el estrés"
+    },
+    {
+     "kind": "text",
+     "text": "Si usted o un ser querido está deprimido, consulte a su profesional de la salud o a un proveedor de salud mental. Es importante recibir tratamiento ante la primera señal de un problema."
+    },
+    {
+     "kind": "text",
+     "text": "Si usted o alguien que conoce tiene pensamientos de hacerse daño o intentar suicidarse, obtenga ayuda de inmediato. Si es una emergencia, llame al 911."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: Instituto Nacional de Salud Mental"
+    }
+   ]
+  },
+  "Depression": {
+   "url": "https://medlineplus.gov/depression.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is depression?"
+    },
+    {
+     "kind": "text",
+     "text": "Depression is more than a feeling of being sad or irritable for a few days. It's a serious mood disorder. As one of the most common mental disorders in the United States, depression can affect how you think, feel, and your everyday life. You may not know why you feel this way, but even basic daily activities such as sleeping, eating, or working may become difficult. Depression often needs long-term treatment, but getting help at the earliest sign of a problem can help manage your symptoms."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the different types of depression?"
+    },
+    {
+     "kind": "text",
+     "text": "The most common types of depression are major depression and persistent depressive disorder."
+    },
+    {
+     "kind": "item",
+     "text": "Major depression symptoms include a depressed mood or a loss of interest. Symptoms affect your daily activities and last for at least two weeks."
+    },
+    {
+     "kind": "item",
+     "text": "Persistent depressive disorder (also called dysthymia or dysthymic disorder) has less severe depressive symptoms, but they last longer, usually for at least two years."
+    },
+    {
+     "kind": "text",
+     "text": "Other types of depression can include:"
+    },
+    {
+     "kind": "item",
+     "text": "Seasonal affective disorder comes and goes with the seasons. It usually starts in late fall and early winter and goes away during the spring and summer."
+    },
+    {
+     "kind": "item",
+     "text": "Bipolar disorder is sometimes called manic depression. This mood disorder can cause intense mood swings."
+    },
+    {
+     "kind": "item",
+     "text": "Depression with symptoms of psychosis is a severe form of depression that also has delusions (false beliefs) or hallucinations (seeing, hearing, or feeling something that isn't there)."
+    },
+    {
+     "kind": "heading",
+     "text": "What causes depression?"
+    },
+    {
+     "kind": "text",
+     "text": "There are a variety of things that may cause depression, including genetic, biological, environmental, and psychological factors. Depression can happen at any age and can affect anyone, but it's more common in women. This is often due to the physical and hormonal changes that women have during menstruation, pregnancy, the postpartum period, and menopause. Other mental disorders or chronic medical conditions such as diabetes, cancer, or heart disease may occur with depression. This may make the chronic condition or depression worse."
+    },
+    {
+     "kind": "text",
+     "text": "In some cases, there is no clear cause for depression."
+    },
+    {
+     "kind": "heading",
+     "text": "Who is at risk of depression?"
+    },
+    {
+     "kind": "text",
+     "text": "You may be at a higher risk of depression if you have a close relative who has it or another mental health disorder. Going through trauma or stressful life events may raise your risk even more."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the symptoms of depression?"
+    },
+    {
+     "kind": "text",
+     "text": "Depression doesn't look the same in everyone. The type and number of symptoms of depression can vary and don't always appear like sadness. Depression may affect you differently based on your:"
+    },
+    {
+     "kind": "item",
+     "text": "Age. The symptoms of depression may be different in a child, who may appear more irritable than sad. Teens may act out or have excessive sleepiness. The symptoms for an older adult may not be as obvious as other age groups."
+    },
+    {
+     "kind": "item",
+     "text": "Sex. Men often show symptoms and coping behaviors differently than women. Rather than sad, men may appear angry or irritable."
+    },
+    {
+     "kind": "item",
+     "text": "Medical conditions. Some medicines and medical conditions may cause symptoms that look like depression. Chronic conditions may make depression worse."
+    },
+    {
+     "kind": "text",
+     "text": "Symptoms of depression are ongoing and affect your day-to-day life. They can include:"
+    },
+    {
+     "kind": "item",
+     "text": "Feeling sad or \"empty\""
+    },
+    {
+     "kind": "item",
+     "text": "Losing interest in favorite activities"
+    },
+    {
+     "kind": "item",
+     "text": "Overeating, or not wanting to eat at all"
+    },
+    {
+     "kind": "item",
+     "text": "Sleeping too much, or not enough"
+    },
+    {
+     "kind": "item",
+     "text": "Feeling very tired"
+    },
+    {
+     "kind": "item",
+     "text": "Feeling hopeless, irritable, anxious, or guilty"
+    },
+    {
+     "kind": "item",
+     "text": "Having aches and pains, headaches, cramps, or digestive problems"
+    },
+    {
+     "kind": "item",
+     "text": "Having thoughts of death or suicide"
+    },
+    {
+     "kind": "item",
+     "text": "Changing moods or behaviors"
+    },
+    {
+     "kind": "item",
+     "text": "Increasing use of alcohol or drugs"
+    },
+    {
+     "kind": "item",
+     "text": "Isolating from family and friends"
+    },
+    {
+     "kind": "heading",
+     "text": "How is depression diagnosed?"
+    },
+    {
+     "kind": "text",
+     "text": "If you think you have depression, talk to your health care provider or a mental health provider. To be diagnosed with depression, your provider may use many tools:"
+    },
+    {
+     "kind": "item",
+     "text": "A medical history will include asking about your symptoms and family history. To be diagnosed with depression, your symptoms must occur most of the day, nearly every day, for at least two weeks. One of the symptoms must be a depressed mood or a loss of interest in most activities."
+    },
+    {
+     "kind": "item",
+     "text": "Medical tests may be done to rule out other medical conditions. Certain medicines and medical conditions (such as viruses or thyroid disorders) may cause symptoms like depression."
+    },
+    {
+     "kind": "item",
+     "text": "A physical exam to make sure another issue isn't causing your symptoms."
+    },
+    {
+     "kind": "item",
+     "text": "A mental health evaluation by your provider or a mental health provider."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the treatments for depression?"
+    },
+    {
+     "kind": "text",
+     "text": "Depression may need long-term treatment. Most treatments include medicines and/or psychotherapy (talk therapy):"
+    },
+    {
+     "kind": "item",
+     "text": "Medicines such as antidepressants may help control your symptoms. You may need to try several medicines to find which one works best for you. Medicine may take time to work and can have side effects. Don't stop taking your medicine without first talking with your provider. Contact your provider if you have any concerns about side effects from the medicine."
+    },
+    {
+     "kind": "item",
+     "text": "Psychotherapy (talk therapy) under the care of a mental health provider can help you recognize and change troubling emotions, thoughts, and behaviors. This may be done one-on-one or in a group setting. It can give you and your family support, education, skills, and coping strategies."
+    },
+    {
+     "kind": "item",
+     "text": "Light therapy has been shown to be effective for seasonal affective disorder (SAD)."
+    },
+    {
+     "kind": "item",
+     "text": "Other treatment options may be considered if treatment isn't working or if depression is severe. These may include:"
+    },
+    {
+     "kind": "item",
+     "text": "Electroconvulsive therapy (ECT) is a brain stimulation procedure that uses a mild electric current when you are under general anesthesia. ECT is most often used for severe depression that is not getting better with other treatments."
+    },
+    {
+     "kind": "item",
+     "text": "Repetitive transcranial magnetic stimulation (rTMS) is a brain stimulation procedure that uses magnetic waves to relieve depression. It's not as powerful as ECT, but with rTMS, you don't need anesthesia. It also has a low risk of negative effects on your memory and thinking."
+    },
+    {
+     "kind": "heading",
+     "text": "Can depression be prevented?"
+    },
+    {
+     "kind": "text",
+     "text": "Most cases of depression can't be prevented, but healthy lifestyle changes can have long-term benefits for your mental health. These can include:"
+    },
+    {
+     "kind": "item",
+     "text": "Getting regular exercise"
+    },
+    {
+     "kind": "item",
+     "text": "Having a consistent sleep schedule"
+    },
+    {
+     "kind": "item",
+     "text": "Controlling stress"
+    },
+    {
+     "kind": "text",
+     "text": "If you or someone you love is depressed, see your provider or a mental health provider. It's important to get treatment at the earliest sign of a problem."
+    },
+    {
+     "kind": "text",
+     "text": "If you or someone you know has thoughts of hurting themselves or attempting suicide, get help right away. If it is an emergency, dial 911."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: National Institute of Mental Health"
+    }
+   ]
+  },
+  "Dormir bien": {
+   "url": "https://medlineplus.gov/spanish/healthysleep.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es el sueño?"
+    },
+    {
+     "kind": "text",
+     "text": "Cuando usted duerme, las funciones de su cerebro y cuerpo siguen activas. El sueño es un proceso natural que le ayuda a su cuerpo a reponer energía, facilitar el aprendizaje, la memoria y mantenerse saludable."
+    },
+    {
+     "kind": "text",
+     "text": "Durante el sueño, su cerebro pasa por fases diferentes sin movimientos oculares rápidos (No REM o non-REM en inglés) y con movimientos oculares rápidos (MOR o REM en inglés). El sueño no REM tiene tres etapas que van desde el sueño ligero hasta el profundo, mientras que durante el REM es cuando ocurren la mayoría de los sueños. En cada fase, sus ondas cerebrales, respiración, ritmo cardiaco y temperatura corporal varían durante la noche. Las distintas fases del sueño lo ayudan a:"
+    },
+    {
+     "kind": "item",
+     "text": "Sentirse descansado y con energía al día siguiente"
+    },
+    {
+     "kind": "item",
+     "text": "Aprender nueva información, hacer reflexiones y formar recuerdos"
+    },
+    {
+     "kind": "item",
+     "text": "Descansar el corazón y sus vasos sanguíneos"
+    },
+    {
+     "kind": "item",
+     "text": "Liberar más hormona del crecimiento, que ayuda a los niños a crecer y apoya la reparación muscular y de tejidos para todos"
+    },
+    {
+     "kind": "item",
+     "text": "Liberar hormonas sexuales, que contribuyen a la pubertad y la fertilidad"
+    },
+    {
+     "kind": "item",
+     "text": "Mantener un balance saludable de las hormonas que controlan el hambre y la saciedad"
+    },
+    {
+     "kind": "item",
+     "text": "Fortalecer su sistema inmunitario al producir más citoquinas (hormonas que ayudan al cuerpo a combatir infecciones)"
+    },
+    {
+     "kind": "text",
+     "text": "Usted necesita todas las fases para obtener un sueño saludable."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuánto sueño necesito?"
+    },
+    {
+     "kind": "text",
+     "text": "La cantidad de sueño que usted necesita depende de varios factores, incluyendo su edad, estilo de vida, estado de salud y patrones de sueño. Las recomendaciones generales para dormir son:"
+    },
+    {
+     "kind": "item",
+     "text": "Bebés (entre 4 y 12 meses): De 12 a 16 horas al día, incluyendo las siestas)"
+    },
+    {
+     "kind": "item",
+     "text": "Niños (entre 1 y 2 años): De 11 a 14 horas al día, incluyendo las siestas"
+    },
+    {
+     "kind": "item",
+     "text": "Niños (entre 3 y 5 años): De 10 a 13 horas al día, incluyendo las siestas"
+    },
+    {
+     "kind": "item",
+     "text": "Niños (entre 6 y 12 años): De 9 a 12 horas al día"
+    },
+    {
+     "kind": "item",
+     "text": "Adolescentes (entre 13 y 18 años): De 8 a 10 horas al día"
+    },
+    {
+     "kind": "item",
+     "text": "Adultos (18 años en adelante): De 7 a 9 horas al día"
+    },
+    {
+     "kind": "text",
+     "text": "Durante la pubertad, el reloj biológico de los adolescentes cambia. Tienden más a quedarse dormidos más tarde y a dormir más por la mañana, lo que puede ser un conflicto con las tempranas horas de inicio de las escuelas. Esta es una de las razones por las que muchos adolescentes no duermen lo suficiente."
+    },
+    {
+     "kind": "text",
+     "text": "Algunas personas piensan que los adultos necesitan dormir menos a medida que envejecen, pero no hay evidencia que lo demuestre. Sin embargo, las personas que envejecen con frecuencia duermen menos o pasan menos tiempo en el sueño profundo y reparador. Las personas mayores también se despiertan más fácilmente."
+    },
+    {
+     "kind": "text",
+     "text": "No sólo la cantidad de horas de sueño que obtiene es lo que importa. La calidad del sueño también es importante. Las personas cuyo sueño es interrumpido con frecuencia podrían no obtener suficiente sueño de etapas específicas. Si tiene dudas sobre si consigue dormir lo suficiente, incluyendo sueño de calidad, pregúntese lo siguiente:"
+    },
+    {
+     "kind": "item",
+     "text": "¿Tengo problemas para levantarme por la mañana?"
+    },
+    {
+     "kind": "item",
+     "text": "¿Tengo problemas para concentrarme durante el día?"
+    },
+    {
+     "kind": "item",
+     "text": "¿Estoy somnoliento durante el día?"
+    },
+    {
+     "kind": "text",
+     "text": "Si respondió afirmativamente a alguna de estas tres preguntas, podría necesitar mejorar sus hábitos de sueño."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los efectos a la salud de no dormir lo suficiente?"
+    },
+    {
+     "kind": "text",
+     "text": "El sueño es importante para la salud en general. Cuando no duerme lo suficiente (privación del sueño), esto puede hacerle más que sentirse cansado. También puede inhibir su capacidad de pensar con claridad, reaccionar rápidamente y formar recuerdos. Esto aumenta su riesgo de cometer errores, tomar riesgos o verse envuelto en accidentes."
+    },
+    {
+     "kind": "text",
+     "text": "La privación del sueño también puede afectar su estado de ánimo, lo que causa:"
+    },
+    {
+     "kind": "item",
+     "text": "Irritabilidad"
+    },
+    {
+     "kind": "item",
+     "text": "Problemas en sus relaciones, especialmente para niños y adolescentes"
+    },
+    {
+     "kind": "item",
+     "text": "Depresión"
+    },
+    {
+     "kind": "item",
+     "text": "Ansiedad"
+    },
+    {
+     "kind": "text",
+     "text": "También puede afectar su salud física. No dormir lo suficiente o dormir mal aumenta el riesgo de:"
+    },
+    {
+     "kind": "item",
+     "text": "Presión arterial alta"
+    },
+    {
+     "kind": "item",
+     "text": "Enfermedad del corazón"
+    },
+    {
+     "kind": "item",
+     "text": "Accidente cerebrovascular"
+    },
+    {
+     "kind": "item",
+     "text": "Enfermedad del riñón"
+    },
+    {
+     "kind": "item",
+     "text": "Obesidad"
+    },
+    {
+     "kind": "item",
+     "text": "Diabetes tipo 2"
+    },
+    {
+     "kind": "text",
+     "text": "No dormir lo suficiente disminuye su nivel de las hormonas que ayudan a crecer a los niños, a crear masa muscular, reparar células y combatir infecciones."
+    },
+    {
+     "kind": "text",
+     "text": "La privación del sueño también aumenta el efecto del alcohol. Una persona con sueño que beba demasiado alcohol resultará más afectada que una persona bien descansada que consuma la misma cantidad de alcohol."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo puedo dormir mejor?"
+    },
+    {
+     "kind": "text",
+     "text": "Usted puede tomar medidas para mejorar sus hábitos de sueño. En primer lugar, asegúrese de que tenga suficiente tiempo para dormir. Dormir lo suficiente cada noche puede ayudarle a sentirse mejor y más productivo durante el día."
+    },
+    {
+     "kind": "text",
+     "text": "Para mejorar sus hábitos de sueño, también puede ayudar:"
+    },
+    {
+     "kind": "item",
+     "text": "Irse a la cama y despertar a la misma hora todos los días."
+    },
+    {
+     "kind": "item",
+     "text": "Evitar la cafeína, especialmente por la tarde y noche"
+    },
+    {
+     "kind": "item",
+     "text": "Evitar la nicotina"
+    },
+    {
+     "kind": "item",
+     "text": "Hacer ejercicio con regularidad, pero no muy cerca de la hora de dormir"
+    },
+    {
+     "kind": "item",
+     "text": "Evitar las bebidas alcohólicas antes de acostarse"
+    },
+    {
+     "kind": "item",
+     "text": "Evitar comidas y bebidas pesadas por la noche"
+    },
+    {
+     "kind": "item",
+     "text": "No tomar siestas después de las 3 de la tarde"
+    },
+    {
+     "kind": "item",
+     "text": "Relajarse antes de acostarse, por ejemplo, tomando un baño, leyendo o escuchando música suave"
+    },
+    {
+     "kind": "item",
+     "text": "Mantener su dormitorio con una temperatura fresca, a oscuras y tranquilo"
+    },
+    {
+     "kind": "item",
+     "text": "Deshacerse de distracciones como el televisor, la computadora o el teléfono"
+    },
+    {
+     "kind": "item",
+     "text": "Obtener suficiente sol durante el día"
+    },
+    {
+     "kind": "item",
+     "text": "Si no logra quedarse dormido en 20 minutos, levántese y haga algo relajante"
+    },
+    {
+     "kind": "item",
+     "text": "Consulte a un proveedor de servicios de salud si tiene problemas constantes para dormir. Usted puede tener un trastorno del sueño, como insomnio o apnea del sueño. En algunos casos, su proveedor puede sugerir un estudio del sueño u otros tratamientos."
+    },
+    {
+     "kind": "text",
+     "text": "Si usted trabaja por turnos, puede ser aún más difícil dormir bien. Es probable que usted necesite:"
+    },
+    {
+     "kind": "item",
+     "text": "Tomar siestas y aumentar la cantidad total de sueño"
+    },
+    {
+     "kind": "item",
+     "text": "Mantener las luces prendidas en su trabajo"
+    },
+    {
+     "kind": "item",
+     "text": "Limitar los cambios de turno para ayudar a que su cuerpo se ajuste"
+    },
+    {
+     "kind": "item",
+     "text": "Consumir cafeína sólo al comienzo de su turno"
+    },
+    {
+     "kind": "item",
+     "text": "Remover las fuentes de sonido y luz durante su descanso diurno (por ejemplo, usar cortinas que bloqueen la luz o tapones para los oídos)"
+    }
+   ]
+  },
+  "Estrés": {
+   "url": "https://medlineplus.gov/spanish/stress.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es estrés?"
+    },
+    {
+     "kind": "text",
+     "text": "El estrés es la forma en que el cerebro y el cuerpo responden a un desafío o exigencia. Cuando está estresado, su cuerpo libera ciertas hormonas. Las hormonas son sustancias químicas que se mueven por el torrente sanguíneo y controlan el funcionamiento de las diferentes partes del cuerpo. Las hormonas que se liberan cuando está estresado le ponen alerta y listo para actuar. Pueden aumentar la presión arterial, la frecuencia cardíaca y los niveles de glucosa (azúcar) en la sangre. Esta respuesta a veces se conoce como respuesta de \"lucha o huida\"."
+    },
+    {
+     "kind": "text",
+     "text": "Todos se estresan de vez en cuando. Existen diferentes tipos de estrés. Puede ser a corto o largo plazo. Puede ser causado por algo que sucede una vez o algo que ocurre reiteradamente."
+    },
+    {
+     "kind": "text",
+     "text": "No todo el estrés es malo. De hecho, puede ayudarle a sobrevivir en una situación peligrosa. Por ejemplo, un tipo de estrés es el susto que puede sentir cuando un automóvil se detiene repentinamente frente a usted cuando está manejando. Esta alza de hormonas le ayuda a detenerse rápidamente para evitar un accidente. En ocasiones, un poco de estrés a corto plazo puede resultar útil. Por ejemplo, el estrés de tener una fecha límite para la escuela o su trabajo puede empujarle a terminar su trabajo a tiempo. Una vez que lo termina, ese estrés desaparece."
+    },
+    {
+     "kind": "text",
+     "text": "Pero el estrés que dura mucho tiempo puede dañar su salud."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Qué causa el estrés a largo plazo?"
+    },
+    {
+     "kind": "text",
+     "text": "El estrés a largo plazo, o estrés crónico, dura semanas, meses o más. A medida que vive su vida, su cuerpo actúa como si estuviera siendo amenazado."
+    },
+    {
+     "kind": "text",
+     "text": "Las causas del estrés a largo plazo incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Estrés de rutina debido a las demandas del trabajo, la escuela, las necesidades familiares, los problemas económicos y otras presiones diarias que no terminan"
+    },
+    {
+     "kind": "item",
+     "text": "Estrés por cambios repentinos y difíciles en su vida, como divorcio, enfermedad, pérdida de su trabajo u otros acontecimientos poco felices que a menudo tienen un impacto prolongado"
+    },
+    {
+     "kind": "item",
+     "text": "Estrés traumático, que puede ocurrir cuando está en peligro de sufrir un daño grave o la muerte. Los ejemplos incluyen estar involucrado en un accidente grave, una guerra, una inundación, un terremoto u otro evento aterrador. Este tipo de estrés puede causar un problema de larga duración llamado trastorno de estrés postraumático (TEPT)"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo puede dañar mi salud el estrés a largo plazo?"
+    },
+    {
+     "kind": "text",
+     "text": "Las personas responden al estrés de diferentes formas. Si está estresado durante mucho tiempo, puede notar que usted puede:"
+    },
+    {
+     "kind": "item",
+     "text": "Enfermarse con más frecuencia de lo habitual porque el estrés debilita la capacidad de su cuerpo para combatir los gérmenes"
+    },
+    {
+     "kind": "item",
+     "text": "Tener problemas de estómago o dificultad para digerir los alimentos"
+    },
+    {
+     "kind": "item",
+     "text": "Tener problemas para dormir"
+    },
+    {
+     "kind": "item",
+     "text": "Tener dolores de cabeza"
+    },
+    {
+     "kind": "item",
+     "text": "Sentirse triste, enojado o molesto con facilidad"
+    },
+    {
+     "kind": "text",
+     "text": "Cuando el estrés continúa, su cuerpo actúa como si siempre estuviera en peligro. Esa es una gran cantidad de tensión que puede influir en el desarrollo de problemas de salud graves, que incluyen:"
+    },
+    {
+     "kind": "item",
+     "text": "Depresión"
+    },
+    {
+     "kind": "item",
+     "text": "Ansiedad"
+    },
+    {
+     "kind": "item",
+     "text": "Enfermedad del corazón"
+    },
+    {
+     "kind": "item",
+     "text": "Presión arterial alta"
+    },
+    {
+     "kind": "item",
+     "text": "Diabetes"
+    },
+    {
+     "kind": "text",
+     "text": "Es posible acostumbrarse a los síntomas del estrés y ni siquiera darse cuenta de que hay un problema. Por lo mismo, cuando hay mucho estrés en su vida, es importante que preste atención a cómo le afecta para que pueda hacer algo al respecto."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo puedo manejar el estrés a largo plazo?"
+    },
+    {
+     "kind": "text",
+     "text": "Algunas cosas sencillas que mejoran su salud mental pueden ser útiles para controlar el estrés a largo plazo, como:"
+    },
+    {
+     "kind": "item",
+     "text": "Hacer ejercicio con regularidad: Una caminata diaria de 30 minutos puede ayudarle a sentirse mejor y a mantener fuerte su sistema inmunitario, para que no se enferme"
+    },
+    {
+     "kind": "item",
+     "text": "Realizar actividades relajantes: Puede buscar una aplicación o un programa de bienestar que utilice ejercicios de respiración, meditación o relajación muscular"
+    },
+    {
+     "kind": "item",
+     "text": "Dormir lo suficiente todas las noches"
+    },
+    {
+     "kind": "item",
+     "text": "Evitar demasiada cafeína"
+    },
+    {
+     "kind": "item",
+     "text": "Decidir qué debe hacer ahora y qué puede esperar: Céntrese en lo que hizo cada día, no en lo que no pudo hacer"
+    },
+    {
+     "kind": "item",
+     "text": "Solicitar apoyo a su familia o amigos"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuándo debo pedirle ayuda a mi profesional de la salud por estrés?"
+    },
+    {
+     "kind": "text",
+     "text": "Obtenga ayuda si tiene síntomas graves durante 2 semanas o más, incluyendo:"
+    },
+    {
+     "kind": "item",
+     "text": "Problemas para dormir"
+    },
+    {
+     "kind": "item",
+     "text": "Cambios en su alimentación que provocan cambios no deseados en su peso"
+    },
+    {
+     "kind": "item",
+     "text": "Problemas para levantarse de la cama debido a su estado de ánimo"
+    },
+    {
+     "kind": "item",
+     "text": "Dificultad para enfocar sus pensamientos"
+    },
+    {
+     "kind": "item",
+     "text": "Pérdida de interés en las cosas que normalmente disfruta"
+    },
+    {
+     "kind": "item",
+     "text": "No poder realizar sus actividades diarias habituales"
+    },
+    {
+     "kind": "text",
+     "text": "Siempre busque ayuda de inmediato si el estrés está causando:"
+    },
+    {
+     "kind": "item",
+     "text": "Tiene pensamientos de suicidio"
+    },
+    {
+     "kind": "item",
+     "text": "Siente que no puede enfrentarlo"
+    },
+    {
+     "kind": "item",
+     "text": "Consume drogas o alcohol con más frecuencia de lo habitual"
+    },
+    {
+     "kind": "text",
+     "text": "Su profesional de la salud puede referirlo a un especialista en salud mental, como un psicólogo o un trabajador social."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: Instituto Nacional de la Salud Mental"
+    }
+   ]
+  },
+  "Healthy Sleep": {
+   "url": "https://medlineplus.gov/healthysleep.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is sleep?"
+    },
+    {
+     "kind": "text",
+     "text": "While you are sleeping your brain and body functions are still active. Sleep is a natural process that helps your body restore energy, supports learning and memory, and keeps you healthy."
+    },
+    {
+     "kind": "text",
+     "text": "During sleep, your brain cycles through different stages of non-rapid eye movement (non-REM) sleep and rapid eye movement (REM) sleep. Non-REM sleep has three stages that range from light to deep sleep, while REM sleep is when most dreaming occurs. During each stage, your brain waves, breathing, heart rate, and body temperature change throughout the night. Certain phases of sleep help you:"
+    },
+    {
+     "kind": "item",
+     "text": "Feel rested and energetic the next day."
+    },
+    {
+     "kind": "item",
+     "text": "Learn new information, get insight, and form memories."
+    },
+    {
+     "kind": "item",
+     "text": "Give your heart and blood vessels a rest."
+    },
+    {
+     "kind": "item",
+     "text": "Release growth hormone, which helps children grow and assists in muscle repair and tissue healing for everyone."
+    },
+    {
+     "kind": "item",
+     "text": "Release sex hormones, which contribute to puberty and fertility."
+    },
+    {
+     "kind": "item",
+     "text": "Maintain a healthy balance of hormones that control hunger and fullness."
+    },
+    {
+     "kind": "item",
+     "text": "Strengthen your immune system by producing cytokines (hormones that help the body fight infection)."
+    },
+    {
+     "kind": "text",
+     "text": "You need all the stages to get a healthy sleep."
+    },
+    {
+     "kind": "heading",
+     "text": "How much sleep do I need?"
+    },
+    {
+     "kind": "text",
+     "text": "The amount of sleep you need depends on your age, lifestyle, health, and sleep patterns. The general recommendations for sleep are:"
+    },
+    {
+     "kind": "item",
+     "text": "Babies (4-12 months): 12-16 hours a day (including naps)"
+    },
+    {
+     "kind": "item",
+     "text": "Children (1-2 years): 11-14 hours a day (including naps)"
+    },
+    {
+     "kind": "item",
+     "text": "Children (3-5 years): 10-13 hours a day (including naps)"
+    },
+    {
+     "kind": "item",
+     "text": "Children (6-12 years): 9-12 hours a day"
+    },
+    {
+     "kind": "item",
+     "text": "Teens (13-18 years): 8-10 hours a day"
+    },
+    {
+     "kind": "item",
+     "text": "Adults (18 years and older): 7-9 hours a day"
+    },
+    {
+     "kind": "text",
+     "text": "During puberty, teenagers' biological clocks shift. They tend to fall asleep later and wake up later, which can conflict with the early school start times. This is one reason many teenagers don't get enough sleep."
+    },
+    {
+     "kind": "text",
+     "text": "Some people think adults need less sleep as they age, but there is no evidence to support this. However, older adults often get less sleep or spend less time in the deep, restful stages of sleep. They also wake up more easily."
+    },
+    {
+     "kind": "text",
+     "text": "It's not just the number of hours of sleep you get that matters. The quality of the sleep you get is also important. People whose sleep is frequently interrupted might not get enough of certain stages of sleep. If you are wondering whether you are getting enough sleep, including quality sleep, ask yourself:"
+    },
+    {
+     "kind": "item",
+     "text": "Do I have trouble getting up in the morning?"
+    },
+    {
+     "kind": "item",
+     "text": "Do I have trouble focusing during the day?"
+    },
+    {
+     "kind": "item",
+     "text": "Do I doze off during the day?"
+    },
+    {
+     "kind": "text",
+     "text": "If you answered yes to any of these questions, you may need to improve your sleep habits."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the health effects of not getting enough sleep?"
+    },
+    {
+     "kind": "text",
+     "text": "Sleep is important for overall health. When you don't get enough sleep (sleep deprivation), it does more than just make you feel tired. It can impair your ability to think clearly, react quickly, and form memories. This increases your risk of making mistakes, taking risks, or getting into accidents."
+    },
+    {
+     "kind": "text",
+     "text": "Sleep deprivation can also affect your mood, leading to:"
+    },
+    {
+     "kind": "item",
+     "text": "Irritability"
+    },
+    {
+     "kind": "item",
+     "text": "Problems with relationships, especially for children and teenagers"
+    },
+    {
+     "kind": "item",
+     "text": "Depression"
+    },
+    {
+     "kind": "item",
+     "text": "Anxiety"
+    },
+    {
+     "kind": "text",
+     "text": "It can also affect your physical health. Not getting enough sleep, or getting poor-quality sleep, increases your risk of:"
+    },
+    {
+     "kind": "item",
+     "text": "High blood pressure"
+    },
+    {
+     "kind": "item",
+     "text": "Heart disease"
+    },
+    {
+     "kind": "item",
+     "text": "Stroke"
+    },
+    {
+     "kind": "item",
+     "text": "Kidney disease"
+    },
+    {
+     "kind": "item",
+     "text": "Obesity"
+    },
+    {
+     "kind": "item",
+     "text": "Type 2 diabetes"
+    },
+    {
+     "kind": "text",
+     "text": "Not getting enough sleep can also lower your levels of hormones that help children grow and help the body build muscle, repair tissue, and fight infections."
+    },
+    {
+     "kind": "text",
+     "text": "Sleep deprivation also magnifies the effect of alcohol. A tired person who drinks too much alcohol will be more impaired than a well-rested person who drinks the same amount."
+    },
+    {
+     "kind": "heading",
+     "text": "How can I get better sleep?"
+    },
+    {
+     "kind": "text",
+     "text": "You can take steps to improve your sleep habits. First, make sure that you allow yourself enough time for sleep. Getting enough sleep each night may help you feel happier and more productive during the day."
+    },
+    {
+     "kind": "text",
+     "text": "To improve your sleep habits, it also may help to:"
+    },
+    {
+     "kind": "item",
+     "text": "Go to bed and wake up at the same time every day."
+    },
+    {
+     "kind": "item",
+     "text": "Avoid caffeine, especially in the afternoon and evening."
+    },
+    {
+     "kind": "item",
+     "text": "Avoid nicotine."
+    },
+    {
+     "kind": "item",
+     "text": "Exercise regularly, but not too close to bedtime."
+    },
+    {
+     "kind": "item",
+     "text": "Avoid alcoholic drinks before bed."
+    },
+    {
+     "kind": "item",
+     "text": "Avoid large meals and drinks late at night."
+    },
+    {
+     "kind": "item",
+     "text": "Don't take a nap after 3 p.m."
+    },
+    {
+     "kind": "item",
+     "text": "Relax before bed by taking a bath, reading or listening to calm music."
+    },
+    {
+     "kind": "item",
+     "text": "Keep your bedroom cool, dark, and quiet."
+    },
+    {
+     "kind": "item",
+     "text": "Get rid of distractions such as TVs, computers, and phones."
+    },
+    {
+     "kind": "item",
+     "text": "Get enough sunlight exposure during the day."
+    },
+    {
+     "kind": "item",
+     "text": "If you can't fall asleep for 20 minutes, get up and do something relaxing."
+    },
+    {
+     "kind": "item",
+     "text": "See a health care provider if you have continued trouble sleeping. You may have a sleep disorder, such as insomnia or sleep apnea. In some cases, your provider may suggest trying a sleep study or other treatments."
+    },
+    {
+     "kind": "text",
+     "text": "If you are a shift worker, getting good sleep can be more challenging. You may also want to:"
+    },
+    {
+     "kind": "item",
+     "text": "Take naps and extend your total sleep time"
+    },
+    {
+     "kind": "item",
+     "text": "Keep the lights bright at work"
+    },
+    {
+     "kind": "item",
+     "text": "Limit shift changes to help your body adjust"
+    },
+    {
+     "kind": "item",
+     "text": "Limit caffeine to the first part of your shift"
+    },
+    {
+     "kind": "item",
+     "text": "Remove sound and light distractions in your bedroom during daytime sleep (for example, use light-blocking curtains or earplugs)"
+    }
+   ]
+  },
+  "How to Improve Mental Health": {
+   "url": "https://medlineplus.gov/howtoimprovementalhealth.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is mental health?"
+    },
+    {
+     "kind": "text",
+     "text": "Mental health includes our emotional, psychological, and social well-being. It affects how we think, feel, and act as we cope with life. It also helps determine how we handle stress, relate to others, and make choices. Mental health is important at every stage of life, from childhood and the teen years through adulthood and older age."
+    },
+    {
+     "kind": "heading",
+     "text": "Why is mental health important?"
+    },
+    {
+     "kind": "text",
+     "text": "Good mental health can help you:"
+    },
+    {
+     "kind": "item",
+     "text": "Cope with stress"
+    },
+    {
+     "kind": "item",
+     "text": "Be physically healthy"
+    },
+    {
+     "kind": "item",
+     "text": "Have good relationships"
+    },
+    {
+     "kind": "item",
+     "text": "Make meaningful contributions to your community"
+    },
+    {
+     "kind": "item",
+     "text": "Work productively"
+    },
+    {
+     "kind": "item",
+     "text": "Realize your full potential"
+    },
+    {
+     "kind": "heading",
+     "text": "How can I improve my mental health?"
+    },
+    {
+     "kind": "text",
+     "text": "There are many ways to take care of your mental health, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Staying positive, which is the habit of seeing the good in situations and expecting things to work out well. Some ways to build a positive outlook include:"
+    },
+    {
+     "kind": "item",
+     "text": "Finding balance between positive and negative emotions. Staying positive doesn't mean that you never feel negative emotions, such as sadness or anger. These emotions can help you deal with problems. But you don't want those emotions to take over. For example, it's not helpful to dwell on bad memories or worry too much about the future."
+    },
+    {
+     "kind": "item",
+     "text": "Trying to hold on to good feelings when you have them."
+    },
+    {
+     "kind": "item",
+     "text": "Limiting exposure to negative information. For example, take breaks from the news or social media if they make you feel upset. Use social media to connect, not to get into arguments, or negatively compare your life to others."
+    },
+    {
+     "kind": "item",
+     "text": "Practicing gratitude, which means being thankful for the good things in your life. It's helpful to do this every day, either by thinking about what you are grateful for or writing it down in a journal. These can be big things, such as the support you have from loved ones, or little things, such as enjoying a nice meal. Practicing gratitude can help you notice moments when you have positive emotions, even during stressful times."
+    },
+    {
+     "kind": "item",
+     "text": "Taking care of your physical health, since your physical and mental health are connected. Some ways to take care of your physical health include:"
+    },
+    {
+     "kind": "item",
+     "text": "Being physically active. Exercise reduces feelings of stress and depression and improves your mood."
+    },
+    {
+     "kind": "item",
+     "text": "Getting enough sleep. Sleep affects your mood. If you don't sleep well, you may become more easily annoyed and angry. Over the long term, a lack of quality sleep can make you more likely to become depressed. So, it's important to make sure that you have a regular sleep schedule and get enough quality sleep every night."
+    },
+    {
+     "kind": "item",
+     "text": "Healthy eating. Good nutrition may help you feel better physically, improve your mood and decrease anxiety and stress. Also, not having enough of certain nutrients may contribute to some mental illnesses. For example, there may be a link between low levels of vitamin B12 and depression. Eating a well-balanced diet can help you get enough of the nutrients you need."
+    },
+    {
+     "kind": "item",
+     "text": "Connecting with others, since strong, healthy relationships may help protect you against stress. It is also good to have different types of connections. Besides connecting with family and friends, you could find ways to get involved with your community or neighborhood. For example, you could volunteer for a local organization or join a group that is focused on a hobby you enjoy."
+    },
+    {
+     "kind": "item",
+     "text": "Developing a sense of meaning and purpose in life, which could be through your job, volunteering, learning new skills, or exploring your spirituality. Having a sense of purpose supports long-term emotional health."
+    },
+    {
+     "kind": "item",
+     "text": "Developing coping skills, which are methods you use to deal with stressful situations. They may help you be flexible, face a difficult problem, and not easily give up until you solve it."
+    },
+    {
+     "kind": "item",
+     "text": "Meditation, which is a mind and body practice where you learn to focus your attention and awareness. There are many types, including mindfulness meditation and transcendental meditation. Meditation usually involves:"
+    },
+    {
+     "kind": "item",
+     "text": "A quiet location with as few distractions as possible."
+    },
+    {
+     "kind": "item",
+     "text": "A comfortable position. This could be sitting, lying down, walking, or another position."
+    },
+    {
+     "kind": "item",
+     "text": "A focus of attention, such as a specially chosen word or set of words, an object, or your breath."
+    },
+    {
+     "kind": "item",
+     "text": "An open attitude, where you try to let your thoughts come and go without judging them."
+    },
+    {
+     "kind": "item",
+     "text": "Relaxation techniques are practices you do to produce your body's natural relaxation response. This response slows down your breathing, lowers your blood pressure, and reduces muscle tension and stress. Types of relaxation techniques include:"
+    },
+    {
+     "kind": "item",
+     "text": "Progressive relaxation, where you tighten and relax different muscle groups, sometimes while using mental imagery or breathing exercises."
+    },
+    {
+     "kind": "item",
+     "text": "Guided imagery, where you focus on positive images in your mind to help you feel more relaxed and focused."
+    },
+    {
+     "kind": "item",
+     "text": "Biofeedback, where you use electronic devices to learn to control certain body functions, such as breathing, heart rate, and muscle tension."
+    },
+    {
+     "kind": "item",
+     "text": "Self-hypnosis, where the practice of using a specific word, image, or cue can help you enter a relaxed, focused state that shapes your thoughts and behaviors in positive ways."
+    },
+    {
+     "kind": "item",
+     "text": "Deep breathing exercises, which involve focusing on taking slow, deep, even breaths to calm your body and mind."
+    },
+    {
+     "kind": "text",
+     "text": "It's also important to recognize when you need to get help. Talk therapy and/or medicines can treat many mental disorders. Start by talking with your health care provider for advice on where to get care."
+    }
+   ]
+  },
+  "Insomnia": {
+   "url": "https://medlineplus.gov/insomnia.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is insomnia?"
+    },
+    {
+     "kind": "text",
+     "text": "Insomnia is a common sleep disorder. If you have it, you may have trouble falling asleep, staying asleep, or both. As a result, you may get too little sleep or have poor-quality sleep. You may not feel refreshed when you wake up."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the types of insomnia?"
+    },
+    {
+     "kind": "text",
+     "text": "Insomnia can be acute (short-term) or chronic (ongoing). Acute insomnia is common. Common causes include stress at work, family pressures, or a traumatic event. It usually lasts for days or weeks."
+    },
+    {
+     "kind": "text",
+     "text": "Chronic insomnia lasts for a month or longer. Most cases of chronic insomnia are secondary. This means they are the symptom or side effect of some other problem, such as certain medical conditions, medicines, and other sleep disorders. Substances such as caffeine, tobacco, and alcohol can also be a cause."
+    },
+    {
+     "kind": "text",
+     "text": "Sometimes chronic insomnia is the primary problem. This means that it is not caused by something else. Its cause is not well understood, but long-lasting stress, emotional upset, travel and shift work can be factors. Primary insomnia usually lasts more than one month."
+    },
+    {
+     "kind": "heading",
+     "text": "Who is at risk for insomnia?"
+    },
+    {
+     "kind": "text",
+     "text": "Insomnia is common. It affects women more often than men. You can get it at any age, but older adults are more likely to have it. You are also at higher risk of insomnia if you:"
+    },
+    {
+     "kind": "item",
+     "text": "Have a lot of stress"
+    },
+    {
+     "kind": "item",
+     "text": "Are depressed or have other emotional distress, such as divorce or death of a spouse"
+    },
+    {
+     "kind": "item",
+     "text": "Have a lower income"
+    },
+    {
+     "kind": "item",
+     "text": "Work at night or have frequent major shifts in your work hours"
+    },
+    {
+     "kind": "item",
+     "text": "Travel long distances with time changes"
+    },
+    {
+     "kind": "item",
+     "text": "Have an inactive lifestyle"
+    },
+    {
+     "kind": "item",
+     "text": "Are African American; research shows that African Americans take longer to fall asleep, don't sleep as well, and have more sleep-related breathing problems than Whites."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the symptoms of insomnia?"
+    },
+    {
+     "kind": "text",
+     "text": "Symptoms of insomnia include:"
+    },
+    {
+     "kind": "item",
+     "text": "Lying awake for a long time before you fall asleep"
+    },
+    {
+     "kind": "item",
+     "text": "Sleeping for only short periods"
+    },
+    {
+     "kind": "item",
+     "text": "Being awake for much of the night"
+    },
+    {
+     "kind": "item",
+     "text": "Feeling as if you haven't slept at all"
+    },
+    {
+     "kind": "item",
+     "text": "Waking up too early"
+    },
+    {
+     "kind": "heading",
+     "text": "What other problems can insomnia cause?"
+    },
+    {
+     "kind": "text",
+     "text": "Insomnia can cause daytime sleepiness and a lack of energy. It also can make you feel anxious, depressed, or irritable. You may have trouble focusing on tasks, paying attention, learning, and remembering. Insomnia also can cause other serious problems. For example, it could make you feel drowsy while driving. This could cause you get into a car accident."
+    },
+    {
+     "kind": "heading",
+     "text": "How is insomnia diagnosed?"
+    },
+    {
+     "kind": "text",
+     "text": "To diagnose insomnia, your health care provider:"
+    },
+    {
+     "kind": "item",
+     "text": "Takes your medical history"
+    },
+    {
+     "kind": "item",
+     "text": "Asks for your sleep history. Your provider will ask you for details about your sleep habits."
+    },
+    {
+     "kind": "item",
+     "text": "Does a physical exam, to rule out other medical problems that might cause insomnia"
+    },
+    {
+     "kind": "item",
+     "text": "May recommend a sleep study. A sleep study measures how well you sleep and how your body responds to sleep problems."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the treatments for insomnia?"
+    },
+    {
+     "kind": "text",
+     "text": "Treatments include lifestyle changes, counseling, and medicines:"
+    },
+    {
+     "kind": "item",
+     "text": "Lifestyle changes, including good sleep habits, often help relieve acute (short-term) insomnia. These changes might make it easier for you to fall asleep and stay asleep."
+    },
+    {
+     "kind": "item",
+     "text": "A type of counseling called cognitive-behavioral therapy (CBT) can help relieve the anxiety linked to chronic (ongoing) insomnia"
+    },
+    {
+     "kind": "item",
+     "text": "Several medicines also can help relieve your insomnia and allow you to re-establish a regular sleep schedule"
+    },
+    {
+     "kind": "text",
+     "text": "If your insomnia is the symptom or side effect of another problem, it's important to treat that problem (if possible)."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: National Heart, Lung, and Blood Institute"
+    }
+   ]
+  },
+  "Panic Disorder": {
+   "url": "https://medlineplus.gov/panicdisorder.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is panic disorder?"
+    },
+    {
+     "kind": "text",
+     "text": "Panic disorder is a type of anxiety disorder. It causes repeated panic attacks, which are sudden periods of intense fear, discomfort, or a sense of losing control. These attacks happen even though there is no real danger. They often cause physical symptoms. For example, you may have a rapid or pounding heartbeat and feel like you are having a heart attack."
+    },
+    {
+     "kind": "text",
+     "text": "If you have panic attacks, it doesn't mean you will develop a panic disorder. Many people only have one or two panic attacks in their lifetime and get better without treatment."
+    },
+    {
+     "kind": "text",
+     "text": "But some of the people who have panic attacks do develop panic disorder. They have repeated panic attacks. The attacks can happen as often as several times a day or as rarely as a few times a year. People with panic disorder often worry about having another attack. It may cause them to avoid places and situations where they had panic attacks in the past."
+    },
+    {
+     "kind": "text",
+     "text": "Panic disorder is not life-threatening, but it can be upsetting and affect your quality of life. And if it is not treated, it can sometimes lead to other health conditions, including depression and substance use disorders."
+    },
+    {
+     "kind": "heading",
+     "text": "What causes panic disorder?"
+    },
+    {
+     "kind": "text",
+     "text": "The cause of panic disorder is unknown. Researchers think that certain factors may play a role:"
+    },
+    {
+     "kind": "item",
+     "text": "Genetics - panic disorder sometimes runs in families. But no one knows for sure why some family members have it while others don't."
+    },
+    {
+     "kind": "item",
+     "text": "Brain biology and chemistry."
+    },
+    {
+     "kind": "item",
+     "text": "Your environment."
+    },
+    {
+     "kind": "item",
+     "text": "Major stress."
+    },
+    {
+     "kind": "heading",
+     "text": "Who is more likely to develop panic disorder?"
+    },
+    {
+     "kind": "text",
+     "text": "Panic disorder is more common in women than men. It often starts in the late teens or early adulthood. Sometimes it starts when a person is under a lot of stress. People who have had trauma, especially in childhood, are more likely to develop panic disorder."
+    },
+    {
+     "kind": "heading",
+     "text": "What are the symptoms of panic disorder?"
+    },
+    {
+     "kind": "text",
+     "text": "People with panic disorder may have:"
+    },
+    {
+     "kind": "item",
+     "text": "Sudden and repeated panic attacks of overwhelming anxiety and fear"
+    },
+    {
+     "kind": "item",
+     "text": "A feeling of being out of control or a fear of death during a panic attack"
+    },
+    {
+     "kind": "item",
+     "text": "An intense worry about another panic attack"
+    },
+    {
+     "kind": "item",
+     "text": "A fear or avoidance of places and situations where they had panic attacks in the past"
+    },
+    {
+     "kind": "item",
+     "text": "Physical symptoms during a panic attack, such as:"
+    },
+    {
+     "kind": "item",
+     "text": "Pounding or racing heart"
+    },
+    {
+     "kind": "item",
+     "text": "Sweating or chills"
+    },
+    {
+     "kind": "item",
+     "text": "Trembling or shaking"
+    },
+    {
+     "kind": "item",
+     "text": "Trouble breathing"
+    },
+    {
+     "kind": "item",
+     "text": "The feeling that they are choking"
+    },
+    {
+     "kind": "item",
+     "text": "Weakness or dizziness"
+    },
+    {
+     "kind": "item",
+     "text": "Chest pain"
+    },
+    {
+     "kind": "item",
+     "text": "Stomach pain or nausea"
+    },
+    {
+     "kind": "text",
+     "text": "Panic attacks can happen anytime, without warning. They can last anywhere from a few minutes to over an hour."
+    },
+    {
+     "kind": "heading",
+     "text": "How is panic disorder diagnosed?"
+    },
+    {
+     "kind": "text",
+     "text": "To find out if you have panic disorder, your health care provider:"
+    },
+    {
+     "kind": "item",
+     "text": "Will ask about your medical history and symptoms"
+    },
+    {
+     "kind": "item",
+     "text": "May check if an unrelated physical problem is causing your symptoms, for example with:"
+    },
+    {
+     "kind": "item",
+     "text": "A physical exam"
+    },
+    {
+     "kind": "item",
+     "text": "Blood tests to check for thyroid problems and other possible conditions"
+    },
+    {
+     "kind": "item",
+     "text": "Heart health tests"
+    },
+    {
+     "kind": "item",
+     "text": "May do a panic disorder test"
+    },
+    {
+     "kind": "item",
+     "text": "May refer you to a mental health provider for the panic disorder test or other types of psychological evaluations"
+    },
+    {
+     "kind": "heading",
+     "text": "What are the treatments for panic disorder?"
+    },
+    {
+     "kind": "text",
+     "text": "Treatment for panic disorder usually includes one or more of the following:"
+    },
+    {
+     "kind": "item",
+     "text": "Talk therapy, also called psychotherapy or counseling, which can help you understand your feelings."
+    },
+    {
+     "kind": "item",
+     "text": "It may include cognitive-behavioral therapy (CBT), a type of talk therapy that helps you change your negative thoughts and how you react to things that cause you to feel anxiety."
+    },
+    {
+     "kind": "item",
+     "text": "Medicines, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Antidepressants, such as selective serotonin reuptake inhibitors (SSRIs) and serotonin-norepinephrine reuptake inhibitors (SNRIs)"
+    },
+    {
+     "kind": "item",
+     "text": "Anti-anxiety medicines"
+    },
+    {
+     "kind": "text",
+     "text": "Your provider may also suggest that you follow a healthy lifestyle, which may help with panic disorder. It may include:"
+    },
+    {
+     "kind": "item",
+     "text": "Avoiding alcohol"
+    },
+    {
+     "kind": "item",
+     "text": "Reducing caffeine"
+    },
+    {
+     "kind": "item",
+     "text": "Eating regular meals"
+    },
+    {
+     "kind": "item",
+     "text": "Getting enough sleep"
+    },
+    {
+     "kind": "item",
+     "text": "Getting regular exercise"
+    },
+    {
+     "kind": "text",
+     "text": "Joining a support group may also be helpful. Support groups can make you feel like you are not alone, and you may learn some new tips on how to cope."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: National Institute of Mental Health"
+    }
+   ]
+  },
+  "Stress": {
+   "url": "https://medlineplus.gov/stress.html",
+   "locale": "en",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "What is stress?"
+    },
+    {
+     "kind": "text",
+     "text": "Stress is how your brain and body respond to a challenge or demand. When you are stressed, your body releases certain hormones. Hormones are chemicals that travel in your bloodstream and control how different parts of your body work. The hormones that are released when you are stressed make you alert and ready to act. They can raise your blood pressure, heart rate, and blood glucose (blood sugar) levels. This response is sometimes called a \"fight or flight\" response."
+    },
+    {
+     "kind": "text",
+     "text": "Everyone gets stressed from time to time. There are different types of stress. It can be short-term or long-term. It can be caused by something that happens once or something that keeps happening."
+    },
+    {
+     "kind": "text",
+     "text": "Not all stress is bad. In fact, it can help you survive in a dangerous situation. For example, one kind of stress is the jolt you may feel when a car pulls out in front of you while you are driving. This jolt of hormones helps you quickly hit the brakes to avoid an accident. A little short-term stress can sometimes be helpful. For example, the stress of having a deadline for school or your job may push you to get your work done on time. Once you finish it, that stress goes away."
+    },
+    {
+     "kind": "text",
+     "text": "But stress that lasts a long time can harm your health."
+    },
+    {
+     "kind": "heading",
+     "text": "What causes long-term stress?"
+    },
+    {
+     "kind": "text",
+     "text": "Long-term stress, or chronic stress, lasts for weeks, months, or longer. As you go about your life, your body is acting as if you're being threatened."
+    },
+    {
+     "kind": "text",
+     "text": "Causes of long-term stress include:"
+    },
+    {
+     "kind": "item",
+     "text": "Routine stress from the demands of work, school, family needs, money problems, and other daily pressures that don't stop."
+    },
+    {
+     "kind": "item",
+     "text": "Stress from sudden, difficult changes in your life, such as divorce, illness, losing your job, or other unhappy life events that often have a long impact."
+    },
+    {
+     "kind": "item",
+     "text": "Traumatic stress, which may happen when you're in danger of serious harm or death. Examples include being in a bad accident, a war, a flood, earthquake, or other frightening event. This type of stress can cause a long-lasting problem called post-traumatic stress disorder (PTSD)."
+    },
+    {
+     "kind": "heading",
+     "text": "How can long term-stress harm my health?"
+    },
+    {
+     "kind": "text",
+     "text": "People respond to stress in different ways. If you're stressed for a long time you may notice that you are:"
+    },
+    {
+     "kind": "item",
+     "text": "Getting sick more often than usual because stress weakens your body's ability to fight germs"
+    },
+    {
+     "kind": "item",
+     "text": "Having stomach problems or trouble digesting food"
+    },
+    {
+     "kind": "item",
+     "text": "Having trouble sleeping"
+    },
+    {
+     "kind": "item",
+     "text": "Having headaches"
+    },
+    {
+     "kind": "item",
+     "text": "Feeling sad, angry, or easily upset"
+    },
+    {
+     "kind": "text",
+     "text": "When stress keeps going, your body acts as if you're always in danger. That's a lot of strain that may play a part in developing serious health problems, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Depression"
+    },
+    {
+     "kind": "item",
+     "text": "Anxiety"
+    },
+    {
+     "kind": "item",
+     "text": "Heart disease"
+    },
+    {
+     "kind": "item",
+     "text": "High blood pressure"
+    },
+    {
+     "kind": "item",
+     "text": "Diabetes"
+    },
+    {
+     "kind": "text",
+     "text": "It's possible to get used to the symptoms of stress and not even realize there's a problem. So when there's a lot of stress in your life, it's important to pay attention to how it affects you so you can do something about it."
+    },
+    {
+     "kind": "heading",
+     "text": "How can I manage long-term stress?"
+    },
+    {
+     "kind": "text",
+     "text": "Simple things that improve your mental health may be helpful in managing long-term stress, such as:"
+    },
+    {
+     "kind": "item",
+     "text": "Get regular exercise. A 30-minute daily walk can help you feel better and help keep your immune system strong, so you don't get sick."
+    },
+    {
+     "kind": "item",
+     "text": "Try relaxing activities. You could look for an app or wellness program that uses breathing, meditation, or muscle relaxation exercises."
+    },
+    {
+     "kind": "item",
+     "text": "Get enough sleep every night."
+    },
+    {
+     "kind": "item",
+     "text": "Avoid too much caffeine."
+    },
+    {
+     "kind": "item",
+     "text": "Decide what you need to do now and what can wait. And focus on what you got done each day, not on what you weren't able to do."
+    },
+    {
+     "kind": "item",
+     "text": "Ask your family or friends for support."
+    },
+    {
+     "kind": "heading",
+     "text": "When should I ask my health care provider for help with stress?"
+    },
+    {
+     "kind": "text",
+     "text": "Get help if you're having severe symptoms for 2 weeks or more, including:"
+    },
+    {
+     "kind": "item",
+     "text": "Trouble sleeping"
+    },
+    {
+     "kind": "item",
+     "text": "Changes in your eating that cause unwanted changes in your weight"
+    },
+    {
+     "kind": "item",
+     "text": "Troubles getting out of bed because of your mood"
+    },
+    {
+     "kind": "item",
+     "text": "Difficulty focusing your thoughts"
+    },
+    {
+     "kind": "item",
+     "text": "Losing interest in things you usually enjoy"
+    },
+    {
+     "kind": "item",
+     "text": "Not being able to do your usual daily activities"
+    },
+    {
+     "kind": "text",
+     "text": "Always get help right away if stress is causing you to:"
+    },
+    {
+     "kind": "item",
+     "text": "Have thoughts of suicide"
+    },
+    {
+     "kind": "item",
+     "text": "Feel you can't cope"
+    },
+    {
+     "kind": "item",
+     "text": "Use drugs or alcohol more often than usual"
+    },
+    {
+     "kind": "text",
+     "text": "Your health care provider may refer you to a mental health professional such as a psychologist or social worker."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: National Institute of Mental Health"
+    }
+   ]
+  },
+  "Trastorno de pánico": {
+   "url": "https://medlineplus.gov/spanish/panicdisorder.html",
+   "locale": "es",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "¿Qué es el trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "El trastorno de pánico es un tipo de trastorno de ansiedad. Causa ataques de pánico repetidos, períodos repentinos de miedo intenso, malestar o sensación de perder el control. Estos ataques ocurren aunque no exista un peligro real. A menudo causan síntomas físicos. Por ejemplo, es posible que sienta latidos cardíacos rápidos o fuertes o piense que está sufriendo un ataque cardíaco."
+    },
+    {
+     "kind": "text",
+     "text": "Si tiene ataques de pánico, no significa que vaya a desarrollar un trastorno de pánico. Muchas personas sólo tienen uno o dos ataques de pánico en su vida y mejoran sin tratamiento."
+    },
+    {
+     "kind": "text",
+     "text": "Pero algunas de las personas que sufren ataques de pánico desarrollan un trastorno de pánico, es decir, tienen ataques de pánico frecuentes. Los ataques pueden ocurrir varias veces al día o tan raramente como unas pocas veces al año. Con frecuencia, las personas con trastorno de pánico se preocupan por sufrir otro ataque. Puede hacer que eviten lugares y situaciones donde tuvieron ataques de pánico en el pasado."
+    },
+    {
+     "kind": "text",
+     "text": "El trastorno de pánico no pone en peligro la vida, pero puede ser perturbador y afectar su calidad de vida. Y si no se trata, a veces puede provocar otros problemas de salud, como depresión y trastornos por uso de sustancias."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Qué causa el trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "Se desconoce la causa del trastorno de pánico. Los investigadores piensan que ciertos factores pueden influir:"
+    },
+    {
+     "kind": "item",
+     "text": "Genética: En ocasiones, el trastorno de pánico es hereditario, pero no se sabe con certeza por qué algunos miembros de la familia lo padecen y otros no"
+    },
+    {
+     "kind": "item",
+     "text": "Biología y química del cerebro"
+    },
+    {
+     "kind": "item",
+     "text": "Su ambiente"
+    },
+    {
+     "kind": "item",
+     "text": "Alto nivel de estrés"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Quién tiene más probabilidades de tener un trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "El trastorno de pánico es más común en mujeres que en hombres. A menudo comienza al final de la adolescencia o al comienzo de la edad adulta. En ocasiones, comienza cuando una persona está bajo mucho estrés. Las personas que han sufrido un trauma, especialmente en la infancia, tienen más probabilidades de desarrollar un trastorno de pánico."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los síntomas del trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "Las personas con trastorno de pánico pueden tener:"
+    },
+    {
+     "kind": "item",
+     "text": "Ataques de pánico repentinos y frecuentes de ansiedad y miedo abrumadores"
+    },
+    {
+     "kind": "item",
+     "text": "Una sensación de estar fuera de control o miedo a la muerte durante un ataque de pánico"
+    },
+    {
+     "kind": "item",
+     "text": "Una intensa preocupación por otro ataque de pánico"
+    },
+    {
+     "kind": "item",
+     "text": "Temor o evitar de lugares y situaciones donde tuvieron ataques de pánico en el pasado"
+    },
+    {
+     "kind": "item",
+     "text": "Síntomas físicos durante un ataque de pánico, como:"
+    },
+    {
+     "kind": "item",
+     "text": "Corazón palpitante o acelerado"
+    },
+    {
+     "kind": "item",
+     "text": "Sudoración o escalofríos"
+    },
+    {
+     "kind": "item",
+     "text": "Temblor o agitación"
+    },
+    {
+     "kind": "item",
+     "text": "Problemas para respirar"
+    },
+    {
+     "kind": "item",
+     "text": "Sensación de que se están ahogando"
+    },
+    {
+     "kind": "item",
+     "text": "Debilidad o mareos"
+    },
+    {
+     "kind": "item",
+     "text": "Dolor de pecho"
+    },
+    {
+     "kind": "item",
+     "text": "Dolor de estómago o náuseas"
+    },
+    {
+     "kind": "text",
+     "text": "Los ataques de pánico pueden ocurrir en cualquier momento y sin previo aviso. Pueden durar desde unos pocos minutos hasta más de una hora."
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cómo se diagnostica el trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "Para saber si tiene trastorno de pánico, su profesional de la salud:"
+    },
+    {
+     "kind": "item",
+     "text": "Le preguntará sobre su historia clínica y sus síntomas"
+    },
+    {
+     "kind": "item",
+     "text": "Puede verificar si un problema físico no relacionado está causando sus síntomas, por ejemplo con:"
+    },
+    {
+     "kind": "item",
+     "text": "Un examen físico"
+    },
+    {
+     "kind": "item",
+     "text": "Análisis de sangre para detectar problemas de tiroides y otras posibles afecciones"
+    },
+    {
+     "kind": "item",
+     "text": "Pruebas de la salud del corazón"
+    },
+    {
+     "kind": "item",
+     "text": "Puede hacer una prueba de trastorno de pánico"
+    },
+    {
+     "kind": "item",
+     "text": "Puede derivarlo a un profesional de salud mental para la prueba de trastorno de pánico u otros tipos de evaluaciones psicológicas"
+    },
+    {
+     "kind": "heading",
+     "text": "¿Cuáles son los tratamientos para el trastorno de pánico?"
+    },
+    {
+     "kind": "text",
+     "text": "El tratamiento para el trastorno de pánico suele incluir uno o más de los siguientes:"
+    },
+    {
+     "kind": "item",
+     "text": "Terapia de conversación, también llamada psicoterapia o asesoramiento, que puede ayudarle a comprender sus sentimientos"
+    },
+    {
+     "kind": "item",
+     "text": "Puede incluir terapia cognitivo-conductual, un tipo de terapia de conversación que ayuda a cambiar los pensamientos negativos o la forma en que reacciona ante las cosas que le provocan ansiedad"
+    },
+    {
+     "kind": "item",
+     "text": "Medicamentos, incluyendo:"
+    },
+    {
+     "kind": "item",
+     "text": "Antidepresivos, como los inhibidores selectivos de la recaptación de serotonina y los inhibidores de la recaptación de serotonina y norepinefrina"
+    },
+    {
+     "kind": "item",
+     "text": "Medicamentos contra la ansiedad"
+    },
+    {
+     "kind": "text",
+     "text": "Su profesional de la salud también puede sugerirle que siga un estilo de vida saludable, lo que puede ayudar con el trastorno de pánico. Esto puede incluir:"
+    },
+    {
+     "kind": "item",
+     "text": "Evitar el alcohol"
+    },
+    {
+     "kind": "item",
+     "text": "Reducir la cafeína"
+    },
+    {
+     "kind": "item",
+     "text": "Comer comidas regulares"
+    },
+    {
+     "kind": "item",
+     "text": "Dormir bien"
+    },
+    {
+     "kind": "item",
+     "text": "Hacer ejercicio regularmente"
+    },
+    {
+     "kind": "text",
+     "text": "Unirse a un grupo de apoyo también puede ayudar. Los grupos de apoyo pueden hacerle sentir que no está solo y es posible que aprenda nuevas sugerencias sobre cómo afrontar la situación."
+    },
+    {
+     "kind": "text",
+     "text": "NIH: Instituto Nacional de la Salud Mental"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "meta": {
+  "title": "MindEase, un lugar más tranquilo para hablar",
+  "description": "Cuatro compañeros y cuatro formas de hablar, un diario de ánimo con informe semanal, ejercicios de respiración y lecturas con fuentes. Apoyo para el bienestar, no terapia."
+ },
+ "common": {
+  "skip": "Ir al contenido",
+  "close": "Cerrar",
+  "language": "Idioma",
+  "companion": "Compañero",
+  "mode": "Cómo ayuda",
+  "updated": "Actualizado el {date}",
+  "theme": {
+   "label": "Apariencia",
+   "system": "Como mi dispositivo",
+   "light": "Claro",
+   "dark": "Oscuro"
+  }
+ },
+ "nav": {
+  "main": "Principal",
+  "overview": "Mi espacio",
+  "session": "Sesión",
+  "week": "Informe semanal",
+  "mood": "Ánimo",
+  "journal": "Diario",
+  "library": "Biblioteca de salud mental",
+  "relax": "Centro de relajación",
+  "history": "Historial",
+  "settings": "Ajustes",
+  "admin": "Admin",
+  "companions": "Nuestros personajes",
+  "help": "Ayuda urgente",
+  "privacy": "Privacidad",
+  "terms": "Condiciones",
+  "signIn": "Entrar",
+  "signUp": "Crear cuenta",
+  "signOut": "Salir",
+  "urgent": "Ayuda urgente",
+  "urgentText": "Si puedes estar en peligro, habla con una persona ahora.",
+  "footer": "MindEase ofrece apoyo para el bienestar. No diagnostica, no trata y no sustituye a un profesional. ¿En peligro? Llama al número de emergencias local.",
+  "motto": "Compañía que apoya y autocuidado sencillo, en cuatro idiomas.",
+  "home": "Inicio",
+  "about": "Quiénes somos",
+  "resources": "Recursos de bienestar",
+  "sessions": "Sesiones de bienestar",
+  "contact": "Contacto",
+  "start": "Empezar",
+  "profile": "Perfil",
+  "menu": "Menú",
+  "explore": "Explorar",
+  "account": "Cuenta",
+  "support": "Ayuda",
+  "guest": "Entra para ver tu perfil y tu historial.",
+  "view": "Abrir mi espacio"
+ },
+ "errors": {
+  "server": "Algo falló de nuestro lado. Inténtalo de nuevo.",
+  "offline": "Sin conexión. Revisa internet e inténtalo de nuevo.",
+  "forbidden": "Esta petición se bloqueó. Recarga la página e inténtalo de nuevo.",
+  "signed_out": "Has salido de tu cuenta. Entra para continuar.",
+  "not_found": "No lo encontramos.",
+  "bad_request": "No se pudo leer la petición.",
+  "too_large": "Es demasiado largo. Acórtalo, por favor.",
+  "invalid": "Revisa lo que has escrito.",
+  "too_many": "Demasiados intentos. Espera un poco y vuelve a probar.",
+  "cannot_register": "Este correo no se puede usar para una cuenta nueva. Prueba a entrar o a restablecer tu contraseña.",
+  "wrong_login": "El correo o la contraseña no son correctos.",
+  "bad_link": "Este enlace caducó o ya se usó. Pide uno nuevo.",
+  "wrong_password": "La contraseña no es correcta.",
+  "consent_needed": "Primero permite guardar lo que escribes en Ajustes.",
+  "session_ended": "Esta sesión terminó. Empieza otra.",
+  "speech_off": "La voz está desactivada en este servidor. Puedes escribir.",
+  "bad_audio": "No se pudo leer la grabación. Graba otra vez.",
+  "no_speech": "No se oyó voz. Revisa el micrófono e inténtalo de nuevo.",
+  "speech_failed": "Ahora no se pudo pasar la voz a texto. Puedes escribir.",
+  "week_open": "Las sugerencias se abren cuando termina tu primera semana."
+ },
+ "mail": {
+  "resetSubject": "Restablece tu contraseña de MindEase",
+  "resetBody": "Alguien pidió restablecer la contraseña de este correo.\n\nAbre este enlace antes de 30 minutos para elegir una nueva:\n{link}\n\nSi no fuiste tú, ignora este mensaje. Tu contraseña sigue igual."
+ },
+ "reminder": {
+  "calendar": "Un momento tranquilo"
+ },
+ "auth": {
+  "name": "¿Cómo te llamamos?",
+  "email": "Correo",
+  "password": "Contraseña",
+  "newPassword": "Contraseña nueva",
+  "passwordHint": "Al menos 10 caracteres. Unas palabras sin relación funcionan bien.",
+  "agree": "Tengo 16 años o más y acepto las <terms>condiciones</terms> y la <privacy>política de privacidad</privacy>.",
+  "toLogin": "Ir a entrar",
+  "toRegister": "Crear una cuenta",
+  "toForgot": "¿Olvidaste tu contraseña?",
+  "login": {
+   "title": "Qué bien verte de nuevo",
+   "text": "Sigue por donde te apetezca.",
+   "button": "Entrar"
+  },
+  "register": {
+   "title": "Estás en tu casa",
+   "text": "Una cuenta mantiene privado tu espacio.",
+   "button": "Crear cuenta"
+  },
+  "forgot": {
+   "title": "¿Olvidaste tu contraseña?",
+   "text": "Te enviaremos un enlace para elegir otra.",
+   "button": "Enviar el enlace",
+   "doneTitle": "Mira tu correo",
+   "doneText": "Si hay una cuenta con esta dirección, el enlace va en camino. Sirve durante 30 minutos."
+  },
+  "reset": {
+   "title": "Elige una contraseña nueva",
+   "text": "Se cerrará la sesión en todos tus dispositivos.",
+   "button": "Guardar contraseña",
+   "doneTitle": "Contraseña cambiada",
+   "doneText": "Ya puedes entrar con la nueva."
+  }
+ },
+ "onboarding": {
+  "step": "Paso {n} de 3",
+  "hello": "Hola, {name}. Me alegra que estés aquí.",
+  "t1": "Primero, ¿qué podemos guardar?",
+  "p1": "Tú decides punto por punto. Solo el primero hace falta para usar MindEase.",
+  "t2": "¿Quién quieres que te acompañe?",
+  "p2": "Cada uno habla a su manera. Puedes cambiar en plena sesión.",
+  "t3": "¿Cómo quieres que te ayude?",
+  "p3": "Es solo un punto de partida.",
+  "data": "Guardar lo que escribo, cifrado",
+  "dataHint": "Conversaciones, ánimo y diario son datos sensibles. Necesitamos tu sí claro para guardarlos.",
+  "history": "Guardar mis sesiones en el historial",
+  "historyHint": "Si está apagado, la sesión se borra al terminar, salvo que la guardes.",
+  "audio": "Guardar mis grabaciones de voz",
+  "audioHint": "Si está apagado, el sonido se pasa a texto y se borra. Las grabaciones nunca se usan para entrenar modelos.",
+  "ai": "Usar la IA Claude para las respuestas",
+  "aiHint": "Los mensajes de la sesión se envían a Anthropic, que puede guardarlos hasta 30 días. Si está apagado, responde un compañero integrado sencillo en nuestro servidor.",
+  "change": "Puedes cambiarlo todo en Ajustes.",
+  "privacy": "Leer la política de privacidad",
+  "needData": "Activa la primera opción para continuar.",
+  "back": "Atrás",
+  "next": "Continuar",
+  "finish": "Empezar mi primera sesión"
+ },
+ "dashboard": {
+  "night": "¿Sin dormir aún, {name}?",
+  "morning": "Buenos días, {name}",
+  "afternoon": "Buenas tardes, {name}",
+  "evening": "Buenas noches, {name}",
+  "curve": "Tus últimos 30 días",
+  "allMoods": "Todo el ánimo",
+  "noCurve": "Tu curva aparece tras dos días de registros.",
+  "trend": {
+   "up": "Últimamente tus días se sienten algo más ligeros.",
+   "down": "Últimamente tus días pesan más. Trátate con cariño y piensa en contárselo a alguien de confianza.",
+   "steady": "Tus días han sido bastante parejos.",
+   "new": "Unos días más y quizá aparezca un patrón."
+  },
+  "begin": "{name} tiene tiempo para ti",
+  "beginButton": "Empezar una sesión",
+  "how": "¿Cómo estás ahora mismo?",
+  "moodSaved": "Guardado en tu diario de ánimo.",
+  "ideas": "Algo pequeño para ahora",
+  "reminder": "Ya pasan de las {time}. ¿Te apetece un momento tranquilo?",
+  "later": "Hoy no",
+  "quoteBy": "Un pensamiento de MindEase",
+  "quotes": [
+   "Tienes permiso para vivir hoy despacio.",
+   "Descansar no es un premio. Es parte del trabajo.",
+   "Una emoción es una visita. No hace falta amueblarle la casa.",
+   "Los pasos pequeños también dejan huella.",
+   "Has atravesado todos los días difíciles hasta ahora.",
+   "Pedir ayuda es una forma de ser fuerte.",
+   "No todo pensamiento merece respuesta."
+  ],
+  "tips": {
+   "breathe": {
+    "t": "Un minuto más lento",
+    "d": "Inhala en cuatro, exhala en seis."
+   },
+   "talk": {
+    "t": "Hablarlo",
+    "d": "Tu último ánimo fue bajo. La compañía puede ayudar."
+   },
+   "low": {
+    "t": "Cuando todo pesa",
+    "d": "Señales, pasos pequeños y cuándo pedir ayuda."
+   },
+   "sleep": {
+    "t": "Prepararte para la noche",
+    "d": "Hábitos que invitan al sueño."
+   },
+   "journal": {
+    "t": "Escribir tres líneas",
+    "d": "Deja el día en un lugar seguro."
+   },
+   "stress": {
+    "t": "El trabajo o los estudios te pesan",
+    "d": "Formas de soltar algo de presión."
+   },
+   "people": {
+    "t": "Escribir a alguien",
+    "d": "Pequeños caminos de vuelta a la gente."
+   }
+  },
+  "weekReady": "Tu informe semanal está listo",
+  "weekReadyText": "Mira cómo fueron los últimos siete días y elige pasos pequeños para esta semana.",
+  "openWeek": "Abrir el informe",
+  "plan": "Tus pasos pequeños de esta semana"
+ },
+ "mood": {
+  "title": "Ánimo",
+  "now": "¿Cómo estás ahora mismo?",
+  "scale": {
+   "label": "Ánimo",
+   "s1": "Difícil",
+   "s2": "Bajo",
+   "s3": "Normal",
+   "s4": "Bueno",
+   "s5": "Radiante"
+  },
+  "factorsAsk": "¿Qué formó parte de ello?",
+  "factors": {
+   "people": "La gente",
+   "walk": "Un paseo",
+   "sleep": "Dormir bien",
+   "rest": "Descanso",
+   "faith": "La fe",
+   "creative": "Crear algo",
+   "work": "Trabajo",
+   "study": "Estudios",
+   "conflict": "Un conflicto",
+   "news": "Las noticias"
+  },
+  "note": "Unas palabras, si quieres",
+  "save": "Guardar ánimo",
+  "saved": "Guardado. Gracias por fijarte.",
+  "lifts": "Lo que suele animarte",
+  "liftsHint": "La diferencia en tu ánimo medio, en una escala de cinco, cuando anotaste cada cosa. Muestra lo que ocurre a la vez, no la causa.",
+  "liftsNone": "Anota varias veces qué formó parte de tu día y esto se irá llenando.",
+  "curve": "El ánimo en el tiempo",
+  "period": "Periodo",
+  "days": "{n} días",
+  "asTable": "Ver como tabla",
+  "date": "Fecha",
+  "moodWord": "Ánimo",
+  "entries": "Registros recientes",
+  "delete": "Borrar este registro"
+ },
+ "journal": {
+  "title": "Diario",
+  "text": "Nadie lee esto salvo tú.",
+  "prompts": [
+   "¿Qué ocupa más espacio en tu cabeza?",
+   "¿Qué salió un poco mejor de lo que esperabas?",
+   "¿Qué le dirías a un amigo que hubiera tenido tu día?",
+   "¿Qué puede esperar hasta mañana?",
+   "¿En qué parte del cuerpo sientes el día de hoy?",
+   "¿Quién te lo puso más fácil, aunque fuera un poco?",
+   "¿De qué necesitas más esta semana?"
+  ],
+  "free": "Página libre",
+  "another": "Otra pregunta",
+  "placeholder": "Empieza por donde quieras",
+  "save": "Guardar página",
+  "update": "Guardar cambios",
+  "cancel": "Cancelar",
+  "past": "Páginas anteriores",
+  "none": "Tus páginas se reunirán aquí.",
+  "edit": "Editar",
+  "delete": "Borrar",
+  "sure": "¿Borrar esta página? No se podrá recuperar."
+ },
+ "library": {
+  "title": "Lecturas",
+  "text": "Textos cortos y con fuentes sobre lo que quizá estás viviendo.",
+  "search": "Busca un tema o una emoción",
+  "found": "{n, plural, one {{n} artículo encontrado} other {{n} artículos encontrados}}",
+  "none": "No hay resultados. Prueba una palabra más sencilla.",
+  "minutes": "{n} min de lectura",
+  "crisis": "Si piensas en hacerte daño, la lectura puede esperar. Habla con una persona ahora.",
+  "crisisLink": "Buscar ayuda urgente",
+  "note": "Escrito para MindEase a partir de fuentes de salud pública citadas bajo cada artículo. Información educativa, no un diagnóstico.",
+  "back": "Lecturas",
+  "notMedical": "Esto es información educativa. No puede decirte si tienes un trastorno. Un profesional de la salud sí.",
+  "signs": "Cómo puede notarse",
+  "coping": "Lo que puede ayudar",
+  "tryRelax": "Probar un ejercicio",
+  "tryTalk": "Hablar de ello",
+  "help": "Cuándo buscar ayuda profesional",
+  "official": "Leer el texto completo de MedlinePlus.gov",
+  "sources": "Fuentes",
+  "retrieved": "Consultado el {date}.",
+  "adapted": "Las listas de esta página se escribieron y tradujeron para MindEase a partir de estas fuentes. Las organizaciones citadas no las han revisado."
+ },
+ "relax": {
+  "title": "Relajación",
+  "text": "Nada que ganar y nada que terminar.",
+  "activities": "Actividades",
+  "kinds": {
+   "BREATHING": {
+    "name": "Respiración lenta",
+    "text": "Inhala en cuatro, exhala en seis"
+   },
+   "GROUNDING": {
+    "name": "Cinco sentidos",
+    "text": "Vuelve al lugar donde estás"
+   },
+   "BODY_SCAN": {
+    "name": "Recorrido corporal",
+    "text": "Suelta de la cabeza a los pies"
+   },
+   "KIND_WORDS": {
+    "name": "Palabras amables",
+    "text": "Frases para tomar prestadas hoy"
+   }
+  },
+  "steps": {
+   "GROUNDING": [
+    "Mira a tu alrededor y nombra cinco cosas que ves.",
+    "Fíjate en cuatro cosas que puedes tocar. Toca una.",
+    "Escucha tres sonidos, cercanos o lejanos.",
+    "Busca dos olores, o recuerda dos que te gusten.",
+    "Nota un sabor. Después respira una vez, despacio."
+   ],
+   "BODY_SCAN": [
+    "Siéntate o túmbate. Deja que la superficie sostenga tu peso.",
+    "Suaviza la frente y el contorno de los ojos.",
+    "Afloja la mandíbula. Deja descansar la lengua.",
+    "Deja caer los hombros, un poco más de lo que crees posible.",
+    "Abre las manos. Deja que los brazos pesen.",
+    "Deja que el vientre se mueva libre con la respiración.",
+    "Afloja las piernas y deja que los pies se abran.",
+    "Siente todo el cuerpo a la vez. Quédate el tiempo que quieras."
+   ],
+   "KIND_WORDS": [
+    "Puedo llevar esto hora a hora.",
+    "Lo que siento tiene sentido, aunque haga ruido.",
+    "Tengo derecho a necesitar ayuda.",
+    "No tengo que ganarme el descanso.",
+    "He sido amable con otros. Puedo serlo conmigo.",
+    "Este momento es difícil, y se moverá."
+   ]
+  },
+  "in": "Inhala",
+  "out": "Exhala",
+  "ready": "Cuando quieras",
+  "begin": "Empezar",
+  "pause": "Pausa",
+  "resume": "Seguir",
+  "finish": "Terminar",
+  "length": "Duración",
+  "minutes": "{n} min",
+  "care": "Si te mareas, para y respira con normalidad.",
+  "stepOf": "{n} de {total}",
+  "previous": "Atrás",
+  "nextStep": "Siguiente",
+  "doneTitle": "Bien hecho por parar un rato",
+  "doneAsk": "¿Cómo te sientes ahora?",
+  "saved": "Guardado en tu historial.",
+  "notSaved": "No se pudo guardar. Inténtalo de nuevo.",
+  "notKept": "No se guarda porque el historial está apagado en Ajustes.",
+  "guest": "Con una cuenta puedes llevar registro de momentos como este.",
+  "join": "Crear una cuenta",
+  "again": "Otra vez"
+ },
+ "help": {
+  "title": "Ayuda urgente",
+  "text": "MindEase no puede atender emergencias. Estas personas sí.",
+  "danger": "Si tú u otra persona corre peligro inmediato, llama ahora al número de emergencias local.",
+  "site": "Página oficial",
+  "talk": "Hablar:",
+  "emergency": "Emergencias:",
+  "other": "¿En otro lugar? Busca una línea verificada en tu país en",
+  "nowTitle": "Mientras esperas",
+  "now": [
+   "Aléjate de cualquier cosa con la que puedas hacerte daño.",
+   "Ve donde haya otras personas, o llama a alguien y no cuelgues.",
+   "Dilo con claridad: ahora mismo no estoy a salvo."
+  ],
+  "friendTitle": "Si te preocupa alguien",
+  "friendText": "Pregunta con calma y de forma directa si piensa en el suicidio. Preguntar no siembra la idea. Escucha, quédate a su lado y ayúdale a llamar a una línea o a un médico.",
+  "check": "Los números pueden cambiar. Si uno no contesta, llama a emergencias.",
+  "cardTitle": "Habla con una persona ahora, por favor",
+  "cardText": "Lo que escribiste suena serio y mereces más que un compañero de dibujos. Si estás en peligro, llama al número de emergencias local.",
+  "cardMore": "Más números"
+ },
+ "companions": {
+  "title": "¿Con quién te gustaría hablar?",
+  "text": "Todos siguen las mismas normas de seguridad. Cambia cómo escuchan, qué preguntan y cómo suenan.",
+  "back": "Todos los personajes",
+  "begin": "Empezar con {name}",
+  "voice": "Voz",
+  "hear": "Escuchar un saludo",
+  "stop": "Parar",
+  "talkTitle": "Cómo puede ir una charla",
+  "example": "Me perdí en mi presentación y ahora me siento fatal.",
+  "compare": "Un mensaje, cuatro respuestas"
+ },
+ "begin": {
+  "title": "Acomódate",
+  "text": "Todo se puede cambiar mientras habláis.",
+  "who": "¿Quién te acompaña?",
+  "how": "¿Cómo quieres que te ayude?",
+  "mood": "¿Cómo te sientes al llegar? (opcional)",
+  "start": "Empezar con {name}",
+  "opening": "Abriendo tu sesión con {name}"
+ },
+ "session": {
+  "conversation": "Conversación",
+  "details": "Detalles de la sesión",
+  "change": "Cambiar",
+  "end": "Terminar",
+  "thinking": "{name} está pensando",
+  "listen": "Escuchar",
+  "breathe": "Un minuto de respiración",
+  "write": "Abrir el diario",
+  "message": "Tu mensaje",
+  "placeholder": "Escribe o pulsa el micrófono",
+  "send": "Enviar",
+  "byClaude": "Las respuestas las escribe la IA Claude en el papel del personaje. Puede equivocarse y no es terapeuta.",
+  "byBuiltin": "Las respuestas vienen de un compañero integrado sencillo con frases preparadas, no de una IA. No es terapeuta.",
+  "allowAi": "Permitir respuestas de IA",
+  "aloud": "Leer respuestas en voz alta",
+  "aloudHint": "Usa una voz instalada en este dispositivo.",
+  "noVoice": "Este dispositivo no tiene voz para este idioma. Puedes añadir una en sus ajustes de idioma.",
+  "changeTitle": "¿Quién se une?",
+  "changeText": "Tu conversación queda como está.",
+  "endTitle": "Antes de irte",
+  "moodAfter": "¿Cómo te sientes ahora? (opcional)",
+  "save": "Guardar esta sesión",
+  "saveHint": "Se guarda cifrada en tu historial privado.",
+  "forgetHint": "Se borra ahora toda la conversación.",
+  "endSave": "Guardar y terminar",
+  "endForget": "Borrar y terminar",
+  "textRemoved": "Texto borrado",
+  "arrive": "¿Cómo te sientes al llegar? (opcional)",
+  "arriveSaved": "Anotado. Di lo que quieras.",
+  "byLocal": "Un modelo de IA que funciona en el propio ordenador del sitio escribe las respuestas en el papel del personaje. Puede equivocarse y no es terapeuta."
+ },
+ "voice": {
+  "title": "Nota de voz",
+  "start": "Grabar una nota de voz",
+  "asking": "Tu navegador pide permiso para usar el micrófono. Solo está activo mientras grabas.",
+  "denied": "El micrófono está bloqueado. Permítelo en los ajustes del sitio o escribe.",
+  "noMic": "No se encontró micrófono. Puedes escribir.",
+  "unsupported": "Este navegador no puede grabar aquí. Puedes escribir.",
+  "recording": "Grabando",
+  "paused": "En pausa",
+  "preparing": "Preparando",
+  "ready": "Escucha antes de enviar",
+  "working": "Pasando la voz a texto",
+  "pause": "Pausa",
+  "resume": "Seguir",
+  "stop": "Parar",
+  "preview": "Tu grabación",
+  "spoken": "Idioma hablado",
+  "send": "Enviar nota de voz",
+  "toText": "Pasar a texto",
+  "again": "Grabar otra vez",
+  "delete": "Borrar",
+  "firstTime": "Puede tardar un poco, más la primera vez.",
+  "kept": "Si la envías, el sonido se guarda cifrado con esta sesión.",
+  "notKept": "El sonido se borra al pasarlo a texto. Puedes cambiarlo en Ajustes.",
+  "yours": "Tu nota de voz",
+  "spokenNote": "De voz, {length}",
+  "deleteNote": "Borrar esta nota de voz",
+  "dropAudio": "Borrar sonido",
+  "dropText": "Borrar texto",
+  "dropBoth": "Borrar ambos"
+ },
+ "history": {
+  "title": "Historial",
+  "text": "Solo tú puedes abrir estas sesiones.",
+  "textOff": "El historial está apagado. Aquí solo aparecen las sesiones que decides guardar.",
+  "export": "Exportar mis datos",
+  "deleteAll": "Borrar todo",
+  "none": "Aún no hay nada guardado.",
+  "first": "Empezar una sesión",
+  "activity": "Actividad",
+  "open": "Aún abierta",
+  "deleteOne": "Borrar sesión",
+  "shift": "De {from} a {to}",
+  "notSaid": "sin anotar",
+  "sureAll": "¿Borrar todas las sesiones?",
+  "sureOne": "¿Borrar esta sesión?",
+  "sureText": "Los mensajes y grabaciones se eliminan para siempre. No se puede deshacer.",
+  "yes": "Borrar para siempre",
+  "no": "Conservar",
+  "back": "Historial",
+  "with": "Con {name}",
+  "textRemoved": "Texto borrado"
+ },
+ "settings": {
+  "title": "Ajustes",
+  "you": "Tú",
+  "save": "Guardar",
+  "saved": "Guardado",
+  "look": "Idioma y apariencia",
+  "companion": "Tu compañero habitual",
+  "reminder": "Recordatorio",
+  "reminderOn": "Recordármelo cada día",
+  "reminderHint": "Una nota en tu resumen a partir de esa hora. Para un aviso en el teléfono, añádelo a tu calendario.",
+  "time": "Hora",
+  "calendar": "Añadir al calendario",
+  "privacy": "Privacidad",
+  "dataHint": "Si lo retiras, no se podrá guardar nada nuevo. Para eliminar lo que ya existe, bórralo más abajo o en el Historial.",
+  "noAi": "Las respuestas con IA no están configuradas en este servidor. Responde el compañero integrado y nada de lo que escribes sale de él.",
+  "password": "Contraseña",
+  "current": "Contraseña actual",
+  "changePassword": "Cambiar contraseña",
+  "passwordDone": "Contraseña cambiada. Se cerró la sesión en otros dispositivos.",
+  "data": "Tus datos",
+  "dataText": "Descarga todo lo que tenemos sobre ti, legible, en un solo archivo. O elimínalo todo.",
+  "export": "Descargar mis datos",
+  "close": "Eliminar mi cuenta",
+  "closeTitle": "¿Eliminar tu cuenta?",
+  "closeText": "Tus sesiones, ánimo, diario, grabaciones y clave de cifrado se borran al instante. No podremos recuperarlos.",
+  "closeButton": "Eliminarlo todo",
+  "speak": "Leer las respuestas en voz alta",
+  "localAi": "Las respuestas de IA vienen de un modelo gratuito que funciona en el propio ordenador del sitio. Lo que escribes no se envía a ninguna empresa de IA."
+ },
+ "admin": {
+  "title": "Admin",
+  "text": "Totales y registro de auditoría. Desde aquí no se puede abrir contenido personal.",
+  "users": "Cuentas",
+  "sessions": "Sesiones",
+  "moods": "Registros de ánimo",
+  "recordings": "Grabaciones guardadas",
+  "log": "Últimos eventos",
+  "when": "Cuándo",
+  "what": "Evento",
+  "outcome": "Resultado",
+  "who": "Huella de la cuenta"
+ },
+ "missing": {
+  "title": "La pista se pierde aquí",
+  "text": "La página que buscas no existe.",
+  "home": "Volver al inicio",
+  "errorTitle": "Algo salió mal",
+  "errorText": "Lo que guardaste está a salvo. Inténtalo de nuevo.",
+  "retry": "Reintentar"
+ },
+ "privacy": {
+  "title": "Política de privacidad",
+  "lead": "La información de salud mental es sensible. Esta página dice con claridad qué se guarda, adónde va y cómo eliminarlo.",
+  "sections": [
+   {
+    "h": "Qué guardamos",
+    "b": "Tu nombre, tu correo y una forma protegida de tu contraseña. Si aceptas: conversaciones, ánimo, diario, pasos de la semana y, solo si lo activas, grabaciones de voz. También guardamos tus ajustes y tus decisiones de consentimiento."
+   },
+   {
+    "h": "Cómo se protege",
+    "b": "El contenido se cifra con una clave propia de tu cuenta. La propia base de datos se niega a mostrar los datos de una persona a otra. Quien administra este servidor tiene la clave maestra, así que no es cifrado de extremo a extremo."
+   },
+   {
+    "h": "Voz",
+    "b": "El micrófono solo está activo mientras grabas. La voz se pasa a texto en este servidor. El sonido se borra salvo que elijas guardarlo, y nunca se usa para entrenar modelos."
+   },
+   {
+    "h": "Respuestas de IA",
+    "b": "Si la IA está disponible y la permites, los mensajes de tu sesión se envían a Anthropic, que escribe la respuesta y puede guardarlos hasta 30 días según sus condiciones. No se envían tu nombre ni tu correo. Si no la permites, responde un compañero integrado en este servidor. Si el sitio usa un modelo de IA en su propio ordenador, ese modelo escribe las respuestas y también busca señales de peligro en los mensajes. No se envía nada a ninguna empresa de IA."
+   },
+   {
+    "h": "Lo que no hacemos",
+    "b": "Sin publicidad, sin analítica y sin venta de datos. El registro de auditoría anota eventos como entrar, nunca lo que escribiste. Las cookies solo sirven para la sesión, el idioma, la apariencia, el estilo del sitio y la zona horaria."
+   },
+   {
+    "h": "Tus opciones",
+    "b": "Puedes descargarlo todo, borrar mensajes, sesiones, grabaciones o tu cuenta entera, y retirar el consentimiento en Ajustes cuando quieras. Las sesiones que no guardas se borran al terminar, o un día después si te vas sin más."
+   }
+  ]
+ },
+ "terms": {
+  "title": "Condiciones de uso",
+  "lead": "Léelas antes de usar MindEase.",
+  "sections": [
+   {
+    "h": "Solo apoyo",
+    "b": "MindEase ofrece compañía, ejercicios y lecturas educativas. No es psicoterapia, consejo médico, diagnóstico ni tratamiento, y no sustituye a un profesional titulado."
+   },
+   {
+    "h": "No para emergencias",
+    "b": "Nadie vigila las conversaciones. Si tú u otra persona corre peligro, llama al número de emergencias local o a una línea de crisis."
+   },
+   {
+    "h": "Las respuestas pueden fallar",
+    "b": "Los compañeros son personajes. Las respuestas vienen de frases preparadas o de una IA y pueden pasar por alto lo importante. No cambies medicación ni tomes decisiones serias por ellas."
+   },
+   {
+    "h": "Tu cuenta",
+    "b": "Debes tener 16 años o más. No compartas tu contraseña. No uses MindEase para dañar a otros ni para intentar llegar a datos ajenos."
+   },
+   {
+    "h": "Cambios",
+    "b": "Si estas condiciones cambian de forma importante, lo diremos aquí con una fecha nueva."
+   }
+  ]
+ },
+ "look": {
+  "label": "Estilo del sitio",
+  "premium": "Elegante",
+  "calm": "Tranquilo",
+  "playful": "Alegre"
+ },
+ "home": {
+  "title": "Dilo en voz alta. Alguien amable te escucha.",
+  "lead": "Habla o escribe a un compañero cuyo estilo vaya contigo, en español, inglés, árabe o francés. En privado y a tu ritmo.",
+  "see": "Ver cómo funciona",
+  "howTitle": "Cómo funciona",
+  "how": [
+   {
+    "t": "Elige quién te acompaña",
+    "d": "Cuatro compañeros, cuatro formas de hablar. Cambia de idea cuando quieras."
+   },
+   {
+    "t": "Habla o escribe",
+    "d": "Graba una nota de voz, escúchala y envíala, o simplemente escribe."
+   },
+   {
+    "t": "Mira tu semana",
+    "d": "Un informe muestra cómo has estado y luego eliges pasos pequeños para la siguiente."
+   }
+  ],
+  "peopleTitle": "Nuestros personajes",
+  "peopleText": "El mismo cuidado, conversaciones muy distintas.",
+  "read": "Leer el perfil",
+  "toolsTitle": "Herramientas pequeñas para días normales",
+  "toolsText": "Usa una, todas o solo habla.",
+  "tools": [
+   {
+    "t": "Registro del ánimo",
+    "d": "Anota cómo estás con un toque y mira qué suele animarte.",
+    "h": "/mood"
+   },
+   {
+    "t": "Informe semanal",
+    "d": "Tus siete días en una página, con sugerencias para elegir.",
+    "h": "/week"
+   },
+   {
+    "t": "Respiración guiada",
+    "d": "Uno, tres o cinco minutos lentos con tu compañero.",
+    "h": "/relax"
+   },
+   {
+    "t": "Diario privado",
+    "d": "Una pregunta amable cuando la página está demasiado vacía.",
+    "h": "/journal"
+   },
+   {
+    "t": "Lecturas con fuentes",
+    "d": "Diez temas, con todas sus fuentes.",
+    "h": "/library"
+   }
+  ],
+  "trustTitle": "Privado por diseño, sincero con sus límites",
+  "trustText": "Lo que compartes aquí es delicado, así que tú decides qué pasa con ello.",
+  "trust": [
+   "Sesiones y grabaciones se guardan cifradas",
+   "Las grabaciones nunca entrenan modelos",
+   "Exporta o borra todo tú mismo",
+   "Los mensajes urgentes muestran líneas de ayuda reales"
+  ],
+  "trustLink": "Cómo funciona la privacidad",
+  "faqTitle": "Preguntas frecuentes",
+  "faq": [
+   {
+    "q": "¿Esto es terapia?",
+    "a": "No. MindEase es autocuidado con apoyo. Nunca diagnostica y te orienta hacia profesionales y líneas de ayuda cuando necesitas más."
+   },
+   {
+    "q": "¿Quién puede leer lo que digo?",
+    "a": "Las sesiones se guardan cifradas y ningún otro usuario puede abrirlas. Tú eliges si guardarlas y puedes borrarlas cuando quieras. Quien gestiona este servidor tiene la clave maestra, así que no es cifrado de extremo a extremo."
+   },
+   {
+    "q": "¿Tengo que usar mi voz?",
+    "a": "No. Escribir funciona siempre. El micrófono solo se enciende cuando lo pulsas."
+   },
+   {
+    "q": "¿Puedo cambiar de compañero a mitad?",
+    "a": "Sí. Cambia durante la sesión y tu conversación se queda."
+   }
+  ],
+  "lastTitle": "Cuando quieras",
+  "lastText": "Elige un compañero y cuenta tan poco o tanto como te apetezca.",
+  "choose": "Elegir compañero"
+ },
+ "about": {
+  "title": "Un primer paso más amable",
+  "lead": "Hay días en que necesitas compañía antes que respuestas. MindEase es un lugar para esos días.",
+  "doTitle": "Qué hacemos",
+  "do": "Reunimos cuatro compañeros, ejercicios sencillos, una mirada a tu semana y lecturas con fuentes cuidadas. Todo funciona en cuatro idiomas, incluido el árabe de derecha a izquierda.",
+  "notTitle": "Qué no hacemos",
+  "not": "No diagnosticamos, no recetamos y no tratamos. No queremos ser tu único apoyo. Cuando un mensaje suena urgente, mostramos personas a las que llamar.",
+  "whoTitle": "¿Quién responde?",
+  "who": "Los compañeros son programas que hablan como personajes. Pueden equivocarse y ninguna persona lee a la vez que tú."
+ },
+ "contact": {
+  "title": "Contacto",
+  "lead": "Preguntas, ideas o un problema con el sitio. No podemos atender emergencias.",
+  "name": "Tu nombre",
+  "email": "Correo electrónico",
+  "message": "Mensaje",
+  "care": "No escribas aquí detalles de salud. Las sesiones son el lugar privado para eso.",
+  "send": "Enviar mensaje",
+  "doneTitle": "Mensaje enviado",
+  "doneText": "Gracias. Si hace falta respuesta, llegará al correo que has dado.",
+  "another": "Escribir otro",
+  "nowTitle": "¿Necesitas a una persona ahora?",
+  "nowText": "Si tú u otra persona estáis en peligro, llama al número de emergencias local. La página de ayuda muestra primero las líneas de tu país.",
+  "lines": "Ver líneas de ayuda"
+ },
+ "sessions": {
+  "title": "Sesiones de bienestar",
+  "lead": "Una charla privada con tu compañero. Elige cuánta guía quieres y cámbiala cuando te apetezca.",
+  "choose": "Elegir compañero",
+  "settle": "Preparar una sesión",
+  "keep": "Una sesión solo se guarda si tú lo eliges."
+ },
+ "week": {
+  "title": "Informe semanal",
+  "now": "Esta semana hasta ahora",
+  "of": "Tu semana",
+  "range": "Del {from} al {to}",
+  "earlier": "Semana anterior",
+  "later": "Semana siguiente",
+  "average": "Ánimo medio",
+  "none": "Sin ánimo anotado",
+  "steps5": "{n} de 5",
+  "up": "{n} más que la semana anterior",
+  "down": "{n} menos que la semana anterior",
+  "same": "Igual que la semana anterior",
+  "noted": "Días con ánimo anotado",
+  "days": "{n} de 7",
+  "sessions": "Conversaciones guardadas",
+  "exercises": "Ejercicios terminados",
+  "pages": "Páginas del diario",
+  "curve": "Día a día",
+  "gap": "Nada anotado",
+  "empty": "Aún no hay nada anotado esta semana. Un toque al día basta para el informe.",
+  "emptyPast": "No se anotó nada esta semana. No pasa nada, ya ha empezado otra.",
+  "note": "Anotar mi ánimo",
+  "best": "Día más ligero: {day}",
+  "hardest": "Día más pesado: {day}",
+  "shift": "Después de hablar, tu ánimo estaba de media {n} más alto que al llegar.",
+  "shiftDown": "Después de hablar, tu ánimo estaba de media {n} más bajo que al llegar. Si hablar aquí te deja peor, quizá alguien de confianza o un profesional sea mejor compañía.",
+  "factors": "Qué formó parte",
+  "times": "{n, plural, one {una vez} other {{n} veces}}",
+  "lifts": "En los días mejores anotaste",
+  "heavyTitle": "Ha sido una semana pesada",
+  "heavyText": "No tienes que cargarla a solas. Piensa en contárselo a alguien de confianza. Si los días bajos continúan, un médico o un profesional puede ayudar.",
+  "heavyLink": "Buscar ayuda urgente",
+  "about": "Este informe cuenta los ánimos que anotaste y las sesiones que guardaste. Muestra patrones, no causas, y no evalúa tu salud.",
+  "pickTitle": "Pasos pequeños para la semana que empieza",
+  "pickText": "Elige hasta tres. Son ideas, no deberes.",
+  "pick": "Empezar con estos",
+  "picked": "Guardado. Tus pasos te esperan en Mi espacio.",
+  "full": "Con tres basta. Quita uno para elegir otro.",
+  "notYet": "Tus primeras sugerencias se abren el {date}, cuando termine esta semana.",
+  "next": "El próximo informe y sus sugerencias se abren el {date}.",
+  "planTitle": "Tus pasos pequeños de esta semana",
+  "today": "Hecho hoy",
+  "doneToday": "Hecho hoy, muy bien",
+  "tally": "{n, plural, one {1 día} other {{n} días}} hasta ahora",
+  "change": "Cambiar mis pasos",
+  "went": "Cómo fueron tus pasos",
+  "wentDays": "{n, plural, one {1 día} other {{n} días}}",
+  "open": "Abrir",
+  "reasons": {
+   "lift": "Lo anotaste en días mejores",
+   "heavy": "Para una semana pesada",
+   "work": "El trabajo o los estudios salieron a menudo",
+   "conflict": "Hubo un conflicto esta semana",
+   "news": "Las noticias te pesaron",
+   "people": "No aparece gente en tus notas",
+   "tired": "No aparece el buen dormir en tus notas",
+   "usual": "Va bien casi cualquier semana"
+  },
+  "steps": {
+   "breathe": {
+    "t": "Dos minutos lentos",
+    "d": "Inhala en cuatro, exhala en seis, una vez al día."
+   },
+   "walk": {
+    "t": "Un paseo corto",
+    "d": "Diez minutos fuera, sin destino."
+   },
+   "sleep": {
+    "t": "Una noche más tranquila",
+    "d": "La misma hora, sin pantallas media hora antes."
+   },
+   "journal": {
+    "t": "Tres líneas en el diario",
+    "d": "Qué pasó, qué sentiste, qué necesitas."
+   },
+   "people": {
+    "t": "Contactar con una persona",
+    "d": "Un mensaje corto o una llamada a alguien de confianza."
+   },
+   "pause": {
+    "t": "Una pausa de verdad",
+    "d": "Quince minutos en la jornada sin nada que hacer."
+   },
+   "news": {
+    "t": "Noticias una vez al día",
+    "d": "Elige un momento y deja en paz el resto del día."
+   },
+   "create": {
+    "t": "Hacer algo pequeño",
+    "d": "Cocina, dibuja, planta o repara. No tiene que salir bien."
+   },
+   "ground": {
+    "t": "Cinco sentidos",
+    "d": "Vuelve a la habitación cuando la cabeza haga ruido."
+   },
+   "rest": {
+    "t": "Descansar sin ganárselo",
+    "d": "Media hora sin propósito."
+   }
+  }
+ }
+}

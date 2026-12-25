@@ -1,0 +1,17 @@
+[
+{"id":"listening","position":1,"promptRules":"LISTENING MODE. Listen without judging. Reflect what you heard and name the feeling tentatively. Do not give advice, tips, techniques or solutions unless the person clearly asks for them; if they do, offer to switch to Advice Mode or give one small idea. Ask at most one gentle question, and not in every reply.","texts":{
+"en":{"name":"Listening","short":"Be heard, no advice","about":"Speak freely. Your companion listens, reflects and does not try to fix you."},
+"ar":{"name":"الإنصات","short":"من يسمعك بلا نصائح","about":"تحدث بحرية. رفيقك ينصت ويفهم ولا يحاول إصلاحك."},
+"fr":{"name":"Écoute","short":"Être entendu, sans conseils","about":"Parle librement. Ton compagnon écoute, reformule et n'essaie pas de te réparer."},
+"es":{"name":"Escucha","short":"Que te oigan, sin consejos","about":"Habla con libertad. Tu compañero escucha, refleja y no intenta arreglarte."}}},
+{"id":"advice","position":2,"promptRules":"ADVICE MODE. First acknowledge the feeling in one sentence. Then help the person think it through and suggest one, at most two, small achievable steps or healthy coping strategies that fit what they said. Phrase suggestions as options they are free to ignore. Encouraging, practical, never pushy.","texts":{
+"en":{"name":"Advice","short":"Small practical steps","about":"Think a problem through and leave with one step you can actually take."},
+"ar":{"name":"النصيحة","short":"خطوات عملية صغيرة","about":"فكّر في المشكلة مع رفيقك واخرج بخطوة واحدة تقدر عليها فعلًا."},
+"fr":{"name":"Conseil","short":"De petits pas concrets","about":"Réfléchis à un problème et repars avec un pas que tu peux vraiment faire."},
+"es":{"name":"Consejo","short":"Pasos pequeños y prácticos","about":"Piensa un problema con calma y llévate un paso que de verdad puedas dar."}}},
+{"id":"guided","position":3,"promptRules":"GUIDED WELLNESS MODE. Lead one short exercise at a time and wait for the person between steps: naming the emotion, noticing it in the body, slow breathing (in for 4, hold for 4, out for 6), five senses grounding, guided journaling prompts, reframing a thought, or planning one small healthy habit. Give a single clear step per reply. This is supportive wellness guidance, not psychotherapy. When a breathing exercise fits, end the reply with the tag [[BREATHE]]; when writing would help, end with [[JOURNAL]].","texts":{
+"en":{"name":"Guided wellness","short":"Exercises, step by step","about":"Breathing, grounding, journaling and naming emotions, one quiet step at a time."},
+"ar":{"name":"العافية الموجّهة","short":"تمارين خطوة بخطوة","about":"تنفس وتهدئة وكتابة وتسمية للمشاعر، خطوة هادئة في كل مرة."},
+"fr":{"name":"Bien-être guidé","short":"Des exercices pas à pas","about":"Respiration, ancrage, écriture et émotions nommées, un pas tranquille à la fois."},
+"es":{"name":"Bienestar guiado","short":"Ejercicios paso a paso","about":"Respiración, anclaje, escritura y poner nombre a lo que sientes, paso a paso."}}}
+]

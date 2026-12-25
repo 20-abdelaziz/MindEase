@@ -1,0 +1,299 @@
+// MindEase data model. Everything a person writes, says or logs is stored
+// encrypted (AES-256-GCM, one key per user). Columns ending in "Enc" hold ciphertext.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL") // restricted role, row level security applies
+  directUrl = env("DIRECT_DATABASE_URL") // owner role, migrations and seeding only
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum SessionKind {
+  CONVERSATION
+  BREATHING
+  GROUNDING
+  BODY_SCAN
+  KIND_WORDS
+}
+
+enum MessageAuthor {
+  USER
+  COMPANION
+}
+
+enum SessionEventType {
+  STARTED
+  CHARACTER_CHANGED
+  MODE_CHANGED
+  SUPPORT_SHOWN
+  ENDED
+}
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  email        String   @unique
+  displayName  String
+  passwordHash String
+  role         Role     @default(USER)
+  dataKey      String // per-user key, wrapped with the server master key
+  createdAt    DateTime @default(now())
+
+  preferences UserPreference?
+  authTokens  AuthSession[]
+  resets      PasswordReset[]
+  sessions    WellnessSession[]
+  moods       MoodRecord[]
+  journal     JournalEntry[]
+  recordings  VoiceRecording[]
+  consents    ConsentRecord[]
+  weekPlans   WeekPlan[]
+}
+
+model UserPreference {
+  userId       String    @id @db.Uuid
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  locale       String    @default("en")
+  theme        String    @default("system")
+  look         String    @default("premium") // premium | calm | playful
+  characterId  String    @default("spongebob")
+  character    Character @relation(fields: [characterId], references: [id])
+  modeId       String    @default("listening")
+  mode         SupportMode @relation(fields: [modeId], references: [id])
+  keepHistory  Boolean   @default(false)
+  storeAudio   Boolean   @default(false)
+  speakReplies Boolean   @default(false)
+  reminderTime String?
+  onboardedAt  DateTime?
+}
+
+model AuthSession {
+  tokenHash  String   @id
+  userId     String   @db.Uuid
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  lastUsedAt DateTime @default(now())
+  expiresAt  DateTime
+
+  @@index([userId])
+}
+
+model PasswordReset {
+  tokenHash String    @id
+  userId    String    @db.Uuid
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  usedAt    DateTime?
+
+  @@index([userId])
+}
+
+model Character {
+  id            String                 @id
+  position      Int
+  voice         Json
+  promptStyle   String
+  personalities CharacterPersonality[]
+  preferences   UserPreference[]
+  sessions      WellnessSession[]
+  messages      Message[]
+}
+
+model CharacterPersonality {
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+  locale      String
+  name        String
+  short       String
+  role        String
+  tagline     String
+  about       String
+  how         Json // three lines about how they talk
+  voiceAbout  String
+  sample      String // one example answer, shown on the profile
+  style       Json // { questions, lines, leads, notice } for the built-in companion
+  welcome     Json // one line per support mode
+  openers     Json
+  farewell    String
+
+  @@id([characterId, locale])
+}
+
+model SupportMode {
+  id          String            @id
+  position    Int
+  promptRules String
+  texts       Json // { locale: { name, short, about } }
+  preferences UserPreference[]
+  sessions    WellnessSession[]
+  messages    Message[]
+}
+
+model WellnessSession {
+  id          String      @id @default(uuid()) @db.Uuid
+  userId      String      @db.Uuid
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind        SessionKind @default(CONVERSATION)
+  locale      String
+  characterId String
+  character   Character   @relation(fields: [characterId], references: [id])
+  modeId      String
+  mode        SupportMode @relation(fields: [modeId], references: [id])
+  moodEnc     String? // { before, after }
+  saved       Boolean     @default(false)
+  startedAt   DateTime    @default(now())
+  endedAt     DateTime?
+
+  messages   Message[]
+  events     SessionEvent[]
+  recordings VoiceRecording[]
+
+  @@index([userId, startedAt])
+}
+
+// Session history: what happened during a session, without its content.
+model SessionEvent {
+  id        String           @id @default(uuid()) @db.Uuid
+  sessionId String           @db.Uuid
+  session   WellnessSession  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  userId    String           @db.Uuid
+  type      SessionEventType
+  detail    String?
+  createdAt DateTime         @default(now())
+
+  @@index([sessionId])
+}
+
+model Message {
+  id          String          @id @default(uuid()) @db.Uuid
+  sessionId   String          @db.Uuid
+  session     WellnessSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  userId      String          @db.Uuid
+  author      MessageAuthor
+  characterId String
+  character   Character       @relation(fields: [characterId], references: [id])
+  modeId      String
+  mode        SupportMode     @relation(fields: [modeId], references: [id])
+  bodyEnc     String
+  createdAt   DateTime        @default(now())
+  recording   VoiceRecording?
+
+  @@index([sessionId, createdAt])
+}
+
+model VoiceRecording {
+  id         String          @id @default(uuid()) @db.Uuid
+  userId     String          @db.Uuid
+  user       User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sessionId  String          @db.Uuid
+  session    WellnessSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  messageId  String?         @unique @db.Uuid
+  message    Message?        @relation(fields: [messageId], references: [id], onDelete: SetNull)
+  storageKey String? // null when the person chose not to keep the audio
+  seconds    Float
+  createdAt  DateTime        @default(now())
+  transcript Transcript?
+
+  @@index([userId])
+  @@index([sessionId])
+}
+
+model Transcript {
+  id          String         @id @default(uuid()) @db.Uuid
+  recordingId String         @unique @db.Uuid
+  recording   VoiceRecording @relation(fields: [recordingId], references: [id], onDelete: Cascade)
+  userId      String         @db.Uuid
+  locale      String
+  engine      String
+  textEnc     String
+  createdAt   DateTime       @default(now())
+}
+
+model MoodRecord {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bodyEnc   String // { score, factors, note }
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model JournalEntry {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bodyEnc   String // { prompt, text }
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, createdAt])
+}
+
+// The small steps someone chose for one of their weeks. Weeks count from the day they joined.
+model WeekPlan {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  week      Int
+  bodyEnc   String // { choices, done: { step: [day] } }
+  createdAt DateTime @default(now())
+
+  @@unique([userId, week])
+}
+
+model ConsentRecord {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind      String // sensitive_data | ai_processing | audio_storage
+  granted   Boolean
+  version   String
+  createdAt DateTime @default(now())
+
+  @@index([userId, kind, createdAt])
+}
+
+model LibraryTopic {
+  slug     String           @id
+  position Int
+  sources  Json
+  articles LibraryArticle[]
+}
+
+model LibraryArticle {
+  topicSlug String
+  topic     LibraryTopic @relation(fields: [topicSlug], references: [slug], onDelete: Cascade)
+  locale    String
+  title     String
+  summary   String
+  body      Json // { signs, coping, help }
+  reference Json? // official MedlinePlus text where one exists in this language
+  keywords  String
+  minutes   Int
+
+  @@id([topicSlug, locale])
+}
+
+// Append-only for the application role. Never holds session content.
+model AuditLog {
+  id        BigInt   @id @default(autoincrement())
+  action    String
+  actor     String? // keyed hash of the user id
+  outcome   String   @default("ok")
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model RateLimit {
+  key       String   @id
+  count     Int
+  expiresAt DateTime
+}

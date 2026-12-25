@@ -1,0 +1,4 @@
+# Same line endings everywhere, so migration checksums match on every computer.
+* text=auto eol=lf
+*.webp binary
+*.wav binary
