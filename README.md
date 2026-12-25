@@ -4,6 +4,19 @@ A private self-care website in English, Arabic (right to left), French and Spani
 
 MindEase offers supportive wellness guidance. It is not therapy, does not diagnose, and is not a crisis service.
 
+## Demo
+
+[![A tour of MindEase: home page, a chat with Kim, the weekly report, relaxation, dark mode and Arabic](docs/demo.webp)](docs/demo.mp4)
+
+[Watch the full video](docs/demo.mp4) (42 seconds). It was filmed on the running site with a sample account.
+
+| | |
+| --- | --- |
+| ![Home page](docs/home.webp) Home | ![Home page in Arabic, right to left](docs/home-ar.webp) Arabic, right to left |
+| ![The four companions](docs/companions.webp) Companions | ![A chat with Kim Possible](docs/chat.webp) Chat |
+| ![Weekly report with a chart of each day](docs/week.webp) Weekly report | ![Personal space with the mood of the last 30 days](docs/mood.webp) Personal space |
+| ![Breathing exercise in dark mode](docs/relax.webp) Relaxation, dark mode | <img src="docs/mobile.webp" alt="Arabic home page on a phone" width="260"> Phone |
+
 ## Run it on your computer
 
 You need Node.js 22 (20.19 or later should also work). No Docker, no database install and no paid account are required.
